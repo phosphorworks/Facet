@@ -1,0 +1,207 @@
+# SPDX-FileCopyrightText: 2026 Phosphor Works Team
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# The test suite of Facet: host tier, host firewall, window shell, What is new
+# dialog, translation catalogs, and full offscreen page check with placement.so.
+
+find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS Test)
+
+include(PhosphorTestIsolation)
+
+include_directories(
+    "${CMAKE_CURRENT_SOURCE_DIR}"
+    "${PROJECT_SOURCE_DIR}/src"
+)
+
+set(FACET_MODULE_STAGING_DIR "${CMAKE_CURRENT_BINARY_DIR}/module-staging")
+file(MAKE_DIRECTORY "${FACET_MODULE_STAGING_DIR}")
+
+# Self-contained test control module registering a legacy page alias for
+# test_settings_host alias-resolution and cross-module isolation tests.
+add_library(test_alias_module MODULE fixtures/testaliasmodule.cpp)
+set_target_properties(test_alias_module PROPERTIES
+    PREFIX ""
+    OUTPUT_NAME aliastest
+    AUTOMOC ON
+)
+target_link_libraries(test_alias_module PRIVATE
+    PhosphorControl::PhosphorControl
+    Qt6::Core
+)
+phosphor_add_control_module_metadata(test_alias_module
+    METADATA "${CMAKE_CURRENT_SOURCE_DIR}/fixtures/alias-module.json"
+)
+phosphor_stamp_seam_plugin(test_alias_module)
+
+# ── Host tier tests ──────────────────────────────────────────────────────────
+# Links only facet_host, phosphor-control, phosphor-ipc, and Qt (matching the
+# host firewall), plus Qt6::DBus to assert that the host claims no D-Bus name.
+add_executable(test_settings_host host/test_settings_host.cpp)
+target_link_libraries(test_settings_host PRIVATE
+    Qt6::Test
+    Qt6::Core
+    Qt6::DBus
+    facet_host
+    PhosphorControl::PhosphorControl
+    PhosphorIpc::PhosphorIpcCore
+)
+add_dependencies(test_settings_host test_alias_module)
+target_compile_definitions(test_settings_host PRIVATE
+    "P_ALIAS_MODULE_PLUGIN=\"$<TARGET_FILE:test_alias_module>\""
+    "P_MODULE_STAGING_DIR=\"${FACET_MODULE_STAGING_DIR}\""
+)
+add_test(NAME test_settings_host COMMAND test_settings_host)
+
+# ── Host firewall tests (9 cases) ────────────────────────────────────────────
+set(_facet_host_firewall_cases
+    # case                 expected output
+    clean                  ""
+    packages_clean         ""
+    qml_module_link        "Firewall settings-host: fixture_host reaches FakeQmlShared, which matches none of the allowed patterns"
+    packages_other_link    "Firewall settings-host: fixture_host reaches OtherPkg::Lib, which matches none of the allowed patterns"
+    app_link               "Firewall settings-host: fixture_host reaches app_core, which matches none of the allowed patterns"
+    page_link              "Firewall settings-host: fixture_host reaches app_pages, which matches none of the allowed patterns.*fixture_host -> app_pages"
+    library_link           "Firewall settings-host: fixture_host reaches PhosphorFakeEngine, which matches none of the allowed patterns"
+    app_include            "Firewall settings-host: fixture_host compiles with the include directory .*/app-include, which is a directory of the app"
+    app_include_inherited  "Firewall settings-host: fixture_host compiles with the include directory .*/app-include, which is a directory of the app"
+)
+while(_facet_host_firewall_cases)
+    list(POP_FRONT _facet_host_firewall_cases _facet_case _facet_expected)
+    set(_facet_test test_settings_host_firewall_${_facet_case})
+    add_test(NAME ${_facet_test}
+        COMMAND ${CMAKE_COMMAND} -E env --unset=CMAKE_PREFIX_PATH
+            ${CMAKE_COMMAND} --fresh -S "${CMAKE_CURRENT_SOURCE_DIR}/host/firewall-fixture"
+                -B "${CMAKE_CURRENT_BINARY_DIR}/host-firewall/${_facet_case}" -G "${CMAKE_GENERATOR}"
+                "-DCMAKE_MAKE_PROGRAM=${CMAKE_MAKE_PROGRAM}" "-DCMAKE_CXX_COMPILER=${CMAKE_CXX_COMPILER}"
+                "-DPHOSPHOR_LIBS_CMAKE_DIR=${PHOSPHOR_LIBS_CMAKE_DIR}"
+                "-DSETTINGS_HOST_CMAKE_DIR=${PROJECT_SOURCE_DIR}/host/cmake"
+                "-DFIXTURE_CASE=${_facet_case}")
+    if(_facet_expected)
+        # CMake wraps error messages at spaces.
+        string(REPLACE " " "[ \n]+" _facet_expected "${_facet_expected}")
+        set_tests_properties(${_facet_test} PROPERTIES PASS_REGULAR_EXPRESSION "${_facet_expected}")
+    else()
+        set_tests_properties(${_facet_test} PROPERTIES FAIL_REGULAR_EXPRESSION "Firewall")
+    endif()
+    set_tests_properties(${_facet_test} PROPERTIES LABELS firewall)
+    phosphor_apply_command_test_isolation(${_facet_test})
+endwhile()
+
+# ── Shell unit tests ─────────────────────────────────────────────────────────
+add_executable(test_settings_shell
+    test_settings_shell.cpp
+    "${PROJECT_SOURCE_DIR}/src/app/shellsearch.cpp"
+    "${PROJECT_SOURCE_DIR}/src/appstate/legacystatecopy.cpp"
+    "${PROJECT_SOURCE_DIR}/src/appstate/uimode.cpp"
+    "${PROJECT_SOURCE_DIR}/src/appstate/whatsnewhistory.cpp"
+    "${PROJECT_SOURCE_DIR}/src/appstate/windowgeometry.cpp"
+)
+target_link_libraries(test_settings_shell PRIVATE
+    Qt6::Test
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Qml
+    facet_host
+    PhosphorFsLoader::PhosphorFsLoader
+    PhosphorPaths::PhosphorPaths
+    PhosphorControl::PhosphorControl
+)
+if(TARGET PhosphorPlacementSettingsModule_module_metadata)
+    add_dependencies(test_settings_shell PhosphorPlacementSettingsModule_module_metadata)
+endif()
+target_compile_definitions(test_settings_shell PRIVATE
+    "P_SOURCE_DIR=\"${PROJECT_SOURCE_DIR}\""
+    "P_PLACEMENT_MODULE_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementSettingsModule,MODULE_METADATA_FILE>\""
+)
+add_test(NAME test_settings_shell COMMAND test_settings_shell)
+
+# ── What is new dialog QML test (self-contained control module fixture) ──────
+add_library(test_whatsnew_module MODULE fixtures/testwhatsnewmodule.cpp)
+set_target_properties(test_whatsnew_module PROPERTIES
+    PREFIX ""
+    OUTPUT_NAME testapp
+    AUTOMOC ON
+)
+target_link_libraries(test_whatsnew_module PRIVATE
+    PhosphorControl::PhosphorControl
+    Qt6::Core
+)
+phosphor_add_control_module_metadata(test_whatsnew_module
+    METADATA "${CMAKE_CURRENT_SOURCE_DIR}/fixtures/whatsnew-module.json"
+)
+phosphor_stamp_seam_plugin(test_whatsnew_module)
+
+add_executable(test_whatsnew_dialog
+    test_whatsnew_dialog.cpp
+    "${PROJECT_SOURCE_DIR}/src/app/shellqmli18n.cpp"
+    "${PROJECT_SOURCE_DIR}/src/appstate/whatsnewhistory.cpp"
+)
+target_link_libraries(test_whatsnew_dialog PRIVATE
+    Qt6::Test
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Qml
+    Qt6::Quick
+    Qt6::QuickControls2
+    facet_host
+    PhosphorControl::PhosphorControl
+    PhosphorFsLoader::PhosphorFsLoader
+    PhosphorPaths::PhosphorPaths
+    PhosphorRegistry::PhosphorRegistry
+)
+add_dependencies(test_whatsnew_dialog test_whatsnew_module)
+if(TARGET PhosphorDesignQmlSharedplugin)
+    add_dependencies(test_whatsnew_dialog PhosphorDesignQmlSharedplugin)
+endif()
+target_compile_definitions(test_whatsnew_dialog PRIVATE
+    "P_SOURCE_DIR=\"${PROJECT_SOURCE_DIR}\""
+    "P_TEST_MODULE_PLUGIN=\"$<TARGET_FILE:test_whatsnew_module>\""
+    "P_MODULE_STAGING_DIR=\"${FACET_MODULE_STAGING_DIR}\""
+    "P_QML_IMPORT_DIR=\"${CMAKE_BINARY_DIR}/qml_install\""
+)
+add_test(NAME test_whatsnew_dialog COMMAND test_whatsnew_dialog)
+
+# ── Translation catalogs test ────────────────────────────────────────────────
+if(TARGET facet_translations)
+    add_executable(test_settings_catalogs test_settings_catalogs.cpp)
+    target_compile_definitions(test_settings_catalogs PRIVATE
+        "P_QM_DIR=\"${PROJECT_BINARY_DIR}\""
+    )
+    target_link_libraries(test_settings_catalogs PRIVATE Qt6::Test Qt6::Core)
+    add_dependencies(test_settings_catalogs facet_translations)
+    add_test(NAME test_settings_catalogs COMMAND test_settings_catalogs)
+endif()
+
+# ── Offscreen page check (facet --check-pages with staged placement.so) ──────
+# Writes a temporary placement host descriptor into the isolated test XDG data
+# dir so placement.so resolves a host and exercises all of its QML pages in
+# both simple and advanced modes alongside Facet's own shell QML files.
+set(_facet_page_check_data "${CMAKE_CURRENT_BINARY_DIR}/page-check-data")
+file(MAKE_DIRECTORY "${_facet_page_check_data}/phosphor-works/placement-hosts")
+file(WRITE "${_facet_page_check_data}/phosphor-works/placement-hosts/facet-page-check.json" [=[
+{
+    "Id": "facet-page-check",
+    "Name": "Facet Page Check",
+    "SocketRole": "phosphor-placement",
+    "Backend": "json",
+    "ConfigPath": "$XDG_CONFIG_HOME/phosphor-works/facet-page-check/config.json",
+    "ConfigVersion": 1,
+    "Desktops": ["FacetTest"]
+}
+]=])
+
+add_test(NAME test_settings_page_check COMMAND facet --check-pages)
+set_tests_properties(test_settings_page_check PROPERTIES TIMEOUT 900)
+phosphor_apply_test_isolation(facet test_settings_page_check)
+phosphor_add_test_data_dirs(test_settings_page_check "${_facet_page_check_data}")
+phosphor_append_test_environment(test_settings_page_check
+    "QT_QPA_PLATFORM=offscreen"
+    "QT_FORCE_STDERR_LOGGING=1"
+    "QML_DISABLE_DISK_CACHE=1"
+    "XDG_CURRENT_DESKTOP=FacetTest"
+    "PHOSPHOR_PLACEMENT_SOCKET=/nonexistent/phosphor-placement-page-check.sock"
+    "PHOSPHOR_WORKS_PLUGIN_PATH=${FACET_PLUGIN_PATH}"
+)
+
+# ─── ABOVE THIS LINE: ADD NEW TESTS ───
+phosphor_apply_directory_test_isolation()

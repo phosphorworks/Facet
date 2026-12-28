@@ -7,7 +7,7 @@
 #include <PhosphorControl/SearchEntry.h>
 #include <hosti18n.h>
 
-namespace PlasmaZones {
+namespace Facet {
 
 void addShellSearchEntries(PhosphorControl::SearchController& search)
 {
@@ -26,4 +26,4 @@ void addShellSearchEntries(PhosphorControl::SearchController& search)
     search.addEntry(entry);
 }
 
-} // namespace PlasmaZones
+} // namespace Facet

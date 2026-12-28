@@ -1,0 +1,13 @@
+{
+    "Id": "testapp",
+    "ApiVersion": 1,
+    "Name": "TestApp",
+    "Icon": "help-about",
+    "Version": "3.7.0",
+    "AppDirectory": "testapp",
+    "ReleaseNotes": "phosphor-works/testapp/whatsnew.json",
+    "IssuesUrl": "https://github.com/phosphorworks/Facet/issues",
+    "Pages": [
+        {"Id": "about", "Name": "About", "Icon": "help-about"}
+    ]
+}

@@ -3,7 +3,7 @@
 
 /**
  * @file test_settings_host.cpp
- * @brief Tests the host tier of the settings app (settings/host). Covers
+ * @brief Tests the host tier of Facet (host/). Covers
  *        command-line deep links, address mapping, navigation, staged-edit
  *        discard on exit, and SingleInstanceSocket activation.
  *
@@ -21,12 +21,14 @@
 #include <PhosphorControl/ModuleHost.h>
 #include <PhosphorControl/PageController.h>
 #include <PhosphorControl/PageRegistry.h>
+#include <PhosphorRegistry/PluginCatalog.h>
 
 #include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDir>
 #include <QFile>
+#include <QLocale>
 #include <QPointer>
 #include <QRegularExpression>
 #include <QScopeGuard>
@@ -219,8 +221,8 @@ private Q_SLOTS:
         QCOMPARE(Facet::deepLinkAddress(page, setting, section), address);
     }
 
-    /// The parser reads the short and long forms, and keeps the options that
-    /// the app adds.
+    /// The parser reads the short and long forms, including --module, and keeps
+    /// the options that the app adds.
     void commandLine_readsTheDeepLinkAndTheAppOptions()
     {
         Facet::HostCommandLine commandLine(QStringLiteral("Test"));
@@ -230,7 +232,201 @@ private Q_SLOTS:
                                             QStringLiteral("--section"), QStringLiteral("focus"),
                                             QStringLiteral("--check-pages")}));
         QCOMPARE(commandLine.address(), QStringLiteral("tiling#focus"));
+        QCOMPARE(commandLine.module(), QString());
         QVERIFY(commandLine.parser().isSet(appOption));
+    }
+
+    void deepLinkAddressWithModule_data()
+    {
+        QTest::addColumn<QString>("module");
+        QTest::addColumn<QString>("page");
+        QTest::addColumn<QString>("setting");
+        QTest::addColumn<QString>("section");
+        QTest::addColumn<QString>("address");
+        QTest::newRow("module alone") << QStringLiteral("placement") << QString() << QString() << QString()
+                                      << QStringLiteral("@module/placement");
+        QTest::newRow("module and unqualified page") << QStringLiteral("placement") << QStringLiteral("general")
+                                                     << QString() << QString() << QStringLiteral("placement:general");
+        QTest::newRow("module and already qualified page")
+            << QStringLiteral("placement") << QStringLiteral("other:about") << QString() << QString()
+            << QStringLiteral("other:about");
+        QTest::newRow("module page and setting")
+            << QStringLiteral("placement") << QStringLiteral("tiling") << QStringLiteral("gaps") << QString()
+            << QStringLiteral("placement:tiling#gaps");
+        QTest::newRow("module page and section") << QStringLiteral("placement") << QStringLiteral("tiling") << QString()
+                                                 << QStringLiteral("focus") << QStringLiteral("placement:tiling#focus");
+        QTest::newRow("module and anchor without page")
+            << QStringLiteral("placement") << QString() << QStringLiteral("gaps") << QString()
+            << QStringLiteral("@module/placement");
+    }
+
+    /// --module alone encodes a module deep link; combined with an unqualified
+    /// --page it qualifies the page id as <module>:<page> with any anchor.
+    void deepLinkAddressWithModule()
+    {
+        QFETCH(QString, module);
+        QFETCH(QString, page);
+        QFETCH(QString, setting);
+        QFETCH(QString, section);
+        QFETCH(QString, address);
+        if (page.isEmpty() && !(setting.isEmpty() && section.isEmpty())) {
+            QTest::ignoreMessage(QtWarningMsg, QRegularExpression(QStringLiteral("it requires --page")));
+        }
+        QCOMPARE(Facet::deepLinkAddress(module, page, setting, section), address);
+    }
+
+    /// HostCommandLine parses --module / -m alone and combined with --page and
+    /// --setting.
+    void commandLine_readsModuleOption()
+    {
+        {
+            Facet::HostCommandLine commandLine(QStringLiteral("Facet"));
+            QVERIFY(
+                commandLine.parse({QStringLiteral("facet"), QStringLiteral("--module"), QStringLiteral("lambent")}));
+            QCOMPARE(commandLine.module(), QStringLiteral("lambent"));
+            QCOMPARE(commandLine.address(), QStringLiteral("@module/lambent"));
+        }
+        {
+            Facet::HostCommandLine commandLine(QStringLiteral("Facet"));
+            QVERIFY(commandLine.parse({QStringLiteral("facet"), QStringLiteral("-m"), QStringLiteral("placement"),
+                                       QStringLiteral("--page"), QStringLiteral("general"), QStringLiteral("-s"),
+                                       QStringLiteral("theme")}));
+            QCOMPARE(commandLine.module(), QStringLiteral("placement"));
+            QCOMPARE(commandLine.address(), QStringLiteral("placement:general#theme"));
+        }
+    }
+
+    /// navigateTo("@module/<id>") opens the module's first visible page in
+    /// pagesInTreeOrder() respecting current mode, falling back to !advanced
+    /// via allowedInMode(), and falls back to @refused/<id> if registered.
+    void navigateTo_moduleResolvesFirstVisiblePageAndModeFallback()
+    {
+        PhosphorControl::ApplicationController app;
+        auto* registry = app.registry();
+        // Module group node (no QML)
+        app.registerPage(new StubPage(QStringLiteral("alpha")), QString(), QStringLiteral("Alpha"), QUrl());
+        // Hidden page first (must be skipped)
+        app.registerPage(new StubPage(QStringLiteral("alpha:hidden")), QStringLiteral("alpha"),
+                         QStringLiteral("Hidden"), QUrl(QStringLiteral("qrc:/hidden.qml")));
+        registry->setPageHidden(QStringLiteral("alpha:hidden"), true);
+        // Advanced-only page
+        app.registerPage(new StubPage(QStringLiteral("alpha:adv")), QStringLiteral("alpha"), QStringLiteral("Advanced"),
+                         QUrl(QStringLiteral("qrc:/adv.qml")), QString(), false, false,
+                         PhosphorControl::PageRegistry::PageVisibility::AdvancedOnly);
+        // Simple-only page
+        app.registerPage(new StubPage(QStringLiteral("alpha:simple")), QStringLiteral("alpha"),
+                         QStringLiteral("Simple"), QUrl(QStringLiteral("qrc:/simple.qml")), QString(), false, false,
+                         PhosphorControl::PageRegistry::PageVisibility::SimpleOnly);
+        // Module with only an advanced-only page (tests !advanced fallback)
+        app.registerPage(new StubPage(QStringLiteral("beta:only-adv")), QString(), QStringLiteral("Beta Adv"),
+                         QUrl(QStringLiteral("qrc:/beta.qml")), QString(), false, false,
+                         PhosphorControl::PageRegistry::PageVisibility::AdvancedOnly);
+        // Refused module diagnostic page
+        app.registerPage(new StubPage(PhosphorControl::ModuleHost::refusedPageId(QStringLiteral("broken"))), QString(),
+                         QStringLiteral("Broken"), QUrl(QStringLiteral("qrc:/refused.qml")));
+        // Hidden refused module diagnostic page (must not be returned)
+        const QString hiddenRefusedId = PhosphorControl::ModuleHost::refusedPageId(QStringLiteral("hidden-broken"));
+        app.registerPage(new StubPage(hiddenRefusedId), QString(), QStringLiteral("Hidden Broken"),
+                         QUrl(QStringLiteral("qrc:/refused.qml")));
+        registry->setPageHidden(hiddenRefusedId, true);
+        // Hidden parent with a child that is not directly hidden
+        app.registerPage(new StubPage(QStringLiteral("gamma")), QString(), QStringLiteral("Gamma"), QUrl());
+        registry->setPageHidden(QStringLiteral("gamma"), true);
+        app.registerPage(new StubPage(QStringLiteral("gamma:under-hidden")), QStringLiteral("gamma"),
+                         QStringLiteral("Under Hidden"), QUrl(QStringLiteral("qrc:/gamma-hidden.qml")));
+        app.registerPage(new StubPage(QStringLiteral("gamma:visible")), QString(), QStringLiteral("Visible"),
+                         QUrl(QStringLiteral("qrc:/gamma-visible.qml")));
+
+        Facet::SettingsHost host(&app);
+
+        // Simple mode: alpha picks alpha:simple; beta falls back to beta:only-adv
+        // and flips showAdvanced to true so the target page is reachable.
+        registry->setShowAdvanced(false);
+        QCOMPARE(host.firstPageForModule(QStringLiteral("alpha")), QStringLiteral("alpha:simple"));
+        host.navigateTo(QStringLiteral("@module/alpha"));
+        QCOMPARE(app.currentPageId(), QStringLiteral("alpha:simple"));
+        QVERIFY(!registry->showAdvanced());
+
+        QCOMPARE(host.firstPageForModule(QStringLiteral("beta")), QStringLiteral("beta:only-adv"));
+        host.navigateTo(QStringLiteral("@module/beta"));
+        QCOMPARE(app.currentPageId(), QStringLiteral("beta:only-adv"));
+        QVERIFY(registry->showAdvanced());
+
+        // Advanced mode: alpha picks alpha:adv; navigating directly to a
+        // simple-only page flips showAdvanced back to false.
+        registry->setShowAdvanced(true);
+        QCOMPARE(host.firstPageForModule(QStringLiteral("alpha")), QStringLiteral("alpha:adv"));
+        host.navigateTo(QStringLiteral("@module/alpha"));
+        QCOMPARE(app.currentPageId(), QStringLiteral("alpha:adv"));
+        QVERIFY(registry->showAdvanced());
+
+        host.navigateTo(QStringLiteral("alpha:simple"));
+        QCOMPARE(app.currentPageId(), QStringLiteral("alpha:simple"));
+        QVERIFY(!registry->showAdvanced());
+
+        // Hidden parent hides its descendants even when the child itself is
+        // not marked hidden; firstPageForModule skips to the visible sibling.
+        QCOMPARE(host.firstPageForModule(QStringLiteral("gamma")), QStringLiteral("gamma:visible"));
+        registry->setPageHidden(QStringLiteral("gamma:visible"), true);
+        QCOMPARE(host.firstPageForModule(QStringLiteral("gamma")), QString());
+
+        // Refused module: falls back to @refused/broken when visible, but
+        // skips a hidden @refused/hidden-broken page.
+        const QString refusedId = PhosphorControl::ModuleHost::refusedPageId(QStringLiteral("broken"));
+        QCOMPARE(host.firstPageForModule(QStringLiteral("broken")), refusedId);
+        host.navigateTo(QStringLiteral("@module/broken"));
+        QCOMPARE(app.currentPageId(), refusedId);
+        QCOMPARE(host.firstPageForModule(QStringLiteral("hidden-broken")), QString());
+
+        // Unknown module warns and keeps the current page unchanged.
+        QTest::ignoreMessage(QtWarningMsg, QRegularExpression(QStringLiteral("No navigable page found for module")));
+        host.navigateTo(QStringLiteral("@module/missing"));
+        QCOMPARE(app.currentPageId(), refusedId);
+    }
+
+    /// Qualified "<module>:<legacy-alias>#anchor" resolves the unqualified
+    /// alias only when the alias target belongs to the requested module, never
+    /// across module boundaries.
+    void navigateTo_qualifiedAliasFallbackRespectsModuleBoundary()
+    {
+        QVERIFY(QDir().mkpath(QStringLiteral(P_MODULE_STAGING_DIR)));
+        QTemporaryDir staging(QStringLiteral(P_MODULE_STAGING_DIR "/alias-plugins-XXXXXX"));
+        QVERIFY(staging.isValid());
+        const QString controlDir = staging.filePath(QStringLiteral("control"));
+        QVERIFY(QDir().mkpath(controlDir));
+        const QString targetPath = controlDir + QStringLiteral("/aliastest.so");
+        const QString sourcePath = QStringLiteral(P_ALIAS_MODULE_PLUGIN);
+        QVERIFY(::link(QFile::encodeName(sourcePath).constData(), QFile::encodeName(targetPath).constData()) == 0
+                || QFile::copy(sourcePath, targetPath));
+        const QFileDevice::Permissions mode = QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ExeOwner
+            | QFileDevice::ReadGroup | QFileDevice::ExeGroup | QFileDevice::ReadOther | QFileDevice::ExeOther;
+        QVERIFY(QFile::setPermissions(controlDir, mode));
+        QVERIFY(QFile::setPermissions(targetPath, mode));
+
+        PhosphorControl::ApplicationController app;
+        Facet::SettingsHost host(&app);
+        host.modules()->setSearchPaths({{controlDir, PhosphorRegistry::PluginOrigin::Development}});
+        host.modules()->setSentinelPath(staging.filePath(QStringLiteral("control-loading")));
+        host.modules()->setLiveReload(false);
+        host.modules()->setLocale(QLocale::c());
+        host.modules()->start();
+        QVERIFY(host.modules()->isPrepared(QStringLiteral("aliastest")));
+
+        QStringList opened;
+        host.setNavigator([&opened](const QString& address) {
+            opened.append(address);
+        });
+
+        // Unqualified alias + anchor still resolves.
+        host.navigateTo(QStringLiteral("legacy-alias#anchor"));
+        // Same-module qualified alias + anchor resolves within aliastest.
+        host.navigateTo(QStringLiteral("aliastest:legacy-alias#anchor"));
+        // Cross-module qualified alias does NOT cross into aliastest.
+        host.navigateTo(QStringLiteral("other:legacy-alias#anchor"));
+
+        QCOMPARE(opened,
+                 (QStringList{QStringLiteral("aliastest:target#anchor"), QStringLiteral("aliastest:target#anchor"),
+                              QStringLiteral("other:legacy-alias#anchor")}));
     }
 
     /// The default navigator opens the page in the ApplicationController and
@@ -403,7 +599,7 @@ private Q_SLOTS:
             tokens.append(token);
         });
 
-        QCOMPARE(primary.acquireOrForward({QStringLiteral("plasmazones-settings")}),
+        QCOMPARE(primary.acquireOrForward({QStringLiteral("facet")}),
                  Facet::HostLaunchController::AcquireResult::Primary);
 
         if (QDBusConnection::sessionBus().isConnected() && QDBusConnection::sessionBus().interface()) {
@@ -413,12 +609,32 @@ private Q_SLOTS:
 
         const auto secondaryResult =
             runSecondaryForward(socketPath,
-                                {QStringLiteral("plasmazones-settings"), QStringLiteral("--page"),
-                                 QStringLiteral("second"), QStringLiteral("--setting"), QStringLiteral("gaps")},
+                                {QStringLiteral("facet"), QStringLiteral("--page"), QStringLiteral("second"),
+                                 QStringLiteral("--setting"), QStringLiteral("gaps")},
                                 QStringLiteral("xdg-token-42"));
         QCOMPARE(secondaryResult, Facet::HostLaunchController::AcquireResult::Forwarded);
         QTRY_COMPARE(opened, QStringList{QStringLiteral("second#gaps")});
         QCOMPARE(tokens, QStringList{QStringLiteral("xdg-token-42")});
+
+        // Forwarding --module alone and --module with --page / --setting.
+        QCOMPARE(runSecondaryForward(socketPath,
+                                     {QStringLiteral("facet"), QStringLiteral("--module"), QStringLiteral("placement")},
+                                     QStringLiteral("xdg-token-43")),
+                 Facet::HostLaunchController::AcquireResult::Forwarded);
+        QTRY_COMPARE(opened, (QStringList{QStringLiteral("second#gaps"), QStringLiteral("@module/placement")}));
+
+        QCOMPARE(runSecondaryForward(socketPath,
+                                     {QStringLiteral("facet"), QStringLiteral("--module"), QStringLiteral("placement"),
+                                      QStringLiteral("--page"), QStringLiteral("general"), QStringLiteral("--setting"),
+                                      QStringLiteral("theme")},
+                                     QStringLiteral("xdg-token-44")),
+                 Facet::HostLaunchController::AcquireResult::Forwarded);
+        QTRY_COMPARE(opened,
+                     (QStringList{QStringLiteral("second#gaps"), QStringLiteral("@module/placement"),
+                                  QStringLiteral("placement:general#theme")}));
+        QCOMPARE(tokens,
+                 (QStringList{QStringLiteral("xdg-token-42"), QStringLiteral("xdg-token-43"),
+                              QStringLiteral("xdg-token-44")}));
     }
 
     /// The primary handles empty, anchor-only, help/version, and malformed
@@ -437,21 +653,20 @@ private Q_SLOTS:
         primary.setActivationHandler([&tokens](const QString& token) {
             tokens.append(token);
         });
-        QCOMPARE(primary.acquireOrForward({QStringLiteral("plasmazones-settings")}),
+        QCOMPARE(primary.acquireOrForward({QStringLiteral("facet")}),
                  Facet::HostLaunchController::AcquireResult::Primary);
 
         // Plain relaunch with no --page raises the window without changing pages.
-        QCOMPARE(runSecondaryForward(socketPath, {QStringLiteral("plasmazones-settings")}, QStringLiteral("tok-plain")),
+        QCOMPARE(runSecondaryForward(socketPath, {QStringLiteral("facet")}, QStringLiteral("tok-plain")),
                  Facet::HostLaunchController::AcquireResult::Forwarded);
         QTRY_COMPARE(tokens, QStringList{QStringLiteral("tok-plain")});
         QVERIFY(opened.isEmpty());
 
         // Anchor without --page warns and raises without changing pages.
         QTest::ignoreMessage(QtWarningMsg, QRegularExpression(QStringLiteral("it requires --page")));
-        QCOMPARE(runSecondaryForward(
-                     socketPath,
-                     {QStringLiteral("plasmazones-settings"), QStringLiteral("--setting"), QStringLiteral("gaps")},
-                     QStringLiteral("tok-anchor")),
+        QCOMPARE(runSecondaryForward(socketPath,
+                                     {QStringLiteral("facet"), QStringLiteral("--setting"), QStringLiteral("gaps")},
+                                     QStringLiteral("tok-anchor")),
                  Facet::HostLaunchController::AcquireResult::Forwarded);
         QTRY_COMPARE(tokens, (QStringList{QStringLiteral("tok-plain"), QStringLiteral("tok-anchor")}));
         QVERIFY(opened.isEmpty());
@@ -461,24 +676,21 @@ private Q_SLOTS:
              {QStringLiteral("--help"), QStringLiteral("-h"), QStringLiteral("--version"), QStringLiteral("-v")}) {
             QTest::ignoreMessage(QtWarningMsg,
                                  QRegularExpression(QStringLiteral("Ignoring forwarded --help or --version request")));
-            QCOMPARE(runSecondaryForward(socketPath, {QStringLiteral("plasmazones-settings"), flag},
-                                         QStringLiteral("tok-meta")),
+            QCOMPARE(runSecondaryForward(socketPath, {QStringLiteral("facet"), flag}, QStringLiteral("tok-meta")),
                      Facet::HostLaunchController::AcquireResult::Forwarded);
         }
 
         // Malformed arguments log a warning and do not navigate or raise.
         QTest::ignoreMessage(QtWarningMsg,
                              QRegularExpression(QStringLiteral("Ignoring invalid forwarded settings arguments")));
-        QCOMPARE(runSecondaryForward(socketPath,
-                                     {QStringLiteral("plasmazones-settings"), QStringLiteral("--unknown-option")},
+        QCOMPARE(runSecondaryForward(socketPath, {QStringLiteral("facet"), QStringLiteral("--unknown-option")},
                                      QStringLiteral("tok-bad")),
                  Facet::HostLaunchController::AcquireResult::Forwarded);
 
         // Deterministic FIFO sentinel confirms earlier bad requests ran and
         // produced neither navigation nor window activation.
-        QCOMPARE(
-            runSecondaryForward(socketPath, {QStringLiteral("plasmazones-settings")}, QStringLiteral("tok-after-bad")),
-            Facet::HostLaunchController::AcquireResult::Forwarded);
+        QCOMPARE(runSecondaryForward(socketPath, {QStringLiteral("facet")}, QStringLiteral("tok-after-bad")),
+                 Facet::HostLaunchController::AcquireResult::Forwarded);
         QTRY_COMPARE(
             tokens,
             (QStringList{QStringLiteral("tok-plain"), QStringLiteral("tok-anchor"), QStringLiteral("tok-after-bad")}));
@@ -499,12 +711,12 @@ private Q_SLOTS:
         primary.setActivationHandler([&tokens](const QString& token) {
             tokens.append(token);
         });
-        QCOMPARE(primary.acquireOrForward({QStringLiteral("plasmazones-settings")}),
+        QCOMPARE(primary.acquireOrForward({QStringLiteral("facet")}),
                  Facet::HostLaunchController::AcquireResult::Primary);
 
         QCOMPARE(runSecondaryForward(socketPath,
-                                     {QStringLiteral("plasmazones-settings"), QStringLiteral("--page"),
-                                      QStringLiteral("second"), QStringLiteral("--setting"), QStringLiteral("gaps")},
+                                     {QStringLiteral("facet"), QStringLiteral("--page"), QStringLiteral("second"),
+                                      QStringLiteral("--setting"), QStringLiteral("gaps")},
                                      QStringLiteral("tok-parked")),
                  Facet::HostLaunchController::AcquireResult::Forwarded);
         QCoreApplication::processEvents();
@@ -539,7 +751,7 @@ private Q_SLOTS:
             releaser->wait();
         });
         Facet::HostLaunchController recovered(retrySocket);
-        QCOMPARE(recovered.acquireOrForward({QStringLiteral("plasmazones-settings")}, QString(), 2000),
+        QCOMPARE(recovered.acquireOrForward({QStringLiteral("facet")}, QString(), 2000),
                  Facet::HostLaunchController::AcquireResult::Primary);
 
         // Unreachable holder keeps the lock past retryWaitMs.
@@ -550,7 +762,7 @@ private Q_SLOTS:
             ::close(heldFd);
         });
         Facet::HostLaunchController blocked(heldSocket);
-        QCOMPARE(blocked.acquireOrForward({QStringLiteral("plasmazones-settings")}, QString(), 50),
+        QCOMPARE(blocked.acquireOrForward({QStringLiteral("facet")}, QString(), 50),
                  Facet::HostLaunchController::AcquireResult::Failed);
     }
 
@@ -568,16 +780,14 @@ private Q_SLOTS:
         host.setNavigator([&opened](const QString& address) {
             opened.append(address);
         });
-        QCOMPARE(host.claimInstance({QStringLiteral("plasmazones-settings")}, QString(), socketPath),
+        QCOMPARE(host.claimInstance({QStringLiteral("facet")}, QString(), socketPath),
                  Facet::HostLaunchController::AcquireResult::Primary);
-        QCOMPARE(host.claimInstance({QStringLiteral("plasmazones-settings")}, QString(), socketPath),
+        QCOMPARE(host.claimInstance({QStringLiteral("facet")}, QString(), socketPath),
                  Facet::HostLaunchController::AcquireResult::Primary);
 
-        QCOMPARE(
-            runSecondaryForward(socketPath,
-                                {QStringLiteral("plasmazones-settings"), QStringLiteral("-p"), QStringLiteral("first")},
-                                QString()),
-            Facet::HostLaunchController::AcquireResult::Forwarded);
+        QCOMPARE(runSecondaryForward(
+                     socketPath, {QStringLiteral("facet"), QStringLiteral("-p"), QStringLiteral("first")}, QString()),
+                 Facet::HostLaunchController::AcquireResult::Forwarded);
         QTRY_COMPARE(opened, QStringList{QStringLiteral("first")});
     }
 };

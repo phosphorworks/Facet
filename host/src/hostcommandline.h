@@ -18,9 +18,18 @@ namespace Facet {
 /// without a page is ignored with a warning, because it cannot open.
 [[nodiscard]] QString deepLinkAddress(const QString& page, const QString& setting, const QString& section);
 
+/// The deep-link address of a launch with an optional @p module id:
+/// - @p module alone returns "@module/<module>".
+/// - @p module with an unqualified @p page (no ':') qualifies it as
+///   "<module>:<page>", with an optional "#anchor".
+/// - @p module with an already-qualified @p page preserves @p page as given.
+/// - Empty @p module behaves as deepLinkAddress(page, setting, section).
+[[nodiscard]] QString deepLinkAddress(const QString& module, const QString& page, const QString& setting,
+                                      const QString& section);
+
 /// The command line of the host: --help, --version and the deep link
-/// (--page, --setting, --section). The app adds its own options through
-/// parser() before process().
+/// (--module, --page, --setting, --section). The app adds its own options
+/// through parser() before process().
 class HostCommandLine
 {
 public:
@@ -52,6 +61,9 @@ public:
     /// or -v.
     [[nodiscard]] bool isHelpOrVersion() const;
 
+    /// The module id passed to --module, or empty when omitted.
+    [[nodiscard]] QString module() const;
+
     /// The deep-link address of the arguments (deepLinkAddress()).
     [[nodiscard]] QString address() const;
 
@@ -59,6 +71,7 @@ private:
     QCommandLineParser m_parser;
     QCommandLineOption m_help;
     QCommandLineOption m_version;
+    QCommandLineOption m_module;
     QCommandLineOption m_page;
     QCommandLineOption m_setting;
     QCommandLineOption m_section;

@@ -1,12 +1,12 @@
 # SPDX-FileCopyrightText: 2026 Phosphor Works Team
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
-# plasmazones_settings_host_firewall(TARGETS <target>...
-#                                    [LIBRARY_DIRS <dir>...]
-#                                    [LIBRARY_PACKAGES <package>...])
+# facet_settings_host_firewall(TARGETS <target>...
+#                              [LIBRARY_DIRS <dir>...]
+#                              [LIBRARY_PACKAGES <package>...])
 #
-# The firewall of the settings host (settings/host). The host is the part of
-# the settings app that every module plugin runs in, so it builds on
+# The firewall of the settings host (host/). The host is the part of
+# Facet that every module plugin runs in, so it builds on
 # phosphor-libs and Qt only. It loads the shared QML modules at run time from
 # the import directory and links none of them. Its link closure reaches
 # nothing else, and it compiles with no include directory of the app. Call it
@@ -20,7 +20,7 @@
 #   imported <package>::<name> target is allowed. Only the packages named are
 #   allowed, so a host that links a library of phosphor-libs that the list
 #   does not name passes with LIBRARY_DIRS and fails with LIBRARY_PACKAGES.
-#   Add the package to the list (PLASMAZONES_PHOSPHOR_PACKAGES) first.
+#   Add the package to the list (FACET_PHOSPHOR_PACKAGES) first.
 #
 # Qt's imported targets are allowed, and so is everything that they and the
 # allowed libraries link (Qt's wrappers of system libraries, the third-party
@@ -33,14 +33,14 @@
 # The allowed closure names each link item as that module does
 # (_phosphor_link_firewall_item), so both walks agree.
 
-function(plasmazones_settings_host_firewall)
+function(facet_settings_host_firewall)
     cmake_parse_arguments(arg "" "" "TARGETS;LIBRARY_DIRS;LIBRARY_PACKAGES" ${ARGN})
     if(arg_UNPARSED_ARGUMENTS OR NOT arg_TARGETS OR NOT (arg_LIBRARY_DIRS OR arg_LIBRARY_PACKAGES))
-        message(FATAL_ERROR "plasmazones_settings_host_firewall: TARGETS <target>... and LIBRARY_DIRS <dir>... "
+        message(FATAL_ERROR "facet_settings_host_firewall: TARGETS <target>... and LIBRARY_DIRS <dir>... "
                             "or LIBRARY_PACKAGES <package>..., got: ${ARGN}")
     endif()
     if(NOT COMMAND phosphor_link_firewall OR NOT COMMAND _phosphor_link_firewall_item)
-        message(FATAL_ERROR "plasmazones_settings_host_firewall needs phosphor_link_firewall: include "
+        message(FATAL_ERROR "facet_settings_host_firewall needs phosphor_link_firewall: include "
                             "PhosphorLinkFirewall.cmake of phosphor-libs first")
     endif()
 
@@ -106,7 +106,7 @@ function(plasmazones_settings_host_firewall)
         NO_APP
         ALLOW ${_allow}
         REASON "The settings host builds on phosphor-libs and Qt only, so that the \
-modules it loads find nothing of an app in it (settings/host/cmake/SettingsHostFirewall.cmake). An app gives \
+modules it loads find nothing of an app in it (host/cmake/SettingsHostFirewall.cmake). An app gives \
 the host what is its own at run time."
     )
 endfunction()

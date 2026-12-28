@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 Phosphor Works Team
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
-# The host of the fixture, set up as settings/host/CMakeLists.txt sets up the
+# The host of the fixture, set up as host/CMakeLists.txt sets up the
 # real host: a project of its own, without the include directories of the
 # directories above, and the host firewall.
 
@@ -35,4 +35,4 @@ elseif(FIXTURE_CASE STREQUAL "app_include")
     target_include_directories(fixture_host PRIVATE "${CMAKE_SOURCE_DIR}/app-include")
 endif()
 
-plasmazones_settings_host_firewall(TARGETS fixture_host ${_libraries})
+facet_settings_host_firewall(TARGETS fixture_host ${_libraries})

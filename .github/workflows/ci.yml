@@ -1,0 +1,35 @@
+# SPDX-FileCopyrightText: 2026 Phosphor Works Team
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Pull request and main CI. The jobs (Arch, Arch Clang, Fedora, Lint, Pins,
+# Nix) come from the shared C++ CI of the workspace repository
+# (.github/workflows/cpp-ci.yml). This file passes only what differs here.
+
+name: CI
+
+on:
+  push:
+    branches: [main, 'v[0-9]+.[0-9]+']
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ci:
+    name: CI
+    # The jobs delete their older caches.
+    permissions:
+      actions: write
+      contents: read
+    uses: phosphorworks/workspace/.github/workflows/cpp-ci.yml@v14
+    with:
+      pin-file: cmake/FacetDependencies.cmake
+      fedora: true
+      nix-verify: test -x result/bin/facet && QT_QPA_PLATFORM=offscreen result/bin/facet --version

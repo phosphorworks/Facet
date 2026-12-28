@@ -115,7 +115,36 @@ void SettingsHost::navigateTo(const QString& address)
     if (address.isEmpty()) {
         return;
     }
-    QString target = m_modules ? m_modules->resolvePageAlias(address) : address;
+    QString target;
+    constexpr QLatin1String kModulePrefix("@module/");
+    if (address.startsWith(kModulePrefix)) {
+        const QString moduleId = address.mid(kModulePrefix.size());
+        target = firstPageForModule(moduleId);
+        if (target.isEmpty()) {
+            qCWarning(lcHost) << "No navigable page found for module:" << moduleId;
+            return;
+        }
+    } else {
+        target = m_modules ? m_modules->resolvePageAlias(address) : address;
+        // When --module qualified a legacy alias (e.g. "placement:tiling") that
+        // is not itself a page id or qualified alias, fall back to resolving
+        // the unqualified alias while keeping any "#anchor" suffix.
+        if (m_modules && target == address) {
+            const qsizetype hash = address.indexOf(QLatin1Char('#'));
+            const QString pagePart = hash < 0 ? address : address.left(hash);
+            const qsizetype colon = pagePart.indexOf(QLatin1Char(':'));
+            const bool isKnownPage =
+                m_controller && m_controller->registry() && m_controller->registry()->hasPage(pagePart);
+            if (colon > 0 && !isKnownPage) {
+                const QString requestedPrefix = pagePart.left(colon + 1);
+                const QString unqualified = address.mid(colon + 1);
+                const QString aliased = m_modules->resolvePageAlias(unqualified);
+                if (aliased != unqualified && aliased.startsWith(requestedPrefix)) {
+                    target = aliased;
+                }
+            }
+        }
+    }
     if (m_addressMap) {
         target = m_addressMap(target);
     }
@@ -148,6 +177,40 @@ QString SettingsHost::defaultStartAddress() const
     return fallback;
 }
 
+QString SettingsHost::firstPageForModule(const QString& moduleId) const
+{
+    if (moduleId.isEmpty() || !m_controller || !m_controller->registry()) {
+        return {};
+    }
+    const PhosphorControl::PageRegistry* registry = m_controller->registry();
+    const bool advanced = registry->showAdvanced();
+    const QString prefix = moduleId + QLatin1Char(':');
+    QString fallback;
+    for (const PhosphorControl::PageRegistry::Entry* entry : registry->pagesInTreeOrder()) {
+        if (!entry || entry->qmlSource.isEmpty() || entry->isHidden) {
+            continue;
+        }
+        if (!entry->id.startsWith(prefix)) {
+            continue;
+        }
+        if (registry->allowedInMode(entry->id, advanced)) {
+            return entry->id;
+        }
+        if (fallback.isEmpty() && registry->allowedInMode(entry->id, !advanced)) {
+            fallback = entry->id;
+        }
+    }
+    if (!fallback.isEmpty()) {
+        return fallback;
+    }
+    const QString refusedId = PhosphorControl::ModuleHost::refusedPageId(moduleId);
+    if (registry->hasPage(refusedId)
+        && (registry->allowedInMode(refusedId, advanced) || registry->allowedInMode(refusedId, !advanced))) {
+        return refusedId;
+    }
+    return {};
+}
+
 void SettingsHost::navigateController(const QString& address)
 {
     if (!m_controller) {
@@ -156,6 +219,13 @@ void SettingsHost::navigateController(const QString& address)
     const qsizetype hash = address.indexOf(QLatin1Char('#'));
     const QString page = hash < 0 ? address : address.left(hash);
     const QString anchor = hash < 0 ? QString() : address.mid(hash + 1);
+    if (PhosphorControl::PageRegistry* registry = m_controller->registry()) {
+        const bool advanced = registry->showAdvanced();
+        if (registry->hasPage(page) && !registry->allowedInMode(page, advanced)
+            && registry->allowedInMode(page, !advanced)) {
+            registry->setShowAdvanced(!advanced);
+        }
+    }
     // The anchor first: the page takes it when it is built, and the page
     // change below builds it.
     m_controller->setPendingAnchor(page, anchor);

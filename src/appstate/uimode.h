@@ -7,7 +7,7 @@ namespace PhosphorControl {
 class PageRegistry;
 }
 
-namespace PlasmaZones::UiMode {
+namespace Facet::UiMode {
 
 /// The simple or advanced mode of the settings app, as the app's QSettings
 /// keep it between runs. A first run is simple.
@@ -19,4 +19,4 @@ bool storedAdvanced();
 /// opens in the stored mode.
 void keep(PhosphorControl::PageRegistry& registry);
 
-} // namespace PlasmaZones::UiMode
+} // namespace Facet::UiMode

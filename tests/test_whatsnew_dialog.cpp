@@ -32,7 +32,7 @@
 
 #include <unistd.h>
 
-using namespace PlasmaZones;
+using namespace Facet;
 
 namespace {
 
@@ -115,20 +115,23 @@ public:
     }
 };
 
-QString stagedPlasmaZonesPluginDir()
+QString stagedTestModulePluginDir()
 {
-    static QTemporaryDir staging(QStringLiteral(P_MODULE_STAGING_DIR "/whatsnew-plugins-XXXXXX"));
+    static std::unique_ptr<QTemporaryDir> staging;
     static const QString dir = [] {
-        QDir().mkpath(QStringLiteral(P_MODULE_STAGING_DIR));
-        if (!staging.isValid()) {
+        if (!QDir().mkpath(QStringLiteral(P_MODULE_STAGING_DIR))) {
             return QString();
         }
-        const QString controlDir = staging.filePath(QStringLiteral("control"));
+        staging = std::make_unique<QTemporaryDir>(QStringLiteral(P_MODULE_STAGING_DIR "/whatsnew-plugins-XXXXXX"));
+        if (!staging->isValid()) {
+            return QString();
+        }
+        const QString controlDir = staging->filePath(QStringLiteral("control"));
         if (!QDir().mkpath(controlDir)) {
             return QString();
         }
-        const QString target = controlDir + QStringLiteral("/plasmazones.so");
-        const QString source = QStringLiteral(P_PLASMAZONES_MODULE_PLUGIN);
+        const QString target = controlDir + QStringLiteral("/testapp.so");
+        const QString source = QStringLiteral(P_TEST_MODULE_PLUGIN);
         if (::link(QFile::encodeName(source).constData(), QFile::encodeName(target).constData()) != 0
             && !QFile::copy(source, target)) {
             return QString();
@@ -140,6 +143,16 @@ QString stagedPlasmaZonesPluginDir()
         return controlDir;
     }();
     return dir;
+}
+
+bool installFixtureReleaseNotes(const QString& dataRoot)
+{
+    const QString dest = dataRoot + QStringLiteral("/phosphor-works/testapp/whatsnew.json");
+    if (!QDir().mkpath(QFileInfo(dest).absolutePath())) {
+        return false;
+    }
+    QFile::remove(dest);
+    return QFile::copy(QStringLiteral(P_SOURCE_DIR "/tests/fixtures/whatsnew.json"), dest);
 }
 
 QQuickItem* findChildItem(QQuickItem* root, const std::function<bool(QQuickItem*)>& pred)
@@ -214,7 +227,7 @@ void setUpTestEngine(QQmlEngine& engine, QList<QQmlError>& qmlWarnings, QObject*
     engine.rootContext()->setContextProperty(QStringLiteral("testWhatsNew"), whatsNew);
     engine.rootContext()->setContextProperty(
         QStringLiteral("testDialogUrl"),
-        QUrl::fromLocalFile(QStringLiteral(P_SOURCE_DIR "/settings/qml/dialogs/WhatsNewDialog.qml")));
+        QUrl::fromLocalFile(QStringLiteral(P_SOURCE_DIR "/qml/dialogs/WhatsNewDialog.qml")));
 }
 
 } // namespace
@@ -224,21 +237,18 @@ class TestWhatsNewDialog : public QObject
     Q_OBJECT
 
 private Q_SLOTS:
-    void initTestCase()
-    {
-        qputenv("PHOSPHOR_PLACEMENT_SOCKET", "/nonexistent/phosphor-placement-whatsnew-test.sock");
-    }
-
     void loadsRendersAndHandlesKeysClicksIssuesAndBadges()
     {
-        const QString pluginDir = stagedPlasmaZonesPluginDir();
+        const QString pluginDir = stagedTestModulePluginDir();
         QVERIFY(!pluginDir.isEmpty());
 
         QTemporaryDir dir;
         QVERIFY(dir.isValid());
         const ScopedXdgGuard xdgGuard(dir);
+        const QString dataRoot = dir.filePath(QStringLiteral("data"));
+        QVERIFY(installFixtureReleaseNotes(dataRoot));
         const QString stateRoot = dir.filePath(QStringLiteral("state"));
-        const QString statePath = stateRoot + QStringLiteral("/phosphor-works/plasmazones/whatsnew.json");
+        const QString statePath = stateRoot + QStringLiteral("/phosphor-works/testapp/whatsnew.json");
         QVERIFY(QDir().mkpath(QFileInfo(statePath).absolutePath()));
         {
             QFile stateFile(statePath);
@@ -253,14 +263,14 @@ private Q_SLOTS:
         modules.setLiveReload(false);
         modules.setLocale(QLocale::c());
         modules.start();
-        QVERIFY(modules.isPrepared(QStringLiteral("plasmazones")));
+        QVERIFY(modules.moduleIds().contains(QStringLiteral("testapp")));
 
         // Declare openedUrls before whatsNew so the opener lambda never outlives it.
         QList<QUrl> openedUrls;
-        WhatsNew whatsNew(&modules, {}, stateRoot);
+        WhatsNew whatsNew(&modules, {dataRoot}, stateRoot);
         QVERIFY(!whatsNew.failed());
         QVERIFY(whatsNew.hasUnseen());
-        QVERIFY(whatsNew.isModuleUnseen(QStringLiteral("plasmazones")));
+        QVERIFY(whatsNew.isModuleUnseen(QStringLiteral("testapp")));
         whatsNew.setUrlOpener([&openedUrls](const QUrl& url) {
             openedUrls.append(url);
             return true;
@@ -292,9 +302,9 @@ private Q_SLOTS:
                 PhosphorDesign.Badge {
                     id: aboutUnseenBadge
                     objectName: "aboutUnseenBadge"
-                    // Mirrors AboutPage.qml: read hasUnseen first so QML tracks
+                    // Mirrors module About pages: read hasUnseen first so QML tracks
                     // hasUnseenChanged before calling the Q_INVOKABLE.
-                    visible: testWhatsNew.hasUnseen && testWhatsNew.isModuleUnseen("plasmazones")
+                    visible: testWhatsNew.hasUnseen && testWhatsNew.isModuleUnseen("testapp")
                     shown: visible
                 }
 
@@ -309,7 +319,7 @@ private Q_SLOTS:
                     id: sidebarBadgeLoader
                     objectName: "sidebarBadgeLoader"
                     property QtObject modelData: QtObject {
-                        readonly property string pageId: "plasmazones:about"
+                        readonly property string pageId: "testapp:about"
                     }
                     sourceComponent: testWhatsNew.hasUnseen ? unseenAboutBadge : null
                 }
@@ -368,7 +378,7 @@ private Q_SLOTS:
         hostTrigger->forceActiveFocus();
         QTRY_VERIFY(hostTrigger->hasActiveFocus());
 
-        // Both About badge (using hasUnseen && isModuleUnseen("plasmazones")) and
+        // Both About badge (using hasUnseen && isModuleUnseen("testapp")) and
         // sidebar delegate badge start visible while unseen; unrelated modules stay hidden.
         QVERIFY(aboutBadge->isVisible());
         QVERIFY(aboutBadge->property("shown").toBool());
@@ -387,7 +397,7 @@ private Q_SLOTS:
         QVERIFY(QMetaObject::invokeMethod(dialog, "open"));
         QTRY_VERIFY(dialog->property("opened").toBool());
         QVERIFY(!whatsNew.hasUnseen());
-        QVERIFY(!whatsNew.isModuleUnseen(QStringLiteral("plasmazones")));
+        QVERIFY(!whatsNew.isModuleUnseen(QStringLiteral("testapp")));
         QVERIFY(!aboutBadge->isVisible());
         QVERIFY(!aboutBadge->property("shown").toBool());
         QVERIFY(sidebarLoader->property("item").value<QQuickItem*>() == nullptr);
@@ -434,8 +444,7 @@ private Q_SLOTS:
         QTRY_VERIFY(issueLink->hasActiveFocus());
         QTest::keyClick(window, Qt::Key_Return);
         QCoreApplication::processEvents();
-        QCOMPARE(openedUrls,
-                 QList<QUrl>{QUrl(QStringLiteral("https://github.com/phosphorworks/PlasmaZones/issues/163"))});
+        QCOMPARE(openedUrls, QList<QUrl>{QUrl(QStringLiteral("https://github.com/phosphorworks/Facet/issues/163"))});
         QVERIFY(dialog->property("visible").toBool());
 
         // Focus SearchField's clearButton and keyboard-activate it so it hides while focused.
@@ -558,12 +567,14 @@ private Q_SLOTS:
 
     void clampsGracefullyInShortAndZeroSizedHostWindows()
     {
-        const QString pluginDir = stagedPlasmaZonesPluginDir();
+        const QString pluginDir = stagedTestModulePluginDir();
         QVERIFY(!pluginDir.isEmpty());
 
         QTemporaryDir dir;
         QVERIFY(dir.isValid());
         const ScopedXdgGuard xdgGuard(dir);
+        const QString dataRoot = dir.filePath(QStringLiteral("data"));
+        QVERIFY(installFixtureReleaseNotes(dataRoot));
         PhosphorControl::ApplicationController app;
         PhosphorControl::ModuleHost modules(&app);
         modules.setSearchPaths({{pluginDir, PhosphorRegistry::PluginOrigin::Development}});
@@ -571,9 +582,9 @@ private Q_SLOTS:
         modules.setLiveReload(false);
         modules.setLocale(QLocale::c());
         modules.start();
-        QVERIFY(modules.isPrepared(QStringLiteral("plasmazones")));
+        QVERIFY(modules.moduleIds().contains(QStringLiteral("testapp")));
 
-        WhatsNew whatsNew(&modules, {}, dir.filePath(QStringLiteral("state")));
+        WhatsNew whatsNew(&modules, {dataRoot}, dir.filePath(QStringLiteral("state")));
         QVERIFY(!whatsNew.failed());
 
         QList<QQmlError> qmlWarnings;

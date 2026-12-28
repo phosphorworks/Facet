@@ -9,7 +9,7 @@
 
 #include <utility>
 
-namespace PlasmaZones {
+namespace Facet {
 
 WhatsNew::WhatsNew(PhosphorControl::ModuleHost* host, QObject* parent)
     : WhatsNew(host, {}, {}, parent)
@@ -93,4 +93,4 @@ bool WhatsNew::openIssue(const QString& number, const QString& appName) const
     return m_urlOpener(url);
 }
 
-} // namespace PlasmaZones
+} // namespace Facet

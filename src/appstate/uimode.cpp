@@ -9,7 +9,7 @@
 #include <QSettings>
 #include <QString>
 
-namespace PlasmaZones::UiMode {
+namespace Facet::UiMode {
 
 namespace {
 
@@ -33,4 +33,4 @@ void keep(PhosphorControl::PageRegistry& registry)
     });
 }
 
-} // namespace PlasmaZones::UiMode
+} // namespace Facet::UiMode

@@ -20,38 +20,44 @@ fit each prompt.
 
 ## Overview
 
-Facet is the one settings app of the phosphor-works suite. Every app plugs its settings into it as a Facet module,
-the way a KCM plugs into System Settings. Facet itself is the host: one window, the sidebar, search, Apply, single
-instance and deep links. It knows nothing about any one app.
+Facet is the settings application of the phosphor-works suite (`org.phosphor_works.Facet`, binary `facet`). Each app
+plugs its settings into Facet as a `phosphor-control` module plugin. Facet owns the window shell, sidebar navigation,
+global search, and staged Apply and Discard controls. It also owns single-instance Unix socket activation and deep
+links (`--module`, `--page`, `--setting`, `--section`).
 
-### State
-
-The repository has no code yet. Facet grows out of PlasmaZones' settings app (`settings/src`) and
-`phosphor-control` in phosphor-libs, in phase 2 of the Phosphor Split Plan. It leaves PlasmaZones in phase 6c,
-after phase 2 step 5 splits the settings app into the host, the placement module and the PlasmaZones module.
-
-### The design
-
-- The module contract lives in `phosphor-control` (core library): a versioned Qt plugin interface plus JSON metadata
-  (id, name, icon, category, parent, keywords, order). A module contributes `PageController`s, `StagingDomain`s, its
-  QML pages and its search entries.
-- Facet loads modules from `<plugindir>/phosphor-works/facet/`. An app's module ships in the app's package and
-  depends on `facet` at run time, not at build time. The placement module ships as `phosphor-placement-settings`.
-- Each module owns its settings storage and can edit settings whether or not its host runs.
-- A page or section is never copied: a module extends another module's pages and categories instead.
-- D-Bus is for Facet's single instance and deep links, under `org.phosphor_works`.
+The Facet build also compiles and installs the shared `placement.so` control module from `phosphor-engine-libs`
+(shipped as a separate package, `phosphor-placement-settings`, by packaging recipes). The `facet` executable itself
+links zero engine or app libraries, enforced by `phosphor_link_firewall`.
 
 ## Layout
 
-There is no code yet, so there is no layout to describe.
+| Path | What |
+| --- | --- |
+| `CMakeLists.txt` | Root build for `facet`, `facet_host`, `placement.so`, shared QML modules, ABI manifests, icons, and tests |
+| `cmake/FacetDependencies.cmake` | Pinned archives (`phosphor-libs`, `phosphor-engine-libs`, `phosphor-components`, `branding`) and offline fetch script |
+| `cmake/FacetCatalogs.cmake` | Qt Linguist catalog compilation (`facet_*.qm`, `control-module-placement_*.qm`) and `update-ts` target |
+| `host/` | App-neutral host tier (`facet_host`): CLI parsing, `SettingsHost`, `HostLaunchController`, and `SettingsHostFirewall.cmake` |
+| `src/` | Application entry point (`main.cpp`), shell helpers (`src/app/`), and persisted window/mode/migration/release-notes state (`src/appstate/`) |
+| `qml/` | Window shell (`Main.qml`), global search (`components/GlobalSearchField.qml`), and shell dialogs (`dialogs/`) |
+| `data/` | Desktop entry (`org.phosphor_works.Facet.desktop`), AppStream metainfo, and `.ts` translation catalogs |
+| `tests/` | Unit tests for the host tier, host firewall (9 cases), shell state and contracts, What is new dialog, catalogs, and `--check-pages` |
+| `tools/` | `qml-i18n-stubs.py` for extracting QML `i18n()` calls with `lupdate` |
+| `flake.nix`, `nix/` | Nix flake and derivations (`nix/package.nix`, `nix/phosphor-libs.nix`) |
 
 ## Build and test
 
-There is no build, no CI and no tests yet.
+- Standalone build and full test suite: `../workspace/tools/run-slot cmake --workflow --preset dev`
+- Build with non-unity and no PCH gate:
+  `cmake --preset dev -B build-nounity -DCMAKE_UNITY_BUILD=OFF && ../workspace/tools/run-slot cmake --build build-nounity -j12`
+- Build `facet_modules` to stage `placement.so` into `build/plugins/control/placement.so`. Then run
+  `PHOSPHOR_WORKS_PLUGIN_PATH=$PWD/build/plugins build/bin/facet` or `test_settings_page_check`.
+- Update translation `.ts` files: `cmake --build build --target update-ts`
 
 ## Rules
 
-### When code lands
-
-Add the layout, the build and test commands, the CI and the app ID to this file. Facet is an app: its code is
-`GPL-3.0-or-later`. Add it to the workspace superbuild with a `facet` preset.
+- Keep `facet_host` (`host/`) free of app and engine dependencies. `SettingsHostFirewall.cmake` enforces this at
+  configure time.
+- Keep `facet` free of app and engine libraries. `phosphor_link_firewall(facet ...)` enforces this at configure time.
+- Facet is an app. Its code and tests use `GPL-3.0-or-later`. Its AppStream metainfo and config files use `CC0-1.0`.
+- Install both ABI capability manifests (`facet-abi.txt` and `placement-abi.txt`) under
+  `${KDE_INSTALL_DATADIR}/phosphor-works/facet/` so packaging recipes read exact digests.

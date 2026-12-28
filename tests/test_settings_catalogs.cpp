@@ -3,16 +3,9 @@
 
 /**
  * @file test_settings_catalogs.cpp
- * @brief Each part of the settings app has its catalog, and the strings of a
- *        part are translated from it.
- *
- * settings/cmake/SettingsCatalogs.cmake gives the part of each file: the placement module
- * of phosphor-engine-libs, the plasmazones module or the app shell (facet).
- * The build compiles one catalog for each part, and the settings app loads
- * them with the plasmazones catalog of the other programs. The cases load the
- * German catalogs of the build and check one string of each part in its
- * context, and that a string that only the settings app uses left the
- * plasmazones catalog.
+ * @brief Verifies that the compiled catalogs for Facet (`facet`) and the
+ *        placement control module (`control-module-placement`) resolve
+ *        translations in their respective contexts.
  */
 
 #include <QTest>
@@ -45,26 +38,16 @@ private Q_SLOTS:
                  QStringLiteral("Bildschirmanzeige"));
     }
 
-    /// The Rendering section of the General page, a section of the
-    /// plasmazones module.
-    void plasmazones_translatesItsSections()
-    {
-        QCOMPARE(german(QStringLiteral("control-module-plasmazones"), "Stop the daemon to change rendering settings."),
-                 QStringLiteral("Halten Sie den Dienst an, um die Rendering-Einstellungen zu ändern."));
-    }
-
-    /// The global search field of the window of the app shell.
+    /// The global search field of the Facet window shell.
     void facet_translatesTheShell()
     {
         QCOMPARE(german(QStringLiteral("facet"), "Search settings"), QStringLiteral("Einstellungen durchsuchen"));
     }
 
-    /// A string that only the settings app uses is in its catalogs, not in
-    /// the plasmazones catalog of the other programs.
-    void plasmazones_hasNoSettingsOnlyString()
+    /// Placement-only strings stay in control-module-placement, not facet.
+    void facet_hasNoPlacementOnlyString()
     {
-        QCOMPARE(german(QStringLiteral("plasmazones"), "On-Screen Display"), QString());
-        QCOMPARE(german(QStringLiteral("plasmazones"), "On-Screen Display", "PhosphorPlacementSettings"), QString());
+        QCOMPARE(german(QStringLiteral("facet"), "On-Screen Display", "PhosphorPlacementSettings"), QString());
     }
 };
 
