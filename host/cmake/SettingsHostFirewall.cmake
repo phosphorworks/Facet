@@ -101,7 +101,7 @@ function(facet_settings_host_firewall)
         list(APPEND _allow "^${_escaped}$")
     endforeach()
 
-    phosphor_link_firewall(settings-host
+    phosphor_link_firewall(facet-settings-host
         TARGETS ${arg_TARGETS}
         NO_APP
         ALLOW ${_allow}

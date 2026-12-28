@@ -57,13 +57,13 @@ set(_facet_host_firewall_cases
     # case                 expected output
     clean                  ""
     packages_clean         ""
-    qml_module_link        "Firewall settings-host: fixture_host reaches FakeQmlShared, which matches none of the allowed patterns"
-    packages_other_link    "Firewall settings-host: fixture_host reaches OtherPkg::Lib, which matches none of the allowed patterns"
-    app_link               "Firewall settings-host: fixture_host reaches app_core, which matches none of the allowed patterns"
-    page_link              "Firewall settings-host: fixture_host reaches app_pages, which matches none of the allowed patterns.*fixture_host -> app_pages"
-    library_link           "Firewall settings-host: fixture_host reaches PhosphorFakeEngine, which matches none of the allowed patterns"
-    app_include            "Firewall settings-host: fixture_host compiles with the include directory .*/app-include, which is a directory of the app"
-    app_include_inherited  "Firewall settings-host: fixture_host compiles with the include directory .*/app-include, which is a directory of the app"
+    qml_module_link        "Firewall facet-settings-host: fixture_host reaches FakeQmlShared, which matches none of the allowed patterns"
+    packages_other_link    "Firewall facet-settings-host: fixture_host reaches OtherPkg::Lib, which matches none of the allowed patterns"
+    app_link               "Firewall facet-settings-host: fixture_host reaches app_core, which matches none of the allowed patterns"
+    page_link              "Firewall facet-settings-host: fixture_host reaches app_pages, which matches none of the allowed patterns.*fixture_host -> app_pages"
+    library_link           "Firewall facet-settings-host: fixture_host reaches PhosphorFakeEngine, which matches none of the allowed patterns"
+    app_include            "Firewall facet-settings-host: fixture_host compiles with the include directory .*/app-include, which is a directory of the app"
+    app_include_inherited  "Firewall facet-settings-host: fixture_host compiles with the include directory .*/app-include, which is a directory of the app"
 )
 while(_facet_host_firewall_cases)
     list(POP_FRONT _facet_host_firewall_cases _facet_case _facet_expected)
