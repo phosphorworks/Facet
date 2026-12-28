@@ -284,6 +284,7 @@ Item {
                             Label {
                                 Layout.fillWidth: true
                                 text: resultDelegate.modelData.title
+                                textFormat: Text.PlainText
                                 elide: Text.ElideRight
                                 color: resultDelegate.highlighted ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.textColor
                             }
@@ -292,6 +293,7 @@ Item {
                                 Layout.fillWidth: true
                                 visible: text.length > 0
                                 text: resultDelegate.modelData.subtitle
+                                textFormat: Text.PlainText
                                 font.pointSize: Kirigami.Theme.smallFont.pointSize
                                 color: resultDelegate.highlighted ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.disabledTextColor
                                 opacity: resultDelegate.highlighted ? 0.85 : 1.0
@@ -345,6 +347,7 @@ Item {
                 Layout.margins: Kirigami.Units.smallSpacing
                 visible: searchController.query.length > 0 && resultsList.count === 0 && searchController.suggestion.length === 0
                 text: i18nc("@info search empty state", "No matches for “%1”", searchController.query)
+                textFormat: Text.PlainText
                 color: Kirigami.Theme.disabledTextColor
                 horizontalAlignment: Text.AlignHCenter
                 wrapMode: Text.Wrap

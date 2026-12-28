@@ -9,7 +9,7 @@
 #include <QScreen>
 #include <QSettings>
 
-namespace PlasmaZones {
+namespace Facet {
 
 namespace {
 
@@ -120,4 +120,4 @@ void WindowGeometry::save(int x, int y, int width, int height)
     settings.endGroup();
 }
 
-} // namespace PlasmaZones
+} // namespace Facet

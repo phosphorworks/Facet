@@ -41,12 +41,12 @@ PhosphorUi.SettingsAppWindow {
     // The guard of the page-step shortcuts and the history inputs.
     readonly property bool _navShortcutsEnabled: window.active && !whatsNewDialog.visible && !confirmDialogs.anyOpen && !window._showShortcuts && !window._searchOpen && !pageActionsMenu.visible
 
-    // Called by the About page of the plasmazones module.
+    // Called by module About pages.
     function showWhatsNew(): void {
         whatsNewDialog.open();
     }
 
-    // Called by the About page of the plasmazones module.
+    // Called by module pages to show a passive toast notification.
     function showToast(msg: string): void {
         window.showPassiveNotification(msg);
     }
@@ -81,7 +81,7 @@ PhosphorUi.SettingsAppWindow {
             window.sidebar.drillOut();
     }
 
-    title: i18n("PlasmaZones Settings")
+    title: i18n("Facet")
     // In grid units, so the window scales with the gridUnit of the user.
     width: Kirigami.Units.gridUnit * 60
     height: Kirigami.Units.gridUnit * 40

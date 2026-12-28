@@ -1,0 +1,10 @@
+{
+    "Id": "aliastest",
+    "ApiVersion": 1,
+    "Name": "AliasTest",
+    "Icon": "help-about",
+    "Prepare": true,
+    "Pages": [
+        {"Id": "target", "Name": "Target", "Icon": "help-about"}
+    ]
+}

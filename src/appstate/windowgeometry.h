@@ -7,7 +7,7 @@
 #include <QVariantMap>
 #include <qqmlintegration.h>
 
-namespace PlasmaZones {
+namespace Facet {
 
 /// The size and position of the settings window, kept between runs. It reads
 /// and writes the app's QSettings and has no state, so it is a QML singleton.
@@ -28,4 +28,4 @@ public:
     Q_INVOKABLE static void save(int x, int y, int width, int height);
 };
 
-} // namespace PlasmaZones
+} // namespace Facet

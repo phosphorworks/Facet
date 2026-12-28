@@ -13,6 +13,11 @@ namespace Facet {
 
 QString deepLinkAddress(const QString& page, const QString& setting, const QString& section)
 {
+    return deepLinkAddress(QString(), page, setting, section);
+}
+
+QString deepLinkAddress(const QString& module, const QString& page, const QString& setting, const QString& section)
+{
     // --setting takes precedence over --section.
     const QString anchor = !setting.isEmpty() ? setting : section;
     if (page.isEmpty()) {
@@ -22,14 +27,21 @@ QString deepLinkAddress(const QString& page, const QString& setting, const QStri
             qCWarning(lcHost).noquote()
                 << QStringLiteral("Ignoring --setting/--section anchor \"%1\": it requires --page.").arg(anchor);
         }
+        if (!module.isEmpty()) {
+            return QStringLiteral("@module/") + module;
+        }
         return QString();
     }
-    return anchor.isEmpty() ? page : page + QLatin1Char('#') + anchor;
+    const QString qualifiedPage =
+        (!module.isEmpty() && !page.contains(QLatin1Char(':'))) ? (module + QLatin1Char(':') + page) : page;
+    return anchor.isEmpty() ? qualifiedPage : qualifiedPage + QLatin1Char('#') + anchor;
 }
 
 HostCommandLine::HostCommandLine(const QString& description)
     : m_help(m_parser.addHelpOption())
     , m_version(m_parser.addVersionOption())
+    , m_module(QStringList{QStringLiteral("m"), QStringLiteral("module")},
+               HostI18n::tr("Open a specific settings module"), QStringLiteral("id"))
     , m_page(QStringList{QStringLiteral("p"), QStringLiteral("page")}, HostI18n::tr("Open a specific settings page"),
              QStringLiteral("name"))
     , m_setting(QStringList{QStringLiteral("s"), QStringLiteral("setting")},
@@ -38,6 +50,7 @@ HostCommandLine::HostCommandLine(const QString& description)
                 QStringLiteral("anchor"))
 {
     m_parser.setApplicationDescription(description);
+    m_parser.addOption(m_module);
     m_parser.addOption(m_page);
     m_parser.addOption(m_setting);
     m_parser.addOption(m_section);
@@ -66,9 +79,15 @@ bool HostCommandLine::isHelpOrVersion() const
     return m_parser.isSet(m_help) || m_parser.isSet(m_version);
 }
 
+QString HostCommandLine::module() const
+{
+    return m_parser.value(m_module);
+}
+
 QString HostCommandLine::address() const
 {
-    return deepLinkAddress(m_parser.value(m_page), m_parser.value(m_setting), m_parser.value(m_section));
+    return deepLinkAddress(m_parser.value(m_module), m_parser.value(m_page), m_parser.value(m_setting),
+                           m_parser.value(m_section));
 }
 
 } // namespace Facet

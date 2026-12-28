@@ -7,11 +7,11 @@ namespace PhosphorControl {
 class SearchController;
 }
 
-namespace PlasmaZones {
+namespace Facet {
 
 /// Adds what the search of the window finds beside the pages of the modules:
 /// the commands of the window, which Main.qml runs by their id
 /// (`show-shortcut-overlay`).
 void addShellSearchEntries(PhosphorControl::SearchController& search);
 
-} // namespace PlasmaZones
+} // namespace Facet

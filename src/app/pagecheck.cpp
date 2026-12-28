@@ -30,7 +30,7 @@
 #include <optional>
 #include <cstdio>
 
-namespace PlasmaZones::PageCheck {
+namespace Facet::PageCheck {
 
 namespace {
 
@@ -307,7 +307,8 @@ void checkSections(QQuickWindow& window, PhosphorControl::ModuleHost& modules, c
 void checkZoneColors(QQmlApplicationEngine& engine, PhosphorControl::ApplicationController& app, QStringList& failures)
 {
     const QString page = QStringLiteral("placement:snapping-ordering");
-    if (!app.registry()->hasPage(page)) {
+    if (!app.registry()->hasPage(page)
+        || (!app.registry()->allowedInMode(page, false) && !app.registry()->allowedInMode(page, true))) {
         return;
     }
     app.setCurrentPageId(page);
@@ -340,7 +341,7 @@ void checkPageDiscard(QQmlApplicationEngine& engine, PhosphorControl::Applicatio
     QString anchor;
     QQmlPropertyMap* values = nullptr;
     for (const auto& entry : app.registry()->allPagesRef()) {
-        if (entry.qmlSource.isEmpty() || entry.isHidden) {
+        if (entry.qmlSource.isEmpty() || !app.registry()->allowedInMode(entry.id, app.registry()->showAdvanced())) {
             continue;
         }
         PhosphorControl::PageController* controller = app.registry()->controller(entry.id);
@@ -514,4 +515,4 @@ int run(QQmlApplicationEngine& engine, PhosphorControl::ApplicationController& a
     return failures.isEmpty() ? 0 : 1;
 }
 
-} // namespace PlasmaZones::PageCheck
+} // namespace Facet::PageCheck

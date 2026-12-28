@@ -17,7 +17,7 @@ namespace PhosphorControl {
 class ModuleHost;
 }
 
-namespace PlasmaZones {
+namespace Facet {
 
 /// App-neutral shell wrapper over PhosphorControl::ModuleReleaseNotes.
 /// Exposes the aggregated module release notes, unseen state, cross-process
@@ -63,4 +63,4 @@ private:
     UrlOpener m_urlOpener;
 };
 
-} // namespace PlasmaZones
+} // namespace Facet

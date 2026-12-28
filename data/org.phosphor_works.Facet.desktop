@@ -3,13 +3,13 @@
 
 [Desktop Entry]
 Type=Application
-Name=PlasmaZones Settings
-GenericName=Window Placement Settings
-Comment=Configure window snapping, tiling and scrolling for PlasmaZones
+Name=Facet
+GenericName=Settings
+Comment=Configure Phosphor Works applications
 Icon=org.phosphor_works.Facet
-Exec=plasmazones-settings
+Exec=facet
 Terminal=false
 Categories=Qt;KDE;Settings;
-Keywords=window;tiling;zones;layout;snap;scrolling;column;template;settings;
-StartupWMClass=plasmazones-settings
+Keywords=preferences;configuration;options;phosphor;
+StartupWMClass=org.phosphor_works.Facet
 SingleMainWindow=true

@@ -5,6 +5,7 @@
 #include "app/pagecheck.h"
 #include "app/shellqmli18n.h"
 #include "app/shellsearch.h"
+#include "appstate/legacystatecopy.h"
 #include "appstate/uimode.h"
 #include "appstate/whatsnewhistory.h"
 
@@ -45,7 +46,7 @@ int main(int argc, char* argv[])
     // sentinel file. Each control module manages its own app config and
     // migrations in its IControlModulePrepare::prepare() hook without mutating
     // the host process's directory name.
-    PhosphorPaths::setAppDirectoryName(QStringLiteral(PLASMAZONES_SETTINGS_APP_DIR));
+    PhosphorPaths::setAppDirectoryName(QStringLiteral("facet"));
 
     // Before the first QML engine: the incremental garbage collector of Qt up
     // to 6.12.1 can destroy the wrapper of a live object (QTBUG-152364).
@@ -61,14 +62,15 @@ int main(int argc, char* argv[])
     Facet::SettingsHost::setUpApplication(
         app,
         {
-            .applicationName = QStringLiteral("plasmazones-settings"),
-            .version = QStringLiteral(PLASMAZONES_SETTINGS_VERSION),
-            .appCatalogs = {QStringLiteral("plasmazones"), QStringLiteral("facet"),
-                            QStringLiteral("control-module-placement"), QStringLiteral("control-module-plasmazones")},
-            .commonCatalogs = {QStringLiteral("phosphor-components")},
+            .applicationName = QStringLiteral("facet"),
+            .version = QStringLiteral(FACET_VERSION),
+            .appCatalogs = {QStringLiteral("facet"), QStringLiteral("control-module-placement")},
+            .commonCatalogs = {QStringLiteral("facet"), QStringLiteral("control-module-placement"),
+                               QStringLiteral("phosphor-components")},
         });
+    QGuiApplication::setApplicationDisplayName(Facet::HostI18n::tr("Facet"));
 
-    Facet::HostCommandLine commandLine(Facet::HostI18n::tr("PlasmaZones Settings"));
+    Facet::HostCommandLine commandLine(Facet::HostI18n::tr("Facet"));
     // For the test suite: load every discovered module and show every page,
     // then exit with 1 on a QML error or warning (app/pagecheck.h).
     QCommandLineOption checkPagesOption(QStringLiteral("check-pages"),
@@ -79,7 +81,7 @@ int main(int argc, char* argv[])
 
     const bool checkPages = commandLine.parser().isSet(checkPagesOption);
     if (checkPages) {
-        PlasmaZones::PageCheck::install();
+        Facet::PageCheck::install();
     }
 
     // Single-instance: acquire the per-display socket early, before loading
@@ -88,8 +90,7 @@ int main(int argc, char* argv[])
     // in its own process.
     std::unique_ptr<Facet::HostLaunchController> launcher;
     if (!checkPages) {
-        const QString socketPath =
-            Facet::HostLaunchController::defaultSocketPath(QStringLiteral("plasmazones-settings"));
+        const QString socketPath = Facet::HostLaunchController::defaultSocketPath(QStringLiteral("facet"));
         launcher = std::make_unique<Facet::HostLaunchController>(socketPath);
         const auto acquireResult =
             launcher->acquireOrForward(app.arguments(), qEnvironmentVariable("XDG_ACTIVATION_TOKEN"));
@@ -137,7 +138,7 @@ int main(int argc, char* argv[])
     // takes its provider out of the search controller when it goes.
     PhosphorControl::ApplicationController controller;
     PhosphorControl::SearchController searchController(&controller, nullptr);
-    PlasmaZones::addShellSearchEntries(searchController);
+    Facet::addShellSearchEntries(searchController);
 
     // The host tier. Declared after the controller, so it goes first. It
     // discards the staged edits while the config backends of the modules,
@@ -147,6 +148,7 @@ int main(int argc, char* argv[])
     PhosphorControl::ModuleHost* modules = host.modules();
     // A load record of this app, so that the crash of a module here disables
     // it here only.
+    modules->setHostDisplayName(QGuiApplication::applicationDisplayName());
     modules->setSentinelPath(PhosphorPaths::appStateDir() + QStringLiteral("/control-loading"));
     modules->setSearchController(&searchController);
     modules->setPrimaryModule(QStringLiteral("placement"));
@@ -159,10 +161,10 @@ int main(int argc, char* argv[])
         PhosphorShortcuts::releaseStrandedGlobalShortcutBlock();
     }
 
-    PlasmaZones::WhatsNew whatsNew(modules);
+    Facet::WhatsNew whatsNew(modules);
 
     QQmlApplicationEngine engine;
-    Facet::SettingsHost::addSharedQmlImportDirectory(engine, QStringLiteral(PLASMAZONES_SETTINGS_QML_IMPORT_DIR));
+    Facet::SettingsHost::addSharedQmlImportDirectory(engine, QStringLiteral(FACET_QML_IMPORT_DIR));
 
     // The colors of Phosphor.Components: the scheme that the shell of the
     // desktop publishes, else the palette of this process, both live.
@@ -178,14 +180,19 @@ int main(int argc, char* argv[])
     engine.rootContext()->setContextObject(localizedContext);
     engine.rootContext()->setContextProperty(QStringLiteral("searchController"), &searchController);
 
-    // The stored mode before the first navigation, so that the deep link of
-    // the command line opens in it. The page check sets each mode itself and
-    // stores none.
+    // Copy legacy 3.x window geometry and UI mode once on first start, then
+    // keep the stored mode before the first navigation so deep links open in
+    // it. The page check never touches user state files.
     if (!checkPages) {
-        PlasmaZones::UiMode::keep(*controller.registry());
+        Facet::LegacyStateCopy::migrateIfNeeded();
+        Facet::UiMode::keep(*controller.registry());
     }
-    const QString initialAddress = requestedAddress.isEmpty() ? host.defaultStartAddress() : requestedAddress;
-    host.navigateTo(initialAddress);
+    if (!requestedAddress.isEmpty()) {
+        host.navigateTo(requestedAddress);
+    }
+    if (controller.currentPageId().isEmpty()) {
+        host.navigateTo(host.defaultStartAddress());
+    }
 
     engine.setInitialProperties({
         {QStringLiteral("controller"), QVariant::fromValue<QObject*>(&controller)},
@@ -193,7 +200,7 @@ int main(int argc, char* argv[])
         {QStringLiteral("whatsNew"), QVariant::fromValue<QObject*>(&whatsNew)},
     });
 
-    engine.loadFromModule("org.plasmazones.settings", "Main");
+    engine.loadFromModule("org.phosphor.facet", "Main");
 
     if (engine.rootObjects().isEmpty()) {
         qCCritical(Facet::lcHost) << "Failed to load settings QML";
@@ -215,8 +222,8 @@ int main(int argc, char* argv[])
     // thread, so that a dialog does not pay its first compile when it opens.
     std::vector<std::unique_ptr<QQmlComponent>> warmComponents;
     {
-        QDirIterator qmlIt(QStringLiteral(":/qt/qml/org/plasmazones/settings/qml"),
-                           QStringList{QStringLiteral("*.qml")}, QDir::Files, QDirIterator::Subdirectories);
+        QDirIterator qmlIt(QStringLiteral(":/qt/qml/org/phosphor/facet/qml"), QStringList{QStringLiteral("*.qml")},
+                           QDir::Files, QDirIterator::Subdirectories);
         while (qmlIt.hasNext()) {
             qmlIt.next();
             const QUrl url(QStringLiteral("qrc") + qmlIt.filePath());
@@ -225,7 +232,7 @@ int main(int argc, char* argv[])
     }
 
     if (checkPages) {
-        return PlasmaZones::PageCheck::run(engine, controller, host, warmComponents);
+        return Facet::PageCheck::run(engine, controller, host, warmComponents);
     }
 
     return app.exec();

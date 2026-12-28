@@ -10,13 +10,13 @@
 
 # A project of its own, so that the firewall sees every other directory of the
 # build as the app.
-project(PlasmaZonesSettingsHost LANGUAGES CXX)
+project(FacetHost LANGUAGES CXX)
 
 # No include directory of the app reaches the host. The directories above set
-# some for every target (the generated headers of the root CMakeLists.txt).
+# some for every target.
 set_property(DIRECTORY PROPERTY INCLUDE_DIRECTORIES "")
 
-add_library(plasmazones_settings_host STATIC
+add_library(facet_host STATIC
     src/hostcommandline.cpp
     src/hostcommandline.h
     src/hosti18n.h
@@ -28,8 +28,8 @@ add_library(plasmazones_settings_host STATIC
     src/settingshost.cpp
     src/settingshost.h
 )
-target_include_directories(plasmazones_settings_host PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/src)
-target_link_libraries(plasmazones_settings_host
+target_include_directories(facet_host PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/src)
+target_link_libraries(facet_host
     PUBLIC
         PhosphorControl::PhosphorControl  # ApplicationController, ModuleHost
         PhosphorIpc::PhosphorIpcCore  # SingleInstanceSocket, IpcRouter::displaySocketPathForApp
@@ -44,10 +44,10 @@ target_link_libraries(plasmazones_settings_host
 include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/SettingsHostFirewall.cmake)
 include(${PHOSPHOR_LIBS_CMAKE_DIR}/PhosphorLinkFirewall.cmake)
 if(PHOSPHOR_LIBS_INSTALLED)
-    set(_pz_host_libraries LIBRARY_PACKAGES ${PLASMAZONES_PHOSPHOR_PACKAGES})
+    set(_facet_host_libraries LIBRARY_PACKAGES ${FACET_PHOSPHOR_PACKAGES})
 else()
-    set(_pz_host_libraries LIBRARY_DIRS ${phosphor-libs_SOURCE_DIR})
+    set(_facet_host_libraries LIBRARY_DIRS ${PHOSPHOR_LIBS_SOURCE_DIR})
 endif()
 # The host loads the shared QML modules from the app's import directory and
 # links none of them, so the firewall allows no QML module.
-plasmazones_settings_host_firewall(TARGETS plasmazones_settings_host ${_pz_host_libraries})
+facet_settings_host_firewall(TARGETS facet_host ${_facet_host_libraries})

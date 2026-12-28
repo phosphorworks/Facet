@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: 2026 Phosphor Works Team
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# The Fedora packages CI installs to configure, build and test Facet,
+# placement.so, and their pinned libraries. One package per line.
+gcc-c++
+git
+ccache
+cmake
+ninja-build
+extra-cmake-modules
+qt6-qtbase-devel
+qt6-qtbase-private-devel
+qt6-qtdeclarative-devel
+qt6-qtshadertools-devel
+qt6-qtsvg-devel
+qt6-qttools-devel
+qt6-qtwayland-devel
+wayland-devel
+wayland-protocols-devel
+plasma-wayland-protocols-devel
+pipewire-devel
+vulkan-headers
+# Required by Facet's window shell and org.kde.desktop Qt Quick Controls style.
+kf6-kirigami-devel
+kf6-qqc2-desktop-style
+# Optional lookup in phosphor-shortcuts.
+kf6-kglobalaccel-devel
+# dbus-run-session for PhosphorTestIsolation and offscreen Qt rendering.
+dbus-daemon
+mesa-dri-drivers
+mesa-libEGL

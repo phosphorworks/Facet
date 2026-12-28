@@ -45,7 +45,7 @@ struct HostOptions
 ///
 /// The host links only phosphor-libs and Qt, and loads the shared QML modules
 /// from the app's import directory. The host firewall
-/// (settings/host/cmake/SettingsHostFirewall.cmake) fails the configure when
+/// (host/cmake/SettingsHostFirewall.cmake) fails the configure when
 /// it links or includes anything of the app.
 ///
 /// The app makes the ApplicationController and hands it to the host. It sets
@@ -116,9 +116,10 @@ public:
     /// the default. @p map must stay callable for the life of the host.
     void setAddressMap(AddressMap map);
 
-    /// Opens @p address: a page id with an optional "#anchor". Every deep link
-    /// comes through here, and so does each search result of the window.
-    /// Legacy page aliases registered by modules are resolved through
+    /// Opens @p address: a page id with an optional "#anchor", or
+    /// "@module/<id>" to open the first visible page of module @p id. Every
+    /// deep link comes through here, and so does each search result of the
+    /// window. Legacy page aliases registered by modules are resolved through
     /// ModuleHost::resolvePageAlias() before any custom address map runs.
     Q_INVOKABLE void navigateTo(const QString& address);
 
@@ -126,6 +127,12 @@ public:
     /// the current mode) registered in controller(), or an empty string when
     /// none is available.
     [[nodiscard]] QString defaultStartAddress() const;
+
+    /// Returns the first navigable page id of @p moduleId in
+    /// pagesInTreeOrder() respecting the current mode, falling back to a page
+    /// allowed in the opposite mode via allowedInMode(), or to the module's
+    /// refused diagnostic page if registered.
+    [[nodiscard]] QString firstPageForModule(const QString& moduleId) const;
 
     /// Discards the staged edits of controller(), when it has some. The host
     /// calls it when the application quits and when it is destroyed. An

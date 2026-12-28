@@ -9,7 +9,7 @@ namespace Facet {
 
 /// The translation context of the host's C++ strings. It is "plasmazones",
 /// the context that the strings of the host had before they moved here, so
-/// the facet catalog (settings/cmake/SettingsCatalogs.cmake) keeps its
+/// the facet catalog (cmake/FacetCatalogs.cmake) keeps its
 /// translations.
 class HostI18n
 {

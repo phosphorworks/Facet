@@ -4,47 +4,40 @@
 """Make QML i18n() calls visible to lupdate.
 
 lupdate's QML parser only knows qsTr()/qsTranslate().  Our QML calls
-i18n()/i18nc()/i18np()/i18ncp(), which PhosphorLocalizedContext forwards to
-QCoreApplication::translate() with "plasmazones" as the context and, for the
+i18n()/i18nc()/i18np()/i18ncp(), which the shell and module localized contexts
+forward to QCoreApplication::translate() with an explicit context and, for the
 "c" variants, the first argument as the disambiguation.  lupdate therefore
-extracted nothing at all from QML: every string in the QML UI was untranslatable.
+extracted nothing at all from QML without this step.
 
 -tr-function-alias cannot express that shape.  Aliasing qsTr makes the enclosing
-QML component the context instead of "plasmazones", and aliasing qsTranslate
-turns i18nc's "@info"-style disambiguation into a context of its own.
+QML component the context instead of the target catalog context, and aliasing
+qsTranslate turns i18nc's "@info"-style disambiguation into a context of its
+own.
 
-So instead we transcribe each call into a C++ stub that lupdate already reads
-correctly, and hand it those stubs alongside the real sources:
+So instead we transcribe each call into a C++ stub calling
+QCoreApplication::translate("NAME", ...) for the required --context NAME:
 
-    i18n("t")                -> PhosphorI18n::tr("t")
-    i18nc("c", "t")          -> PhosphorI18n::tr("t", "c")
-    i18np("s", "p", n)       -> PhosphorI18n::tr("s", nullptr, 2)
-    i18ncp("c", "s", "p", n) -> PhosphorI18n::tr("s", "c", 2)
+    i18n("t")                -> QCoreApplication::translate("NAME", "t", nullptr);
+    i18nc("c", "t")          -> QCoreApplication::translate("NAME", "t", "c");
+    i18np("s", "p", n)       -> QCoreApplication::translate("NAME", "s", nullptr, 2);
+    i18ncp("c", "s", "p", n) -> QCoreApplication::translate("NAME", "s", "c", 2);
 
 Qt derives plural forms from the target language, so the English plural is not
 part of the message; the singular is the source text and the count argument
 makes it a numerus entry.  The count is emitted as a fixed literal 2, not the
-call's runtime n: lupdate reads only the numerus SHAPE of the tr() call (a
-third integer argument), never the value, and the real n is not knowable at
+call's runtime n: lupdate reads only the numerus SHAPE of the call (a fourth
+integer argument), never the value, and the real n is not knowable at
 extraction time.  That mirrors what i18np() does at runtime.
 
-One stub per QML file, padded so each tr() lands on the line its i18n() call
+One stub per QML file, padded so each call lands on the line its i18n() call
 occupies in the .qml.  Locations in the .ts then read
-".qml-stubs/src/.../Foo.qml.cpp:42", which points a translator at the right
-line of the right file.  Stub paths are relative to the source root so the
-generated .ts is identical on every machine.
+".qml-stubs/.../Foo.qml.cpp:42", which points a translator at the right line of
+the right file.  Stub paths are relative to the source root so the generated
+.ts is identical on every machine.
 
 Calls whose text argument is not a literal cannot be extracted; they are
 reported on stderr and counted, because each one is a string that silently
 stays English.
-
-QML of a library translates in a context of its own, such as the placement
-settings module (`PlacementI18n.i18n()`, context "PhosphorPlacementSettings").
-With --context NAME, each stub calls QCoreApplication::translate("NAME", ...)
-instead, so lupdate files the messages under that context:
-
-    i18nc("c", "t")          -> QCoreApplication::translate("NAME", "t", "c")
-    i18np("s", "p", n)       -> QCoreApplication::translate("NAME", "s", nullptr, 2)
 """
 
 import argparse
@@ -169,19 +162,11 @@ def cxx_escape(s):
     return s.replace("\\'", "'")
 
 
-def render(variant, args, context=None):
-    if context:
-        text = cxx_escape(args[0] if variant in ("i18n", "i18np") else args[1])
-        disambiguation = '"%s"' % cxx_escape(args[0]) if variant in ("i18nc", "i18ncp") else "nullptr"
-        count = ", 2" if variant in ("i18np", "i18ncp") else ""
-        return 'QCoreApplication::translate("%s", "%s", %s%s);' % (context, text, disambiguation, count)
-    if variant == "i18n":
-        return 'PhosphorI18n::tr("%s");' % cxx_escape(args[0])
-    if variant == "i18nc":
-        return 'PhosphorI18n::tr("%s", "%s");' % (cxx_escape(args[1]), cxx_escape(args[0]))
-    if variant == "i18np":
-        return 'PhosphorI18n::tr("%s", nullptr, 2);' % cxx_escape(args[0])
-    return 'PhosphorI18n::tr("%s", "%s", 2);' % (cxx_escape(args[1]), cxx_escape(args[0]))
+def render(variant, args, context):
+    text = cxx_escape(args[0] if variant in ("i18n", "i18np") else args[1])
+    disambiguation = '"%s"' % cxx_escape(args[0]) if variant in ("i18nc", "i18ncp") else "nullptr"
+    count = ", 2" if variant in ("i18np", "i18ncp") else ""
+    return 'QCoreApplication::translate("%s", "%s", %s%s);' % (context, text, disambiguation, count)
 
 
 def main():
@@ -189,11 +174,11 @@ def main():
     ap.add_argument("--source-root", required=True)
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--list", help="write the generated stub paths here, one per line")
-    ap.add_argument("--context", help="the translation context of the messages (default: the one of PhosphorI18n::tr)")
+    ap.add_argument("--context", required=True, help="the translation context of the messages (e.g. plasmazones)")
     ap.add_argument("qml", nargs="+")
     args = ap.parse_args()
     # The context goes into a C++ string literal as it is.
-    if args.context is not None and not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.:]*", args.context):
+    if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.:]*", args.context):
         ap.error("--context must be an identifier, such as PhosphorPlacementSettings, not %r" % args.context)
 
     written = []
@@ -223,7 +208,7 @@ def main():
             body.setdefault(line, []).append(render(variant, a, args.context))
         last = max(body)
         lines = [""] * last
-        include = "#include <QCoreApplication>" if args.context else '#include "phosphor_i18n.h"'
+        include = "#include <QCoreApplication>"
         lines[0] = include
         for line, stmts in body.items():
             lines[line - 1] = " ".join(stmts)

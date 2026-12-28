@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: 2026 Phosphor Works Team
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# The Arch packages CI installs to configure, build and test Facet,
+# placement.so, and their pinned libraries. One package per line.
+base-devel
+git
+ccache
+cmake
+ninja
+extra-cmake-modules
+qt6-base
+qt6-declarative
+qt6-tools
+qt6-shadertools
+qt6-svg
+qt6-wayland
+wayland
+wayland-protocols
+plasma-wayland-protocols
+# Qt declares QVulkanInstance only when the Vulkan headers are present.
+vulkan-headers
+# Required by Facet's window shell and org.kde.desktop Qt Quick Controls style.
+kirigami
+qqc2-desktop-style
+# Optional lookup in phosphor-shortcuts.
+kglobalaccel
+# Offscreen QML tests and private test D-Bus sessions.
+mesa
+dbus
+# phosphor-audio captures desktop monitor audio through libpipewire.
+libpipewire

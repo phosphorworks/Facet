@@ -1,0 +1,34 @@
+{
+    "releases": [
+        {
+            "version": "3.7.0",
+            "date": "2026-12-19",
+            "highlights": [
+                "New: Modules register their release notes directly with the host (#163)",
+                "Changed: Deep links support targeting a specific module",
+                "Fixed: Window geometry restores cleanly across sessions"
+            ]
+        },
+        {
+            "version": "3.6.4",
+            "date": "2026-12-16",
+            "highlights": [
+                "Fixed: Keyboard shortcut overlay tracks updated keybindings"
+            ]
+        },
+        {
+            "version": "3.6.3",
+            "date": "2026-12-14",
+            "highlights": [
+                "New: Search results show mode badges for simple and advanced pages"
+            ]
+        },
+        {
+            "version": "3.6.2",
+            "date": "2026-12-13",
+            "highlights": [
+                "Fixed: Unseen release badges clear immediately when the dialog opens"
+            ]
+        }
+    ]
+}

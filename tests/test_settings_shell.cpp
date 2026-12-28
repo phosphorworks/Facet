@@ -3,10 +3,11 @@
 
 /**
  * @file test_settings_shell.cpp
- * @brief App-neutral tests of the settings window shell: window geometry,
- *        simple/advanced UI mode persistence, shell search actions, app-neutral
- *        release notes wrapper, and static QML contract checks between
- *        main.cpp, Main.qml, and hosted shell dialogs.
+ * @brief App-neutral tests of the Facet window shell: window geometry,
+ *        simple/advanced UI mode persistence, one-time 3.x legacy state copy,
+ *        shell search actions, app-neutral release notes wrapper, and static
+ *        QML contract checks between main.cpp, Main.qml, and hosted shell
+ *        dialogs.
  */
 
 #include <QFile>
@@ -19,10 +20,12 @@
 #include <QRegularExpression>
 #include <QScreen>
 #include <QSettings>
+#include <QTemporaryDir>
 #include <QTest>
 #include <QUrl>
 
 #include "app/shellsearch.h"
+#include "appstate/legacystatecopy.h"
 #include "appstate/uimode.h"
 #include "appstate/whatsnewhistory.h"
 #include "appstate/windowgeometry.h"
@@ -34,7 +37,7 @@
 #include <PhosphorControl/SearchController.h>
 #include <PhosphorControl/SearchEntry.h>
 
-using namespace PlasmaZones;
+using namespace Facet;
 
 namespace {
 
@@ -105,11 +108,11 @@ class TestSettingsShell : public QObject
     Q_OBJECT
 
 private Q_SLOTS:
-    /// Generated plasmazones module metadata parses with Prepare, Version,
-    /// AppDirectory, ReleaseNotes and IssuesUrl populated.
-    void moduleMetadata_parsesPrepareAndReleaseNotesFields()
+    /// Generated placement module metadata parses cleanly with zero errors or
+    /// warnings and declares its pages.
+    void moduleMetadata_parsesPlacementMetadata()
     {
-        QFile file(QStringLiteral(P_PLASMAZONES_MODULE_METADATA_JSON));
+        QFile file(QStringLiteral(P_PLACEMENT_MODULE_METADATA_JSON));
         QVERIFY2(file.open(QIODevice::ReadOnly), qPrintable(file.fileName()));
         QJsonParseError parseError;
         const QJsonDocument doc = QJsonDocument::fromJson(file.readAll(), &parseError);
@@ -122,13 +125,8 @@ private Q_SLOTS:
             PhosphorControl::ModuleMetadata::parse(doc.object(), QLocale::c(), &errors, &warnings);
         QVERIFY2(errors.isEmpty(), qPrintable(errors.join(QLatin1Char('\n'))));
         QVERIFY2(warnings.isEmpty(), qPrintable(warnings.join(QLatin1Char('\n'))));
-        QCOMPARE(metadata.id, QStringLiteral("plasmazones"));
-        QVERIFY(metadata.prepare);
-        QCOMPARE(metadata.prepareOrder, 0);
-        QCOMPARE(metadata.version, QStringLiteral(P_PROJECT_VERSION));
-        QCOMPARE(metadata.appDirectory, QStringLiteral("plasmazones"));
-        QCOMPARE(metadata.releaseNotes, QStringLiteral("phosphor-works/plasmazones/whatsnew.json"));
-        QCOMPARE(metadata.issuesUrl, QStringLiteral("https://github.com/phosphorworks/PlasmaZones/issues"));
+        QCOMPARE(metadata.id, QStringLiteral("placement"));
+        QVERIFY(!metadata.pages.isEmpty());
     }
 
     /// An empty ModuleHost yields clean empty release notes state and refuses
@@ -142,9 +140,9 @@ private Q_SLOTS:
         QVERIFY(!whatsNew.hasUnseen());
         QCOMPARE(whatsNew.unseenAppCount(), 0);
         QVERIFY(whatsNew.releases().isEmpty());
-        QVERIFY(!whatsNew.isModuleUnseen(QStringLiteral("plasmazones")));
-        QVERIFY(!whatsNew.issueUrl(QStringLiteral("163"), QStringLiteral("PlasmaZones")).isValid());
-        QVERIFY(!whatsNew.openIssue(QStringLiteral("../163"), QStringLiteral("PlasmaZones")));
+        QVERIFY(!whatsNew.isModuleUnseen(QStringLiteral("testapp")));
+        QVERIFY(!whatsNew.issueUrl(QStringLiteral("163"), QStringLiteral("TestApp")).isValid());
+        QVERIFY(!whatsNew.openIssue(QStringLiteral("../163"), QStringLiteral("TestApp")));
     }
 
     void windowGeometry_roundTripsAndFloorsATinySize()
@@ -183,17 +181,98 @@ private Q_SLOTS:
         {
             PhosphorControl::ApplicationController app;
             QVERIFY(app.registry()->showAdvanced());
-            PlasmaZones::UiMode::keep(*app.registry());
+            UiMode::keep(*app.registry());
             QVERIFY(!app.registry()->showAdvanced());
-            QVERIFY(!PlasmaZones::UiMode::storedAdvanced());
+            QVERIFY(!UiMode::storedAdvanced());
             app.registry()->setShowAdvanced(true);
-            QVERIFY(PlasmaZones::UiMode::storedAdvanced());
+            QVERIFY(UiMode::storedAdvanced());
         }
         PhosphorControl::ApplicationController next;
         next.registry()->setShowAdvanced(false);
-        PlasmaZones::UiMode::keep(*next.registry());
+        UiMode::keep(*next.registry());
         QVERIFY(next.registry()->showAdvanced());
         QSettings().clear();
+    }
+
+    /// LegacyStateCopy copies Window/{x,y,width,height} and UiMode/advancedMode
+    /// once on first start, is idempotent, and never overwrites existing Facet
+    /// settings.
+    void legacyStateCopy_copiesOnceAndRespectsExistingValues()
+    {
+        QTemporaryDir dir;
+        QVERIFY(dir.isValid());
+
+        // Case 1: First start with legacy state copies Window and UiMode once.
+        {
+            QSettings legacy(dir.filePath(QStringLiteral("legacy1.ini")), QSettings::IniFormat);
+            legacy.setValue(QStringLiteral("Window/x"), 120);
+            legacy.setValue(QStringLiteral("Window/y"), 80);
+            legacy.setValue(QStringLiteral("Window/width"), 1024);
+            legacy.setValue(QStringLiteral("Window/height"), 768);
+            legacy.setValue(QStringLiteral("UiMode/advancedMode"), true);
+            legacy.sync();
+
+            QSettings target(dir.filePath(QStringLiteral("facet1.ini")), QSettings::IniFormat);
+            QVERIFY(LegacyStateCopy::migrateIfNeeded(target, legacy));
+            QCOMPARE(target.value(QStringLiteral("Window/x")).toInt(), 120);
+            QCOMPARE(target.value(QStringLiteral("Window/y")).toInt(), 80);
+            QCOMPARE(target.value(QStringLiteral("Window/width")).toInt(), 1024);
+            QCOMPARE(target.value(QStringLiteral("Window/height")).toInt(), 768);
+            QCOMPARE(target.value(QStringLiteral("UiMode/advancedMode")).toBool(), true);
+            QCOMPARE(target.value(QStringLiteral("legacyStateMigrated")).toBool(), true);
+
+            // Idempotent: later edits in Facet are never overwritten on restart.
+            target.setValue(QStringLiteral("Window/width"), 1400);
+            target.setValue(QStringLiteral("UiMode/advancedMode"), false);
+            QVERIFY(!LegacyStateCopy::migrateIfNeeded(target, legacy));
+            QCOMPARE(target.value(QStringLiteral("Window/width")).toInt(), 1400);
+            QCOMPARE(target.value(QStringLiteral("UiMode/advancedMode")).toBool(), false);
+
+            // Idempotent even if the user later removes Window and UiMode keys
+            // while legacyStateMigrated stays true.
+            target.remove(QStringLiteral("Window"));
+            target.remove(QStringLiteral("UiMode/advancedMode"));
+            target.sync();
+            QVERIFY(!LegacyStateCopy::migrateIfNeeded(target, legacy));
+            QVERIFY(!target.contains(QStringLiteral("Window/width")));
+            QVERIFY(!target.contains(QStringLiteral("UiMode/advancedMode")));
+            QCOMPARE(target.value(QStringLiteral("legacyStateMigrated")).toBool(), true);
+        }
+
+        // Case 2: Existing Facet Window geometry and UiMode are not overwritten
+        // even before legacyStateMigrated is set.
+        {
+            QSettings legacy(dir.filePath(QStringLiteral("legacy2.ini")), QSettings::IniFormat);
+            legacy.setValue(QStringLiteral("Window/x"), 10);
+            legacy.setValue(QStringLiteral("Window/y"), 20);
+            legacy.setValue(QStringLiteral("Window/width"), 800);
+            legacy.setValue(QStringLiteral("Window/height"), 600);
+            legacy.setValue(QStringLiteral("UiMode/advancedMode"), true);
+            legacy.sync();
+
+            QSettings target(dir.filePath(QStringLiteral("facet2.ini")), QSettings::IniFormat);
+            target.setValue(QStringLiteral("Window/width"), 1280);
+            target.setValue(QStringLiteral("Window/height"), 900);
+            target.setValue(QStringLiteral("UiMode/advancedMode"), false);
+            target.sync();
+
+            QVERIFY(!LegacyStateCopy::migrateIfNeeded(target, legacy));
+            QVERIFY(!target.contains(QStringLiteral("Window/x")));
+            QCOMPARE(target.value(QStringLiteral("Window/width")).toInt(), 1280);
+            QCOMPARE(target.value(QStringLiteral("Window/height")).toInt(), 900);
+            QCOMPARE(target.value(QStringLiteral("UiMode/advancedMode")).toBool(), false);
+            QCOMPARE(target.value(QStringLiteral("legacyStateMigrated")).toBool(), true);
+        }
+
+        // Case 3: Empty legacy store is a clean no-op that sets the migrated flag.
+        {
+            QSettings legacy(dir.filePath(QStringLiteral("legacy3.ini")), QSettings::IniFormat);
+            QSettings target(dir.filePath(QStringLiteral("facet3.ini")), QSettings::IniFormat);
+            QVERIFY(!LegacyStateCopy::migrateIfNeeded(target, legacy));
+            QVERIFY(!target.contains(QStringLiteral("Window/width")));
+            QVERIFY(!target.contains(QStringLiteral("UiMode/advancedMode")));
+            QCOMPARE(target.value(QStringLiteral("legacyStateMigrated")).toBool(), true);
+        }
     }
 
     /// The sidebar draws dirty badges on its own, uses trailingDelegate only
@@ -201,7 +280,7 @@ private Q_SLOTS:
     /// or plasmazones:about, and never auto-opens What is new on startup.
     void mainQml_badgesDirtyRowsAndUnseenAboutWithoutAutoOpen()
     {
-        const QString mainQml = readSource("settings/qml/Main.qml");
+        const QString mainQml = readSource("qml/Main.qml");
         QVERIFY(mainQml.contains(QStringLiteral("sidebar.dirtyBadges: true")));
         QVERIFY(mainQml.contains(
             QStringLiteral("sidebar.trailingDelegate: window.whatsNew.hasUnseen ? unseenAboutBadge : null")));
@@ -220,7 +299,7 @@ private Q_SLOTS:
         PhosphorControl::ApplicationController app;
         PhosphorControl::SearchController search(&app);
         search.setLimit(-1);
-        PlasmaZones::addShellSearchEntries(search);
+        addShellSearchEntries(search);
         search.setQuery(QStringLiteral("shortcut"));
         QString actionId;
         for (const QVariant& result : search.results()) {
@@ -231,7 +310,7 @@ private Q_SLOTS:
             }
         }
         QCOMPARE(actionId, QStringLiteral("show-shortcut-overlay"));
-        QVERIFY(readSource("settings/qml/Main.qml").contains(QStringLiteral("actionId === \"show-shortcut-overlay\"")));
+        QVERIFY(readSource("qml/Main.qml").contains(QStringLiteral("actionId === \"show-shortcut-overlay\"")));
     }
 
     /// main.cpp gives Main.qml its objects as initial properties. A name that
@@ -239,8 +318,8 @@ private Q_SLOTS:
     /// lists must agree.
     void mainCpp_initialPropertiesMatchMainQml()
     {
-        const QString mainCpp = readSource("settings/src/main.cpp");
-        const QString mainQml = readSource("settings/qml/Main.qml");
+        const QString mainCpp = readSource("src/main.cpp");
+        const QString mainQml = readSource("qml/Main.qml");
         QVERIFY(!mainCpp.isEmpty());
         QVERIFY(!mainQml.isEmpty());
         const QStringList required{QStringLiteral("host"), QStringLiteral("whatsNew")};
@@ -264,18 +343,16 @@ private Q_SLOTS:
             QStringList required;
         };
         const QList<Hosted> hosted{
-            {QStringLiteral("ConfirmDialogs"),
-             "settings/qml/dialogs/ConfirmDialogs.qml",
-             {QStringLiteral("controller")}},
+            {QStringLiteral("ConfirmDialogs"), "qml/dialogs/ConfirmDialogs.qml", {QStringLiteral("controller")}},
             {QStringLiteral("GlobalSearchField"),
-             "settings/qml/components/GlobalSearchField.qml",
+             "qml/components/GlobalSearchField.qml",
              {QStringLiteral("registry"), QStringLiteral("host")}},
-            {QStringLiteral("WhatsNewDialog"), "settings/qml/dialogs/WhatsNewDialog.qml", {QStringLiteral("whatsNew")}},
+            {QStringLiteral("WhatsNewDialog"), "qml/dialogs/WhatsNewDialog.qml", {QStringLiteral("whatsNew")}},
             {QStringLiteral("KeyboardShortcutOverlay"),
-             "settings/qml/dialogs/KeyboardShortcutOverlay.qml",
+             "qml/dialogs/KeyboardShortcutOverlay.qml",
              {QStringLiteral("modules")}},
         };
-        const QString mainQml = readSource("settings/qml/Main.qml");
+        const QString mainQml = readSource("qml/Main.qml");
         for (const Hosted& component : hosted) {
             const QString text = readSource(component.file);
             QVERIFY2(!text.isEmpty(), component.file);
@@ -293,7 +370,7 @@ private Q_SLOTS:
     /// warning. Each handler of the shell names a signal of its target.
     void mainQml_handlersNameRealSignals()
     {
-        const QString mainQml = readSource("settings/qml/Main.qml");
+        const QString mainQml = readSource("qml/Main.qml");
         const QList<QPair<const char*, const QMetaObject*>> handlers{
             {"function onShowAdvancedChanged()", &PhosphorControl::PageRegistry::staticMetaObject},
             {"function onCurrentPageIdChanged()", &PhosphorControl::ApplicationController::staticMetaObject},
