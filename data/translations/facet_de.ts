@@ -232,6 +232,14 @@
     </message>
 </context>
 <context>
+    <name>PhosphorControl::FontFamilies</name>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/fontfamilies.cpp" line="101"/>
+        <source>%1 (not installed)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>PhosphorControl::ModuleHost</name>
     <message>
         <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="113"/>
@@ -293,6 +301,180 @@
         <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsCard.qml" line="347"/>
         <source>Expanded. Activate to collapse.</source>
         <translation>Ausgeklappt. Aktivieren zum Einklappen.</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsCheckList</name>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsCheckList.qml" line="114"/>
+        <source>%1 of %2 selected</source>
+        <comment>%1 is a count, %2 the largest count</comment>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>SettingsListEditor</name>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="35"/>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="36"/>
+        <source>Value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="37"/>
+        <source>Add</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="71"/>
+        <source>This row is not saved, because its first field is empty.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="71"/>
+        <source>This row is not saved, because it is empty.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="75"/>
+        <source>This row is not saved, because “%1” is in the list already.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="267"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="274"/>
+        <source>%1 of %2</source>
+        <comment>%1 is the name of a column, %2 the name of the row</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="289"/>
+        <source>Remove %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="289"/>
+        <source>Remove this row</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsListEditor.qml" line="290"/>
+        <source>Remove</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>SettingsPathField</name>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsPathField.qml" line="26"/>
+        <source>Select a folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsPathField.qml" line="26"/>
+        <source>Select a file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsPathField.qml" line="75"/>
+        <source>Browse…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsPathField.qml" line="76"/>
+        <source>Browse for %1</source>
+        <comment>%1 is the name of the setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>SettingsReorderList</name>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsReorderList.qml" line="392"/>
+        <source>This row cannot be reordered.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsReorderList.qml" line="394"/>
+        <source>Row %1 of %2. Press Alt+Up or Alt+Down to move this row.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsReorderList.qml" line="397"/>
+        <source>Press Enter or Space to show or hide its details.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsReorderList.qml" line="501"/>
+        <source>Drag to reorder, or press Alt+Up or Alt+Down.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>SettingsShortcutField</name>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="90"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="92"/>
+        <source>Shortcuts already in use elsewhere cannot be recorded here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="238"/>
+        <source>That key cannot be used in a shortcut.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="240"/>
+        <source>A global shortcut needs a modifier key such as Meta or Ctrl.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="244"/>
+        <source>This shortcut is already assigned to %1.</source>
+        <comment>%1 names the action that already has the shortcut</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="254"/>
+        <source>Press the new shortcut, or Escape to cancel.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="255"/>
+        <source>Press Enter or Space to record a new shortcut, or Delete to clear it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="255"/>
+        <source>Press Enter or Space to record a new shortcut.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="258"/>
+        <source>Press keys…</source>
+        <translation>Tasten drücken …</translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="259"/>
+        <source>Ctrl+Shift+X</source>
+        <comment>example keyboard shortcut</comment>
+        <translation>Strg+Umschalt+X</translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="377"/>
+        <source>Clear %1</source>
+        <comment>button, %1 names the shortcut</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="377"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="378"/>
+        <source>Clear shortcut</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

@@ -44,6 +44,14 @@ private Q_SLOTS:
         QCOMPARE(german(QStringLiteral("facet"), "Search settings"), QStringLiteral("Einstellungen durchsuchen"));
     }
 
+    /// The shared controls of phosphor-control are in facet, each in the context
+    /// of its file name. The placement pages use them too.
+    void facet_translatesTheSharedControls()
+    {
+        QCOMPARE(german(QStringLiteral("facet"), "Press keys…", "SettingsShortcutField"),
+                 QStringLiteral("Tasten drücken …"));
+    }
+
     /// Placement-only strings stay in control-module-placement, not facet.
     void facet_hasNoPlacementOnlyString()
     {
