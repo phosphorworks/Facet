@@ -18,7 +18,7 @@ void addShellSearchEntries(PhosphorControl::SearchController& search)
     entry.actionId = QStringLiteral("show-shortcut-overlay");
     entry.title = Facet::HostI18n::tr("Keyboard Shortcuts");
     entry.subtitle = Facet::HostI18n::tr("Show the shortcut reference for this window");
-    entry.icon = QStringLiteral("input-keyboard");
+    entry.icon = QStringLiteral("keyboard");
     entry.keywords = {Facet::HostI18n::tr("shortcut"), Facet::HostI18n::tr("shortcuts"),
                       Facet::HostI18n::tr("hotkey"),   Facet::HostI18n::tr("keybinding"),
                       Facet::HostI18n::tr("keys"),     Facet::HostI18n::tr("cheatsheet"),

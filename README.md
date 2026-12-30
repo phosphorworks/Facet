@@ -29,9 +29,10 @@ cmake --workflow --preset dev
 
 This command configures into `build/`, builds, and runs the tests. The build needs a C++23 compiler, CMake 3.25, Ninja,
 and Extra CMake Modules 6.26. It also needs Qt 6.11 with private Gui, ShaderTools, and WaylandClient headers and
-LinguistTools. Other required packages are Kirigami, `qqc2-desktop-style`, Wayland with `wayland-protocols` and
-`wayland-scanner`, Vulkan headers, PipeWire, and `dbus` for the tests. The first configure downloads the pinned
-`phosphor-libs`, `phosphor-engine-libs`, `phosphor-components`, and `branding` archives.
+LinguistTools. Other required packages are Wayland with `wayland-protocols` and `wayland-scanner`, Vulkan headers,
+PipeWire, and `dbus` for the tests. Kirigami is needed at run time for legacy `placement.so` pages and
+`test_settings_page_check`. The first configure downloads the pinned `phosphor-libs`, `phosphor-engine-libs`,
+`phosphor-components`, and `branding` archives.
 
 ## Contributing
 

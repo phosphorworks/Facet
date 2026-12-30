@@ -10,6 +10,7 @@
  *        dialogs.
  */
 
+#include <QDirIterator>
 #include <QFile>
 #include <QGuiApplication>
 #include <QJsonDocument>
@@ -275,21 +276,45 @@ private Q_SLOTS:
         }
     }
 
-    /// The sidebar draws dirty badges on its own, uses trailingDelegate only
-    /// for module About unseen release badges, never hardcodes a daemon switch
-    /// or plasmazones:about, and never auto-opens What is new on startup.
+    /// Main.qml uses PhosphorSettings.SettingsAppWindow, draws dirty badges on
+    /// its own, wires unseen release badges through badgeCounts, never
+    /// hardcodes a daemon switch or plasmazones:about, and never auto-opens
+    /// What is new on startup.
     void mainQml_badgesDirtyRowsAndUnseenAboutWithoutAutoOpen()
     {
         const QString mainQml = readSource("qml/Main.qml");
+        QVERIFY(mainQml.contains(QStringLiteral("import Phosphor.Settings as PhosphorSettings")));
+        const QString windowBlock = instanceBlock(mainQml, QStringLiteral("PhosphorSettings\\.SettingsAppWindow"));
+        QVERIFY(!windowBlock.isEmpty());
+        QVERIFY(windowBlock.contains(QRegularExpression(QStringLiteral("\\n\\s*visible:\\s*true\\b"))));
         QVERIFY(mainQml.contains(QStringLiteral("sidebar.dirtyBadges: true")));
-        QVERIFY(mainQml.contains(
-            QStringLiteral("sidebar.trailingDelegate: window.whatsNew.hasUnseen ? unseenAboutBadge : null")));
+        QVERIFY(mainQml.contains(QStringLiteral("sidebar.badgeCounts: window._unseenBadgeCounts")));
         QCOMPARE(mainQml.count(QStringLiteral("whatsNewDialog.open(")), 1);
         QVERIFY(
             mainQml.contains(QStringLiteral("function showWhatsNew(): void {\n        whatsNewDialog.open();\n    }")));
         QVERIFY(!mainQml.contains(QStringLiteral("Timer {")));
         QVERIFY(!mainQml.contains(QStringLiteral("headerTrailing:")));
         QVERIFY(!mainQml.contains(QStringLiteral("plasmazones:about")));
+    }
+
+    /// Facet's own QML tree has zero org.kde.kirigami imports or Kirigami
+    /// references and zero PhosphorMotionAnimation usages.
+    void qmlTree_hasZeroKirigamiImports()
+    {
+        QDirIterator it(QStringLiteral(P_SOURCE_DIR "/qml"), {QStringLiteral("*.qml")}, QDir::Files,
+                        QDirIterator::Subdirectories);
+        int checked = 0;
+        while (it.hasNext()) {
+            const QString path = it.next();
+            QFile file(path);
+            QVERIFY2(file.open(QIODevice::ReadOnly), qPrintable(path));
+            const QString text = QString::fromUtf8(file.readAll());
+            QVERIFY2(!text.contains(QStringLiteral("org.kde.kirigami")), qPrintable(path));
+            QVERIFY2(!text.contains(QStringLiteral("Kirigami.")), qPrintable(path));
+            QVERIFY2(!text.contains(QStringLiteral("PhosphorMotionAnimation")), qPrintable(path));
+            ++checked;
+        }
+        QVERIFY2(checked >= 5, qPrintable(QStringLiteral("Expected at least 5 QML files, checked %1").arg(checked)));
     }
 
     /// The search of the window lists the shortcut overlay as an action, and
@@ -302,14 +327,17 @@ private Q_SLOTS:
         addShellSearchEntries(search);
         search.setQuery(QStringLiteral("shortcut"));
         QString actionId;
+        QString icon;
         for (const QVariant& result : search.results()) {
             const QVariantMap entry = result.toMap();
             if (entry.value(QStringLiteral("kind")).toInt()
                 == static_cast<int>(PhosphorControl::SearchEntry::Kind::Action)) {
                 actionId = entry.value(QStringLiteral("actionId")).toString();
+                icon = entry.value(QStringLiteral("icon")).toString();
             }
         }
         QCOMPARE(actionId, QStringLiteral("show-shortcut-overlay"));
+        QCOMPARE(icon, QStringLiteral("keyboard"));
         QVERIFY(readSource("qml/Main.qml").contains(QStringLiteral("actionId === \"show-shortcut-overlay\"")));
     }
 
@@ -329,6 +357,13 @@ private Q_SLOTS:
                      qPrintable(name));
         }
         QVERIFY(mainCpp.contains(QStringLiteral("engine.setInitialProperties(")));
+        const qsizetype placeholderPos =
+            mainCpp.indexOf(QStringLiteral("modules->setPlaceholderPageSource(QUrl(QStringLiteral(\"qrc:/qt/qml/"
+                                           "Phosphor/Settings/ModulePage.qml\")));"));
+        const qsizetype startPos = mainCpp.indexOf(QStringLiteral("modules->start();"));
+        QVERIFY(placeholderPos >= 0);
+        QVERIFY(startPos > placeholderPos);
+        QVERIFY(mainCpp.contains(QStringLiteral("QStringLiteral(\"phosphor-settings\")")));
     }
 
     /// The dialogs and header widgets that Main hosts take what it gives

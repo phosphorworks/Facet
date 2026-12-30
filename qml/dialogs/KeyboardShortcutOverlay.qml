@@ -2,35 +2,29 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls as QQC2
 import QtQuick.Layouts
-import org.kde.kirigami as Kirigami
-import org.phosphor.animation
+import Phosphor.Design as PhosphorDesign
 
 /**
- * Full-screen modal overlay listing keyboard shortcuts.
+ * Modal dialog listing keyboard shortcuts.
  *
- * Toggled by the parent window's `_showShortcuts` flag (consumers
- * bind `shown: window._showShortcuts` and the overlay calls back
- * `onDismiss` to flip it false). The whole surface fades in/out via
- * `widget.fadeIn` / `widget.fadeOut` over Kirigami.Units.longDuration.
- *
- * Anchored relative to whatever `parent` is assigned — typical wiring
- * is `parent: window.contentItem` so the overlay covers the entire
- * window including the sidebar + footer.
+ * Hosted as a modal QQC2.Popup on Overlay.overlay (matching ConfirmDialogs and
+ * WhatsNewDialog) so Qt Quick handles modal focus trapping, focus restoration,
+ * and overlay stacking. Built on Phosphor.Design.DialogCard, Keycap, and Fade.
  */
-Rectangle {
+QQC2.Popup {
     id: root
 
-    /// Drives visibility + animation direction. Consumers bind this to
-    /// their window-scope toggle.
-    property bool shown: false
     /// The ModuleHost supplying module-contributed keyboard shortcut reference
     /// entries (`shortcutReferences`).
     required property QtObject modules
-    // The scrim is plain black so it darkens on every theme — 0.4 alpha,
-    // matching InputCapture's capture scrim.
-    readonly property color overlayBg: Qt.rgba(0, 0, 0, 0.4)
+
+    readonly property real _hostWidth: QQC2.Overlay.overlay ? QQC2.Overlay.overlay.width : (parent ? parent.width : 540)
+    readonly property real _hostHeight: QQC2.Overlay.overlay ? QQC2.Overlay.overlay.height : (parent ? parent.height : 520)
+    readonly property real _maxHeight: Math.max(0, root._hostHeight - 2 * PhosphorDesign.Metrics.pageMargin)
+    readonly property real _cardChromeHeight: 2 * PhosphorDesign.Metrics.space20 + PhosphorDesign.Metrics.lineHeading + PhosphorDesign.Metrics.lineBody + 3 * PhosphorDesign.Metrics.gapLoose + Math.max(PhosphorDesign.Metrics.controlHeight, PhosphorDesign.Metrics.targetMin) + 2 * PhosphorDesign.Metrics.space8 + 2 * PhosphorDesign.Metrics.lineWidth
+    readonly property real _availableListHeight: Math.max(0, root._maxHeight - root._cardChromeHeight)
 
     /// Hoisted shortcuts model combining module-contributed entries with the
     /// built-in window navigation shortcuts. Rebuilds only when
@@ -43,161 +37,242 @@ Rectangle {
             const entry = moduleEntries[i];
             if (!entry || !entry.action)
                 continue;
+            const assigned = entry.key && String(entry.key).length > 0;
             entries.push({
-                "key": entry.key ? entry.key : unassigned,
-                "action": entry.action
+                "keys": assigned ? root._splitKeys(String(entry.key)) : [unassigned],
+                "unassigned": !assigned,
+                "action": String(entry.action)
             });
         }
         entries.push({
-            "key": "Ctrl+PgUp",
+            "keys": ["Ctrl", "PgUp"],
+            "unassigned": false,
             "action": i18n("Previous page")
         }, {
-            "key": "Ctrl+PgDown",
+            "keys": ["Ctrl", "PgDown"],
+            "unassigned": false,
             "action": i18n("Next page")
         }, {
-            "key": "Alt+Left",
+            "keys": ["Alt", "Left"],
+            "unassigned": false,
             "action": i18n("Back")
         }, {
-            "key": "Alt+Right",
+            "keys": ["Alt", "Right"],
+            "unassigned": false,
             "action": i18n("Forward")
         }, {
-            "key": "?",
+            "keys": ["?"],
+            "unassigned": false,
             "action": i18n("Toggle this overlay")
         });
         return entries;
     }
 
-    /// Fired when the user dismisses the overlay (Esc key, background
-    /// click). Consumers flip their toggle false.
-    signal dismiss
-
-    anchors.fill: parent
-    color: root.overlayBg
-    visible: opacity > 0
-    opacity: root.shown ? 1 : 0
-    z: 200
-    Keys.onEscapePressed: root.dismiss()
-    focus: root.shown
-
-    MouseArea {
-        anchors.fill: parent
-        onClicked: root.dismiss()
+    function _splitKeys(chord: string): var {
+        if (!chord || chord.length <= 1)
+            return chord ? [chord] : [];
+        const parts = [];
+        let current = "";
+        for (let i = 0; i < chord.length; ++i) {
+            if (chord[i] === "+" && current.length > 0) {
+                parts.push(current);
+                current = "";
+            } else {
+                current += chord[i];
+            }
+        }
+        if (current.length > 0)
+            parts.push(current);
+        return parts;
     }
 
-    Rectangle {
-        id: dialogCard
+    function _scrollBy(delta: real): void {
+        const maxY = Math.max(0, listFlickable.contentHeight - listFlickable.height);
+        listFlickable.contentY = Math.max(0, Math.min(maxY, listFlickable.contentY + delta));
+    }
 
-        // Shades used multiple times below — extracted once to readonly
-        // properties so a future theme tweak only touches one place (E32
-        // follow-up). Declared HERE, inside the View-pinned dialog, so they
-        // resolve from the View color set the dialog paints with; at root
-        // scope they silently computed from the scrim's inherited Window set.
-        readonly property color subtleBorder: Kirigami.ColorUtils.linearInterpolation(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, Kirigami.Theme.frameContrast)
-        readonly property color keyChipBg: Kirigami.Theme.alternateBackgroundColor
+    parent: QQC2.Overlay.overlay
+    anchors.centerIn: QQC2.Overlay.overlay
+    width: Math.max(0, Math.min(540, root._hostWidth - 2 * PhosphorDesign.Metrics.pageMargin))
+    height: Math.min(card.implicitHeight, root._maxHeight)
+    clip: true
+    modal: true
+    dim: true
+    focus: true
+    padding: 0
+    margins: 0
+    closePolicy: QQC2.Popup.CloseOnEscape | QQC2.Popup.CloseOnPressOutside
 
-        anchors.centerIn: parent
-        width: Math.min(parent.width * 0.6, Kirigami.Units.gridUnit * 30)
-        height: shortcutContent.implicitHeight + Kirigami.Units.largeSpacing * 3
-        radius: Kirigami.Units.smallSpacing * 2
-        Kirigami.Theme.colorSet: Kirigami.Theme.View
-        Kirigami.Theme.inherit: false
-        color: Kirigami.Theme.backgroundColor
-        border.width: 1
-        border.color: dialogCard.subtleBorder
+    enter: Transition {
+        PhosphorDesign.Fade {
+            property: "opacity"
+            from: 0
+            to: 1
+        }
+    }
 
-        // Swallow clicks inside the dialog body so curious clicks on key
-        // chips or labels don't bubble through to the background MouseArea
-        // and dismiss the overlay. Only true background clicks + Esc
-        // should dismiss.
-        MouseArea {
-            anchors.fill: parent
-            onClicked: {}
+    exit: Transition {
+        PhosphorDesign.Fade {
+            property: "opacity"
+            from: 1
+            to: 0
+        }
+    }
+
+    onAboutToShow: {
+        listFlickable.contentY = 0;
+        if (root.modules)
+            root.modules.refreshShortcutReferences();
+    }
+    onOpened: card.forceActiveFocus()
+
+    background: Item {}
+
+    QQC2.Overlay.modal: Rectangle {
+        color: PhosphorDesign.Theme.shade
+    }
+
+    contentItem: FocusScope {
+        id: focusScope
+
+        implicitWidth: card.implicitWidth
+        implicitHeight: card.implicitHeight
+        focus: true
+        Accessible.role: Accessible.Dialog
+        Accessible.name: i18n("Keyboard Shortcuts")
+        Keys.onEscapePressed: event => {
+            event.accepted = true;
+            root.close();
+        }
+        Keys.onUpPressed: event => {
+            root._scrollBy(-PhosphorDesign.Metrics.listRowHeight);
+            event.accepted = true;
+        }
+        Keys.onDownPressed: event => {
+            root._scrollBy(PhosphorDesign.Metrics.listRowHeight);
+            event.accepted = true;
+        }
+        Keys.onPressed: event => {
+            if (event.key === Qt.Key_PageUp) {
+                root._scrollBy(-Math.max(PhosphorDesign.Metrics.listRowHeight, listFlickable.height - PhosphorDesign.Metrics.listRowHeight));
+                event.accepted = true;
+            } else if (event.key === Qt.Key_PageDown) {
+                root._scrollBy(Math.max(PhosphorDesign.Metrics.listRowHeight, listFlickable.height - PhosphorDesign.Metrics.listRowHeight));
+                event.accepted = true;
+            } else if (event.key === Qt.Key_Home) {
+                listFlickable.contentY = 0;
+                event.accepted = true;
+            } else if (event.key === Qt.Key_End) {
+                listFlickable.contentY = Math.max(0, listFlickable.contentHeight - listFlickable.height);
+                event.accepted = true;
+            }
         }
 
-        ColumnLayout {
-            id: shortcutContent
+        // Absorb pointer presses on the card so clicks on labels or margins never
+        // fall through or dismiss the popup.
+        MouseArea {
+            anchors.fill: card
+            acceptedButtons: Qt.AllButtons
+        }
 
-            anchors.fill: parent
-            anchors.margins: Kirigami.Units.largeSpacing * 1.5
-            spacing: Kirigami.Units.largeSpacing
+        PhosphorDesign.DialogCard {
+            id: card
 
-            Kirigami.Heading {
-                text: i18n("Keyboard Shortcuts")
-                level: 2
-                Layout.alignment: Qt.AlignHCenter
-            }
+            width: focusScope.width
+            height: Math.min(card.implicitHeight, root.availableHeight)
+            clip: true
+            title: i18n("Keyboard Shortcuts")
+            text: i18n("Press ? or Escape to close")
+            acceptText: i18n("Close")
+            rejectText: ""
+            defaultAnswer: "accept"
+            onAccepted: root.close()
+            onRejected: root.close()
 
-            Kirigami.Separator {
-                Layout.fillWidth: true
-            }
+            ColumnLayout {
+                width: parent.width
+                spacing: PhosphorDesign.Metrics.space8
 
-            Repeater {
-                // Module-provided global shortcuts come from
-                // `modules.shortcutReferences` so the overlay stays truthful
-                // after the user remaps them. Window-local shortcuts (Back,
-                // Forward, Ctrl+PgUp/Down, and "?") stay inline here.
-                //
-                // Backing array hoisted to `root.shortcutsModel` so a
-                // language or reference change rebuilds the model once.
-                model: root.shortcutsModel
+                Rectangle {
+                    Layout.fillWidth: true
+                    implicitHeight: PhosphorDesign.Metrics.lineWidth
+                    color: PhosphorDesign.Theme.line
+                }
 
-                delegate: RowLayout {
-                    // Required `modelData` declaration — Qt 6.5+ deprecates the
-                    // contextual `modelData` injected automatically by Repeater;
-                    // QML_REQUIRES_REGISTRATION builds emit a warning unless
-                    // the delegate consumes it through a required property.
-                    required property var modelData
+                Flickable {
+                    id: listFlickable
 
                     Layout.fillWidth: true
+                    Layout.preferredHeight: Math.min(shortcutsColumn.implicitHeight, root._availableListHeight)
+                    contentWidth: width
+                    contentHeight: shortcutsColumn.implicitHeight
+                    clip: true
+                    boundsBehavior: Flickable.StopAtBounds
 
-                    Label {
-                        text: modelData.action
-                        textFormat: Text.PlainText
-                        Layout.fillWidth: true
-                        opacity: 0.7
+                    QQC2.ScrollBar.vertical: QQC2.ScrollBar {
+                        id: shortcutsScrollBar
+
+                        policy: QQC2.ScrollBar.AsNeeded
                     }
 
-                    Rectangle {
-                        implicitWidth: keyLabel.implicitWidth + Kirigami.Units.largeSpacing
-                        implicitHeight: keyLabel.implicitHeight + Kirigami.Units.smallSpacing
-                        radius: Kirigami.Units.smallSpacing / 2
-                        color: dialogCard.keyChipBg
-                        border.width: 1
-                        border.color: dialogCard.subtleBorder
+                    ColumnLayout {
+                        id: shortcutsColumn
 
-                        Label {
-                            id: keyLabel
+                        width: listFlickable.width - (shortcutsScrollBar.visible ? shortcutsScrollBar.width + PhosphorDesign.Metrics.space4 : 0)
+                        spacing: PhosphorDesign.Metrics.space8
 
-                            anchors.centerIn: parent
-                            text: modelData.key
-                            textFormat: Text.PlainText
-                            font.pointSize: Kirigami.Theme.smallFont.pointSize
+                        Repeater {
+                            // Module-provided global shortcuts come from
+                            // `modules.shortcutReferences` so the overlay stays truthful
+                            // after the user remaps them. Window-local shortcuts (Back,
+                            // Forward, Ctrl+PgUp/Down, and "?") stay inline here.
+                            model: root.shortcutsModel
+
+                            delegate: RowLayout {
+                                id: shortcutRow
+
+                                required property var modelData
+
+                                Layout.fillWidth: true
+                                spacing: PhosphorDesign.Metrics.gap
+
+                                Text {
+                                    text: shortcutRow.modelData.action
+                                    textFormat: Text.PlainText
+                                    Layout.fillWidth: true
+                                    elide: Text.ElideRight
+                                    color: PhosphorDesign.Theme.text
+                                    font.family: PhosphorDesign.Metrics.fontUi
+                                    font.pixelSize: PhosphorDesign.Metrics.textBody
+                                    font.weight: PhosphorDesign.Metrics.weightBody
+                                }
+
+                                Row {
+                                    Layout.alignment: Qt.AlignVCenter
+                                    spacing: PhosphorDesign.Metrics.space4
+
+                                    Repeater {
+                                        model: shortcutRow.modelData.keys
+
+                                        delegate: PhosphorDesign.Keycap {
+                                            required property string modelData
+
+                                            text: modelData
+                                            dim: shortcutRow.modelData.unassigned
+                                        }
+                                    }
+                                }
+                            }
                         }
                     }
                 }
-            }
 
-            Kirigami.Separator {
-                Layout.fillWidth: true
+                Rectangle {
+                    Layout.fillWidth: true
+                    implicitHeight: PhosphorDesign.Metrics.lineWidth
+                    color: PhosphorDesign.Theme.line
+                }
             }
-
-            Label {
-                text: i18n("Press ? or Escape to close")
-                opacity: 0.4
-                Layout.alignment: Qt.AlignHCenter
-                font.pointSize: Kirigami.Theme.smallFont.pointSize
-            }
-        }
-    }
-
-    Behavior on opacity {
-        // Kirigami.Units.longDuration ≈ 250ms on the default profile;
-        // scales with the user's animation-speed preference (and
-        // honors "reduce motion" by going to 0). Was a hardcoded
-        // 200ms that ignored both.
-        PhosphorMotionAnimation {
-            profile: root.shown ? "widget.fadeIn" : "widget.fadeOut"
-            durationOverride: Kirigami.Units.longDuration
         }
     }
 }

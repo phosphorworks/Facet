@@ -2,20 +2,19 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls as QQC2
 import QtQuick.Layouts
-import org.kde.kirigami as Kirigami
-import org.phosphor.control as PhosphorUi
 import Phosphor.Design as PhosphorDesign
+import Phosphor.Settings as PhosphorSettings
 
 // The window of the settings app. The chrome (sidebar, breadcrumbs, module
 // header controls, the apply and discard footer, the notices of the modules)
-// comes from PhosphorUi.SettingsAppWindow, over the ApplicationController that
-// the modules register their pages into. This file holds only the app-neutral
-// shell around it: the global search, the shortcut overlay, What is new, the
-// simple or advanced mode, the window geometry, the page-step shortcuts and
-// the page Reset and Discard.
-PhosphorUi.SettingsAppWindow {
+// comes from PhosphorSettings.SettingsAppWindow, over the ApplicationController
+// that the modules register their pages into. This file holds only the
+// app-neutral shell around it: the global search, the shortcut overlay, What is
+// new, the simple or advanced mode, the window geometry, the page-step
+// shortcuts and the page Reset and Discard.
+PhosphorSettings.SettingsAppWindow {
     id: window
 
     /// The host tier (Facet::SettingsHost): opens a search result and exposes
@@ -24,7 +23,6 @@ PhosphorUi.SettingsAppWindow {
     /// Aggregated release notes across installed modules (WhatsNew).
     required property QtObject whatsNew
 
-    property bool _showShortcuts: false
     /// True while the global search dropdown is open: it suppresses the
     /// page-step shortcuts, so that the arrow keys and Enter drive the
     /// results list.
@@ -39,7 +37,22 @@ PhosphorUi.SettingsAppWindow {
         return window.controller.canResetPage(window.controller.currentPageId);
     }
     // The guard of the page-step shortcuts and the history inputs.
-    readonly property bool _navShortcutsEnabled: window.active && !whatsNewDialog.visible && !confirmDialogs.anyOpen && !window._showShortcuts && !window._searchOpen && !pageActionsMenu.visible
+    readonly property bool _navShortcutsEnabled: window.active && !whatsNewDialog.visible && !confirmDialogs.anyOpen && !window.closeDialog.visible && !shortcutOverlay.visible && !window._searchOpen && !pageActionsMenu.visible
+    // Per-page unseen release badge counts for SettingsSidebar.badgeCounts.
+    readonly property var _unseenBadgeCounts: {
+        const counts = {};
+        if (!window.whatsNew || !window.whatsNew.hasUnseen)
+            return counts;
+        const summaries = (window.host && window.host.modules && window.host.modules.moduleSummaries) ? window.host.modules.moduleSummaries : [];
+        for (let i = 0; i < summaries.length; ++i) {
+            const id = summaries[i] && summaries[i].id ? String(summaries[i].id) : "";
+            if (id.length > 0 && window.whatsNew.isModuleUnseen(id))
+                counts[id + ":about"] = 1;
+        }
+        if (window.whatsNew.unseenAppCount > 0)
+            counts["about"] = window.whatsNew.unseenAppCount;
+        return counts;
+    }
 
     // Called by module About pages.
     function showWhatsNew(): void {
@@ -73,18 +86,21 @@ PhosphorUi.SettingsAppWindow {
             if (entry && entry.id && entry.isCollapsible !== true) {
                 if (window.sidebar.currentParentId !== chain[i])
                     window.sidebar.drillInto(chain[i]);
-                return;
+                if (window.sidebar.currentParentId === chain[i])
+                    return;
             }
         }
         // No non-collapsible ancestor: the page is at the top level.
-        if (window.sidebar.currentParentId !== "")
+        while (window.sidebar.currentParentId !== "") {
+            const before = window.sidebar.currentParentId;
             window.sidebar.drillOut();
+            if (window.sidebar.currentParentId === before)
+                break;
+        }
     }
 
+    visible: true
     title: i18n("Facet")
-    // In grid units, so the window scales with the gridUnit of the user.
-    width: Kirigami.Units.gridUnit * 60
-    height: Kirigami.Units.gridUnit * 40
     // The close prompt offers Apply, Discard and Cancel.
     closePromptShowsApply: true
     // The message of the modules names what Save applies, such as a staged
@@ -100,10 +116,6 @@ PhosphorUi.SettingsAppWindow {
         GlobalSearchField {
             registry: window.controller.registry
             host: window.host
-            // SettingsAppWindow paints the header band with the Header color
-            // set, so the field matches the band it sits on.
-            Kirigami.Theme.colorSet: Kirigami.Theme.Header
-            Kirigami.Theme.inherit: false
             onSearchOpenChanged: window._searchOpen = searchOpen
             // A header delegate destroyed with the dropdown open must not
             // leave the page-step shortcuts off for the session.
@@ -112,7 +124,7 @@ PhosphorUi.SettingsAppWindow {
             // addShellSearchEntries (app/shellsearch.cpp).
             onActionTriggered: actionId => {
                 if (actionId === "show-shortcut-overlay")
-                    window._showShortcuts = true;
+                    shortcutOverlay.open();
             }
         }
     }
@@ -121,31 +133,34 @@ PhosphorUi.SettingsAppWindow {
     // actions (Reset the page to its defaults, Discard its unsaved changes).
     breadcrumbTrailing: Component {
         Row {
-            spacing: 0
+            spacing: PhosphorDesign.Metrics.space4
 
             // The "?" shortcut is invisible until you know it, so the overlay
             // has a permanent button too.
-            ToolButton {
-                icon.name: "input-keyboard"
-                display: AbstractButton.IconOnly
+            PhosphorDesign.IconButton {
+                id: shortcutsButton
+
+                iconName: "keyboard"
                 text: i18n("Keyboard shortcuts")
-                Accessible.name: i18n("Keyboard shortcuts")
-                ToolTip.visible: hovered
-                ToolTip.delay: Kirigami.Units.toolTipDelay
-                ToolTip.text: i18nc("@info:tooltip, ? is the keyboard shortcut", "Keyboard shortcuts (?)")
-                onClicked: window._showShortcuts = !window._showShortcuts
+                onClicked: shortcutOverlay.visible ? shortcutOverlay.close() : shortcutOverlay.open()
+
+                QQC2.ToolTip.visible: shortcutsButton.hovered
+                QQC2.ToolTip.delay: 500
+                QQC2.ToolTip.text: i18nc("@info:tooltip, ? is the keyboard shortcut", "Keyboard shortcuts (?)")
             }
 
-            ToolButton {
+            PhosphorDesign.IconButton {
                 id: pageActionsButton
 
                 visible: window.controller.currentPageId.length > 0
-                icon.name: "overflow-menu"
-                display: AbstractButton.IconOnly
+                iconName: "more"
                 text: i18n("Page actions")
-                Accessible.name: i18n("Page actions")
                 // The Menu lives at the window root, not inside this delegate.
-                onClicked: pageActionsMenu.popup(pageActionsButton)
+                onClicked: pageActionsMenu.popup(pageActionsButton, 0, pageActionsButton.height)
+
+                QQC2.ToolTip.visible: pageActionsButton.hovered
+                QQC2.ToolTip.delay: 500
+                QQC2.ToolTip.text: i18n("Page actions")
             }
         }
     }
@@ -255,7 +270,7 @@ PhosphorUi.SettingsAppWindow {
     Shortcut {
         sequence: "?"
         enabled: {
-            if (whatsNewDialog.visible || confirmDialogs.anyOpen || pageActionsMenu.visible || window.historyInputHeld)
+            if (whatsNewDialog.visible || confirmDialogs.anyOpen || window.closeDialog.visible || pageActionsMenu.visible || window._searchOpen || window.historyInputHeld)
                 return false;
 
             // `?` is a character in a text field: no overlay while one has
@@ -274,16 +289,16 @@ PhosphorUi.SettingsAppWindow {
 
             return true;
         }
-        onActivated: window._showShortcuts = !window._showShortcuts
+        onActivated: shortcutOverlay.visible ? shortcutOverlay.close() : shortcutOverlay.open()
     }
 
-    Menu {
+    QQC2.Menu {
         id: pageActionsMenu
 
-        MenuItem {
+        QQC2.MenuItem {
             text: i18n("Reset page to defaults")
             Accessible.name: text
-            icon.name: "document-revert"
+            icon.name: "restart"
             // Only on a page that has something to reset. canResetPage()
             // notifies nothing: the revision re-runs the binding.
             visible: window._canResetCurrentPage
@@ -293,10 +308,10 @@ PhosphorUi.SettingsAppWindow {
             onTriggered: confirmDialogs.resetPage.open()
         }
 
-        MenuItem {
+        QQC2.MenuItem {
             text: i18n("Discard changes on this page")
             Accessible.name: text
-            icon.name: "edit-undo"
+            icon.name: "undo"
             // isPageOwnDirty() notifies nothing: the revision re-runs the
             // binding on each dirtyPagesChanged of the controller.
             enabled: {
@@ -313,39 +328,16 @@ PhosphorUi.SettingsAppWindow {
         controller: window.controller
     }
 
-    KeyboardShortcutOverlay {
-        parent: window.contentItem
-        modules: window.host.modules
-        shown: window._showShortcuts
-        onShownChanged: {
-            if (shown && window.host.modules)
-                window.host.modules.refreshShortcutReferences();
-        }
-        onDismiss: window._showShortcuts = false
-    }
-
     WhatsNewDialog {
         id: whatsNewDialog
 
         whatsNew: window.whatsNew
     }
 
-    Component {
-        id: unseenAboutBadge
+    KeyboardShortcutOverlay {
+        id: shortcutOverlay
 
-        PhosphorDesign.Badge {
-            readonly property string _pageId: (parent !== null && parent.modelData !== undefined && parent.modelData !== null && parent.modelData.pageId) ? parent.modelData.pageId : ""
-            readonly property int _colon: _pageId.indexOf(":")
-            readonly property bool isAbout: _colon > 0 && _pageId.slice(_colon + 1) === "about"
-            readonly property string _moduleId: isAbout ? _pageId.slice(0, _colon) : ""
-
-            visible: isAbout && window.whatsNew.hasUnseen && window.whatsNew.isModuleUnseen(_moduleId)
-            shown: visible
-            implicitWidth: visible ? PhosphorDesign.Metrics.space8 : 0
-            implicitHeight: visible ? PhosphorDesign.Metrics.space8 : 0
-            Accessible.role: Accessible.StaticText
-            Accessible.name: i18n("Unseen release notes")
-        }
+        modules: window.host.modules
     }
 
     QtObject {
@@ -358,7 +350,7 @@ PhosphorUi.SettingsAppWindow {
     // A row whose page, or a page under it, has unsaved changes shows a badge.
     // This includes the hidden pages that a row of the simple mode stands for.
     sidebar.dirtyBadges: true
-    sidebar.trailingDelegate: window.whatsNew.hasUnseen ? unseenAboutBadge : null
+    sidebar.badgeCounts: window._unseenBadgeCounts
     sidebar.flattenTree: !window.controller.registry.showAdvanced
     sidebar.flatTitleOverrides: ({
             "placement:window-appearance": flatTitleLabelsObject.windowAppearance
@@ -374,46 +366,47 @@ PhosphorUi.SettingsAppWindow {
 
             readonly property string modeLabel: window.controller.registry.showAdvanced ? i18n("Advanced") : i18n("Simple")
 
-            implicitHeight: advancedModeRow.implicitHeight + Kirigami.Units.largeSpacing * 2
+            implicitHeight: advancedModeRow.implicitHeight + PhosphorDesign.Metrics.space16
 
             RowLayout {
                 id: advancedModeRow
 
                 anchors.fill: parent
-                anchors.leftMargin: advancedModeFooter.compact ? Kirigami.Units.smallSpacing : Kirigami.Units.largeSpacing
-                anchors.rightMargin: advancedModeFooter.compact ? Kirigami.Units.smallSpacing : Kirigami.Units.largeSpacing
-                anchors.topMargin: Kirigami.Units.largeSpacing
-                anchors.bottomMargin: Kirigami.Units.largeSpacing
-                spacing: advancedModeFooter.compact ? 0 : Kirigami.Units.smallSpacing
+                anchors.leftMargin: advancedModeFooter.compact ? PhosphorDesign.Metrics.space4 : PhosphorDesign.Metrics.pad
+                anchors.rightMargin: advancedModeFooter.compact ? PhosphorDesign.Metrics.space4 : PhosphorDesign.Metrics.pad
+                anchors.topMargin: PhosphorDesign.Metrics.space8
+                anchors.bottomMargin: PhosphorDesign.Metrics.space8
+                spacing: advancedModeFooter.compact ? 0 : PhosphorDesign.Metrics.gap
 
                 Item {
                     visible: advancedModeFooter.compact
                     Layout.fillWidth: true
                 }
 
-                Label {
+                Text {
                     visible: !advancedModeFooter.compact
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignVCenter
                     text: advancedModeFooter.modeLabel
+                    textFormat: Text.PlainText
+                    color: PhosphorDesign.Theme.text
+                    font.family: PhosphorDesign.Metrics.fontUi
+                    font.pixelSize: PhosphorDesign.Metrics.textBody
+                    font.weight: PhosphorDesign.Metrics.weightBody
                     elide: Text.ElideRight
                 }
 
-                PhosphorUi.SettingsSwitch {
+                QQC2.Switch {
+                    id: advancedModeSwitch
+
                     Layout.alignment: Qt.AlignVCenter
                     checked: window.controller.registry.showAdvanced
-                    accessibleName: i18n("Toggle advanced settings")
-                    onToggled: function (newValue) {
-                        window.controller.registry.showAdvanced = newValue;
-                    }
+                    Accessible.name: i18n("Toggle advanced settings")
+                    onToggled: window.controller.registry.showAdvanced = checked
 
-                    HoverHandler {
-                        id: advancedModeHover
-                    }
-
-                    ToolTip.text: advancedModeFooter.modeLabel
-                    ToolTip.visible: advancedModeFooter.compact && advancedModeHover.hovered
-                    ToolTip.delay: Kirigami.Units.toolTipDelay
+                    QQC2.ToolTip.text: advancedModeFooter.modeLabel
+                    QQC2.ToolTip.visible: advancedModeFooter.compact && advancedModeSwitch.hovered
+                    QQC2.ToolTip.delay: 500
                 }
 
                 Item {

@@ -36,6 +36,7 @@
 #include <QQmlComponent>
 #include <QQmlContext>
 #include <QScopeGuard>
+#include <QUrl>
 
 #include <memory>
 #include <vector>
@@ -52,11 +53,8 @@ int main(int argc, char* argv[])
     // to 6.12.1 can destroy the wrapper of a live object (QTBUG-152364).
     PhosphorPaths::applyQmlRuntimeFixes();
 
-    // QApplication (not QGuiApplication): the org.kde.desktop QtQuick Controls
-    // style (qqc2-desktop-style) renders every control through a QtWidgets
-    // QStyle via KQuickStyleItem. That path calls qApp->style(), which requires
-    // a QApplication — under a plain QGuiApplication fragile third-party QStyle
-    // plugins crash on the first paint frame.
+    // QApplication (not QGuiApplication): legacy control modules and
+    // InterfaceFont still rely on QApplication::style() and QApplication::setFont().
     QApplication app(argc, argv);
 
     Facet::SettingsHost::setUpApplication(
@@ -66,7 +64,7 @@ int main(int argc, char* argv[])
             .version = QStringLiteral(FACET_VERSION),
             .appCatalogs = {QStringLiteral("facet"), QStringLiteral("control-module-placement")},
             .commonCatalogs = {QStringLiteral("facet"), QStringLiteral("control-module-placement"),
-                               QStringLiteral("phosphor-components")},
+                               QStringLiteral("phosphor-settings"), QStringLiteral("phosphor-components")},
         });
     QGuiApplication::setApplicationDisplayName(Facet::HostI18n::tr("Facet"));
 
@@ -152,6 +150,7 @@ int main(int argc, char* argv[])
     modules->setSentinelPath(PhosphorPaths::appStateDir() + QStringLiteral("/control-loading"));
     modules->setSearchController(&searchController);
     modules->setPrimaryModule(QStringLiteral("placement"));
+    modules->setPlaceholderPageSource(QUrl(QStringLiteral("qrc:/qt/qml/Phosphor/Settings/ModulePage.qml")));
     modules->start();
 
     // The chord recorders suspend every global shortcut while they capture,

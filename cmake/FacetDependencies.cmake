@@ -56,29 +56,29 @@ set(FACET_DEPS phosphor-libs phosphor-engine-libs phosphor-components branding)
 
 # The phosphor-libs commit (LGPL-2.1-or-later, phosphorworks/phosphor-libs)
 # Facet builds against. A commit, not a release, so VERSION is the commit hash.
-set(FACET_DEP_phosphor-libs_VERSION "30171101f4b01409e98bd04ee3a0760b57d39740")
-set(FACET_DEP_phosphor-libs_URL "${PHOSPHOR_FORGE}/phosphor-libs/archive/30171101f4b01409e98bd04ee3a0760b57d39740.tar.gz")
-set(FACET_DEP_phosphor-libs_FILE "phosphor-libs-30171101f4b01409e98bd04ee3a0760b57d39740.tar.gz")
-set(FACET_DEP_phosphor-libs_SHA256 "4813167147d456f46d64fb8730fb0916baa0a5a79e3207b76dd7159e9ed0c0d8")
+set(FACET_DEP_phosphor-libs_VERSION "5e1233b827158d54da6a1216a23a3a6d37343bed")
+set(FACET_DEP_phosphor-libs_URL "${PHOSPHOR_FORGE}/phosphor-libs/archive/5e1233b827158d54da6a1216a23a3a6d37343bed.tar.gz")
+set(FACET_DEP_phosphor-libs_FILE "phosphor-libs-5e1233b827158d54da6a1216a23a3a6d37343bed.tar.gz")
+set(FACET_DEP_phosphor-libs_SHA256 "a846ecf72984c151c4db2c1add1026c6d2154d449cb884be53ec012e1937cc17")
 
 # The phosphor-engine-libs commit (LGPL-2.1-or-later,
 # phosphorworks/phosphor-engine-libs): provides PhosphorPlacementSettingsModule
 # (placement.so) and org.phosphor.zonerendering. Added as a subproject after
 # phosphor-libs so it builds on this tree's phosphor-libs. Facet itself links
 # zero engine libraries (enforced by phosphor_link_firewall).
-set(FACET_DEP_phosphor-engine-libs_VERSION "b558080728a318f233ca628d87142e8d661ff2f3")
-set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/b558080728a318f233ca628d87142e8d661ff2f3.tar.gz")
-set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-b558080728a318f233ca628d87142e8d661ff2f3.tar.gz")
-set(FACET_DEP_phosphor-engine-libs_SHA256 "d33ffa3271df2b544d7a7feb8a1bb6f123c7aceb5fac731a3606b9e8ca6ae915")
+set(FACET_DEP_phosphor-engine-libs_VERSION "2cde3640cd2de866a7cba00973cb22f87cca47a0")
+set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/2cde3640cd2de866a7cba00973cb22f87cca47a0.tar.gz")
+set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-2cde3640cd2de866a7cba00973cb22f87cca47a0.tar.gz")
+set(FACET_DEP_phosphor-engine-libs_SHA256 "2045e97b65a5830b2e767ce459d862ed10a1f1729128150de3d99c481fe0ca67")
 
 # The phosphor-components commit (LGPL-2.1-or-later,
-# phosphorworks/phosphor-components): Phosphor.Design and Phosphor.Components
-# shared QML modules. Added as a subproject after phosphor-libs so it builds on
-# this tree's phosphor-libs.
-set(FACET_DEP_phosphor-components_VERSION "3f826bbcf709c72b467f489a426d4f8f08809a6b")
-set(FACET_DEP_phosphor-components_URL "${PHOSPHOR_FORGE}/phosphor-components/archive/3f826bbcf709c72b467f489a426d4f8f08809a6b.tar.gz")
-set(FACET_DEP_phosphor-components_FILE "phosphor-components-3f826bbcf709c72b467f489a426d4f8f08809a6b.tar.gz")
-set(FACET_DEP_phosphor-components_SHA256 "8a51ecf058a6cfc3f78830b0c37c32c32cd472afa57c77725ca2d9e6621ce6f9")
+# phosphorworks/phosphor-components): Phosphor.Design, Phosphor.Style,
+# Phosphor.Settings, and Phosphor.Components shared QML modules. Added as a
+# subproject after phosphor-libs so it builds on this tree's phosphor-libs.
+set(FACET_DEP_phosphor-components_VERSION "a18322bb51bdce1fd3e5cb22413d162685a5eb78")
+set(FACET_DEP_phosphor-components_URL "${PHOSPHOR_FORGE}/phosphor-components/archive/a18322bb51bdce1fd3e5cb22413d162685a5eb78.tar.gz")
+set(FACET_DEP_phosphor-components_FILE "phosphor-components-a18322bb51bdce1fd3e5cb22413d162685a5eb78.tar.gz")
+set(FACET_DEP_phosphor-components_SHA256 "285a143acc7454c13219de44661288d77d9ca991d7bb5927e62f642e6feaf394")
 
 # The suite's branding release (CC-BY-SA-4.0, phosphorworks/branding):
 # Facet's icon, installed from it with its cmake/PhosphorBranding.cmake.
@@ -386,14 +386,16 @@ endmacro()
 #
 # Adds phosphor-components as a subproject after phosphor-libs with shared QML
 # modules enabled (PHOSPHOR_COMPONENTS_QML_INSTALL) so Facet and loaded control
-# modules share one instance of Phosphor.Components and Phosphor.Design.
+# modules share one instance of Phosphor.Components, Phosphor.Design,
+# Phosphor.Style, and Phosphor.Settings.
 macro(facet_add_phosphor_components)
     if(NOT TARGET PhosphorAnimation::PhosphorAnimation)
         message(FATAL_ERROR "facet_add_phosphor_components() needs phosphor-libs added first "
                             "(facet_add_phosphor_libs)")
     endif()
     set(PHOSPHOR_COMPONENTS_QML_INSTALL ON)
-    if(TARGET PhosphorComponents::PhosphorComponentsQml AND TARGET PhosphorDesign::PhosphorDesignQml)
+    if(TARGET PhosphorComponents::PhosphorComponentsQml AND TARGET PhosphorDesign::PhosphorDesignQml
+       AND TARGET PhosphorStyle::PhosphorStyleQml AND TARGET PhosphorSettings::PhosphorSettingsQml)
         # An app or superbuild added phosphor-components before this tree.
     elseif(PHOSPHOR_DEPS_ARCHIVES)
         _facet_extract_pinned(phosphor-components phosphor-components_SOURCE_DIR)
@@ -405,8 +407,9 @@ macro(facet_add_phosphor_components)
                       URL "${FACET_DEP_phosphor-components_URL}"
                       URL_HASH SHA256=${FACET_DEP_phosphor-components_SHA256})
     endif()
-    if(NOT TARGET PhosphorComponents::PhosphorComponentsQml OR NOT TARGET PhosphorDesign::PhosphorDesignQml)
-        message(FATAL_ERROR "phosphor-components at ${phosphor-components_SOURCE_DIR} defines no "
-                            "PhosphorComponents::PhosphorComponentsQml or PhosphorDesign::PhosphorDesignQml")
+    if(NOT TARGET PhosphorComponents::PhosphorComponentsQml OR NOT TARGET PhosphorDesign::PhosphorDesignQml
+       OR NOT TARGET PhosphorStyle::PhosphorStyleQml OR NOT TARGET PhosphorSettings::PhosphorSettingsQml)
+        message(FATAL_ERROR "phosphor-components at ${phosphor-components_SOURCE_DIR} is missing one of "
+                            "PhosphorComponentsQml, PhosphorDesignQml, PhosphorStyleQml, or PhosphorSettingsQml")
     endif()
 endmacro()
