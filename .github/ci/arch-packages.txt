@@ -20,9 +20,8 @@ wayland-protocols
 plasma-wayland-protocols
 # Qt declares QVulkanInstance only when the Vulkan headers are present.
 vulkan-headers
-# Required by Facet's window shell and org.kde.desktop Qt Quick Controls style.
+# Runtime QML import for legacy placement.so pages until workspace#57.
 kirigami
-qqc2-desktop-style
 # Optional lookup in phosphor-shortcuts.
 kglobalaccel
 # Offscreen QML tests and private test D-Bus sessions.

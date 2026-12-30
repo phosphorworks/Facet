@@ -37,29 +37,29 @@ let
   # network, so each archive is fetched as a fixed-output derivation and passed
   # to CMake via PHOSPHOR_DEPS_ARCHIVES under its exact FILE name.
   phosphorLibsArchive = {
-    name = "phosphor-libs-30171101f4b01409e98bd04ee3a0760b57d39740.tar.gz";
+    name = "phosphor-libs-5e1233b827158d54da6a1216a23a3a6d37343bed.tar.gz";
     path = fetchurl {
-      url = "https://github.com/phosphorworks/phosphor-libs/archive/30171101f4b01409e98bd04ee3a0760b57d39740.tar.gz";
-      # sha256 4813167147d456f46d64fb8730fb0916baa0a5a79e3207b76dd7159e9ed0c0d8
-      hash = "sha256-SBMWcUfUVvRtZPuHMPsJFrqgpaeeMge3bdcVnp7QwNg=";
+      url = "https://github.com/phosphorworks/phosphor-libs/archive/5e1233b827158d54da6a1216a23a3a6d37343bed.tar.gz";
+      # sha256 a846ecf72984c151c4db2c1add1026c6d2154d449cb884be53ec012e1937cc17
+      hash = "sha256-qEbs9ymEwVHE2ywa3RAmxtIVTUScuIS+U+wBLhk3zBc=";
     };
   };
   depsArchives = linkFarm "facet-deps-archives" [
     phosphorLibsArchive
     {
-      name = "phosphor-engine-libs-b558080728a318f233ca628d87142e8d661ff2f3.tar.gz";
+      name = "phosphor-engine-libs-2cde3640cd2de866a7cba00973cb22f87cca47a0.tar.gz";
       path = fetchurl {
-        url = "https://github.com/phosphorworks/phosphor-engine-libs/archive/b558080728a318f233ca628d87142e8d661ff2f3.tar.gz";
-        # sha256 d33ffa3271df2b544d7a7feb8a1bb6f123c7aceb5fac731a3606b9e8ca6ae915
-        hash = "sha256-0z/6MnHfK1RNen/rihu28SPHrOtfrHMaNga56Mpq6RU=";
+        url = "https://github.com/phosphorworks/phosphor-engine-libs/archive/2cde3640cd2de866a7cba00973cb22f87cca47a0.tar.gz";
+        # sha256 2045e97b65a5830b2e767ce459d862ed10a1f1729128150de3d99c481fe0ca67
+        hash = "sha256-IEXpe2WlgwsudnzkWdhi7RCh8XKRKBUN49mcSB/gymc=";
       };
     }
     {
-      name = "phosphor-components-3f826bbcf709c72b467f489a426d4f8f08809a6b.tar.gz";
+      name = "phosphor-components-a18322bb51bdce1fd3e5cb22413d162685a5eb78.tar.gz";
       path = fetchurl {
-        url = "https://github.com/phosphorworks/phosphor-components/archive/3f826bbcf709c72b467f489a426d4f8f08809a6b.tar.gz";
-        # sha256 8a51ecf058a6cfc3f78830b0c37c32c32cd472afa57c77725ca2d9e6621ce6f9
-        hash = "sha256-ilHs8Fimz8P3iDCww3wywyzUcq+lfHdyXKLZ5mIc5vk=";
+        url = "https://github.com/phosphorworks/phosphor-components/archive/a18322bb51bdce1fd3e5cb22413d162685a5eb78.tar.gz";
+        # sha256 285a143acc7454c13219de44661288d77d9ca991d7bb5927e62f642e6feaf394
+        hash = "sha256-KFoUOsx0VMEyGd5EZhKI132cqZHXu1kn5i9kLm/q85Q=";
       };
     }
     {
@@ -119,8 +119,8 @@ stdenv.mkDerivation {
     qt6.qtwayland
     wayland
     vulkan-headers
+    # Runtime QML import for legacy placement.so pages until workspace#57.
     kdePackages.kirigami
-    kdePackages.qqc2-desktop-style
   ];
 
   # dbus-run-session gives each test a private session bus

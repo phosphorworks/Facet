@@ -38,12 +38,7 @@ void SettingsHost::setUpStyle()
     if (!qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {
         return;
     }
-    const QString desktop = qEnvironmentVariable("XDG_CURRENT_DESKTOP").toLower();
-    if (desktop.contains(QLatin1String("kde")) || desktop.contains(QLatin1String("plasma"))) {
-        QQuickStyle::setStyle(QStringLiteral("org.kde.desktop"));
-    } else {
-        QQuickStyle::setStyle(QStringLiteral("Fusion"));
-    }
+    QQuickStyle::setStyle(QStringLiteral("Phosphor.Style"));
 }
 
 bool SettingsHost::addSharedQmlImportDirectory(QQmlEngine& engine, const QString& relativeDirectory)

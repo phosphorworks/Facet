@@ -77,14 +77,14 @@ public:
     /// translates.
     static void setUpApplication(QGuiApplication& app, const HostOptions& options);
 
-    /// Picks the Qt Quick Controls style when QT_QUICK_CONTROLS_STYLE does not
-    /// name one: org.kde.desktop in a Plasma session, else Fusion. Call it
-    /// before the first QML file loads.
+    /// Sets the Qt Quick Controls style to Phosphor.Style when
+    /// QT_QUICK_CONTROLS_STYLE does not name one. Call it before the first QML
+    /// file loads.
     static void setUpStyle();
 
     /// Adds the import directory of the shared QML modules (Phosphor.Components,
-    /// Phosphor.Design, org.phosphor.zonerendering and phosphor-libs' modules)
-    /// to @p engine.
+    /// Phosphor.Design, Phosphor.Style, Phosphor.Settings,
+    /// org.phosphor.zonerendering and phosphor-libs' modules) to @p engine.
     /// @p relativeDirectory is relative to the program's directory, so an
     /// install under any prefix finds it. The process links no copy of these
     /// modules, so a module loaded as a plugin imports the same ones by URI.

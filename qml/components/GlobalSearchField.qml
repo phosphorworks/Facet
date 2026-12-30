@@ -2,20 +2,20 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls as QQC2
 import QtQuick.Layouts
-import org.kde.kirigami as Kirigami
-import org.phosphor.control as PhosphorUi
+import Phosphor.Design as PhosphorDesign
+import org.phosphor.control as PhosphorControl
 
 /**
  * @brief Global settings search — header field + ranked results dropdown.
  *
  * Mounted in SettingsAppWindow's `headerExtras` slot. Binds the search field to
  * `searchController.query` and the dropdown to `searchController.results`;
- * selecting a result calls `host.navigateTo(address)`, which
- * opens the page and (for setting/section anchors) reveals the target.
- * Results span both simple and advanced mode: a mode-specific result carries a
- * Simple/Advanced badge, and activating one the live mode does not show flips
+ * selecting a result calls `host.navigateTo(address)`, which opens the page
+ * and (for setting/section anchors) reveals the target. Results span both
+ * simple and advanced mode: a mode-specific result carries a Simple/Advanced
+ * chip, and activating one the live mode does not show flips
  * `registry.showAdvanced` before navigating.
  *
  * `searchOpen` exposes dropdown state so the host can suppress page-step
@@ -26,7 +26,7 @@ Item {
 
     /// The page registry of the window, which holds the simple or advanced
     /// mode (`showAdvanced`).
-    required property PhosphorUi.PageRegistry registry
+    required property PhosphorControl.PageRegistry registry
     /// The host tier (Facet::SettingsHost), which opens the address of a
     /// result.
     required property QtObject host
@@ -36,7 +36,7 @@ Item {
     /// the app-defined id — the search field never interprets it.
     signal actionTriggered(string actionId)
 
-    implicitWidth: Kirigami.Units.gridUnit * 22
+    implicitWidth: PhosphorDesign.Metrics.sidePanelWidth
     implicitHeight: field.implicitHeight
 
     function activate(index) {
@@ -50,8 +50,9 @@ Item {
 
         // Action entries carry a command id instead of a navigable address.
         if (entry.actionId) {
-            root.actionTriggered(entry.actionId);
+            const actionId = entry.actionId;
             root.dismiss();
+            root.actionTriggered(actionId);
             return;
         }
         if (entry.address) {
@@ -70,25 +71,27 @@ Item {
     }
 
     function dismiss() {
+        searchDebounce.stop();
         field.text = "";
         searchController.query = "";
         resultsPopup.close();
     }
 
-    Kirigami.SearchField {
+    PhosphorDesign.SearchField {
         id: field
 
         anchors.fill: parent
         placeholderText: i18nc("@info:placeholder global settings search", "Search settings…")
         Accessible.name: i18n("Search settings")
-        // Keep the field centered in both the placeholder and typing states so
-        // the caret/query stay centered instead of jumping left on first input.
-        horizontalAlignment: Text.AlignHCenter
-        // Kirigami.SearchField auto-fires accepted() shortly after the text
-        // changes by default — which would navigate to the top result as the
-        // user types. Disable it so accepted() means "the user pressed Enter".
-        autoAccept: false
-        onTextChanged: searchDebounce.restart()
+        onTextChanged: {
+            if (field.text.length === 0) {
+                searchDebounce.stop();
+                searchController.query = "";
+                resultsPopup.close();
+            } else {
+                searchDebounce.restart();
+            }
+        }
         // Tab first completes the query to the top result's title
         // (accept-best-match), keeping focus in the field; a second Tab (already
         // at the top title) steps into the dropdown so the results stay
@@ -127,12 +130,11 @@ Item {
             }
         }
         Keys.onEscapePressed: function (event) {
-            root.dismiss();
-            event.accepted = true;
+            const hadState = event.accepted || resultsPopup.visible || searchController.query.length > 0 || field.text.length > 0;
+            if (hadState)
+                root.dismiss();
+            event.accepted = hadState;
         }
-        // The clear (X) button calls clear() then unconditionally fires
-        // accepted(); clear() empties the text first, so an empty field here
-        // means "cleared", not "Enter on a query" — don't navigate in that case.
         onAccepted: {
             if (field.text.length > 0)
                 root.activate(0);
@@ -154,52 +156,39 @@ Item {
         }
     }
 
-    Popup {
+    QQC2.Popup {
         id: resultsPopup
 
-        y: field.height + Kirigami.Units.smallSpacing
+        y: field.height + PhosphorDesign.Metrics.space4
         x: 0
-        // Match the search field exactly so the dropdown's left/right edges line
-        // up with the input rather than spilling past it.
+        // Match the search field width so the dropdown aligns with the input.
         width: field.width
-        padding: Kirigami.Units.smallSpacing
-        closePolicy: Popup.CloseOnEscape | Popup.CloseOnPressOutside
-
-        // The View colorSet is pinned on the contentItem and background
-        // individually, NOT on the Popup node: Kirigami's theme attachment
-        // resolves through parentItem(), and a QQuickPopup's background /
-        // contentItem parent to the internal popup item (→ Overlay.overlay),
-        // so a pin on the Popup node never reaches them. Upstream
-        // qqc2-desktop-style's ToolTip.qml uses this same per-item pattern.
-        // The explicit background (mirroring the LayoutComboBox popup frame)
-        // exists so the pin has a themed Rectangle to land on — the style's
-        // default background can't carry attached properties from here.
-        background: Rectangle {
-            Kirigami.Theme.colorSet: Kirigami.Theme.View
-            Kirigami.Theme.inherit: false
-            color: Kirigami.Theme.backgroundColor
-            border.color: Kirigami.ColorUtils.linearInterpolation(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, Kirigami.Theme.frameContrast)
-            border.width: 1
-            radius: Kirigami.Units.smallSpacing
-        }
+        padding: PhosphorDesign.Metrics.space6
+        closePolicy: QQC2.Popup.CloseOnEscape | QQC2.Popup.CloseOnPressOutside
 
         contentItem: ColumnLayout {
-            Kirigami.Theme.colorSet: Kirigami.Theme.View
-            Kirigami.Theme.inherit: false
-            spacing: Kirigami.Units.smallSpacing
+            spacing: PhosphorDesign.Metrics.space4
 
             ListView {
                 id: resultsList
 
+                readonly property real _maxListHeight: {
+                    const overlay = QQC2.Overlay.overlay;
+                    const overlayAvail = overlay && overlay.height > 0 ? Math.max(PhosphorDesign.Metrics.listRowHeight, overlay.height - field.height - 4 * PhosphorDesign.Metrics.space16) : Math.round(9 * PhosphorDesign.Metrics.listRowHeight);
+                    return Math.min(Math.round(9 * PhosphorDesign.Metrics.listRowHeight), overlayAvail);
+                }
+
                 Layout.fillWidth: true
-                Layout.preferredHeight: Math.min(contentHeight, Kirigami.Units.gridUnit * 20)
+                Layout.preferredHeight: Math.min(contentHeight, _maxListHeight)
                 clip: true
                 model: searchController.results
                 visible: count > 0
                 keyNavigationEnabled: true
 
-                ScrollBar.vertical: ScrollBar {
-                    policy: ScrollBar.AsNeeded
+                QQC2.ScrollBar.vertical: QQC2.ScrollBar {
+                    id: resultsScrollBar
+
+                    policy: QQC2.ScrollBar.AsNeeded
                 }
 
                 Keys.onReturnPressed: root.activate(currentIndex)
@@ -234,7 +223,7 @@ Item {
                     event.accepted = true;
                 }
 
-                delegate: ItemDelegate {
+                delegate: QQC2.ItemDelegate {
                     id: resultDelegate
 
                     required property int index
@@ -245,12 +234,11 @@ Item {
                     readonly property string modeLabel: modelData.mode === 1 ? i18nc("@info search result mode badge", "Simple") : modelData.mode === 2 ? i18nc("@info search result mode badge", "Advanced") : ""
 
                     // Reserve the scrollbar's gutter so the row content ends
-                    // at the scrollbar's left edge instead of running
-                    // underneath it (mirrors the LayoutComboBox popup list).
-                    width: ListView.view ? ListView.view.width - (resultsList.ScrollBar.vertical.visible ? resultsList.ScrollBar.vertical.width : 0) : implicitWidth
+                    // at the scrollbar's left edge instead of running beneath it.
+                    width: ListView.view ? ListView.view.width - (resultsScrollBar.visible ? resultsScrollBar.width : 0) : implicitWidth
                     highlighted: ListView.isCurrentItem
-                    topPadding: Kirigami.Units.smallSpacing
-                    bottomPadding: Kirigami.Units.smallSpacing
+                    topPadding: PhosphorDesign.Metrics.space6
+                    bottomPadding: PhosphorDesign.Metrics.space6
                     // Title, then breadcrumb, then the mode badge — each
                     // appended only when present, so screen readers hear the
                     // same context the row shows.
@@ -265,64 +253,52 @@ Item {
                     onClicked: root.activate(resultDelegate.index)
 
                     contentItem: RowLayout {
-                        spacing: Kirigami.Units.largeSpacing
+                        spacing: PhosphorDesign.Metrics.space10
 
-                        Kirigami.Icon {
-                            source: resultDelegate.modelData.icon.length > 0 ? resultDelegate.modelData.icon : "settings-configure"
+                        PhosphorDesign.ControlIcon {
+                            name: resultDelegate.modelData.icon.length > 0 ? resultDelegate.modelData.icon : "tune"
                             Layout.alignment: Qt.AlignVCenter
-                            Layout.preferredWidth: Kirigami.Units.iconSizes.smallMedium
-                            Layout.preferredHeight: Kirigami.Units.iconSizes.smallMedium
-                            // Recolors symbolic icons to track the (highlighted)
-                            // text; full-color page icons ignore `color`.
-                            color: resultDelegate.highlighted ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.textColor
+                            sourceSize: Qt.size(PhosphorDesign.Metrics.iconSmall, PhosphorDesign.Metrics.iconSmall)
+                            color: resultDelegate.highlighted ? PhosphorDesign.Theme.accent : PhosphorDesign.Theme.muted
                         }
 
                         ColumnLayout {
                             Layout.fillWidth: true
-                            spacing: 0
+                            spacing: PhosphorDesign.Metrics.space2
 
-                            Label {
+                            Text {
                                 Layout.fillWidth: true
                                 text: resultDelegate.modelData.title
                                 textFormat: Text.PlainText
                                 elide: Text.ElideRight
-                                color: resultDelegate.highlighted ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.textColor
+                                color: PhosphorDesign.Theme.text
+                                font.family: PhosphorDesign.Metrics.fontUi
+                                font.pixelSize: PhosphorDesign.Metrics.textBody
+                                font.weight: PhosphorDesign.Metrics.weightBody
                             }
 
-                            Label {
+                            Text {
                                 Layout.fillWidth: true
                                 visible: text.length > 0
                                 text: resultDelegate.modelData.subtitle
                                 textFormat: Text.PlainText
-                                font.pointSize: Kirigami.Theme.smallFont.pointSize
-                                color: resultDelegate.highlighted ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.disabledTextColor
-                                opacity: resultDelegate.highlighted ? 0.85 : 1.0
                                 elide: Text.ElideRight
+                                color: PhosphorDesign.Theme.muted
+                                font.family: PhosphorDesign.Metrics.fontUi
+                                font.pixelSize: PhosphorDesign.Metrics.textLabel
+                                font.weight: PhosphorDesign.Metrics.weightBody
                             }
                         }
 
                         // Mode badge: which mode owns this result. Activating
                         // it from the other mode switches automatically (see
-                        // activate()), so the pill is information, not a
+                        // activate()), so the chip is information, not a
                         // warning.
-                        Rectangle {
+                        PhosphorDesign.Chip {
                             visible: resultDelegate.modeLabel.length > 0
                             Layout.alignment: Qt.AlignVCenter
-                            implicitWidth: modeBadgeLabel.implicitWidth + Kirigami.Units.smallSpacing * 2
-                            implicitHeight: modeBadgeLabel.implicitHeight + Kirigami.Units.smallSpacing
-                            radius: height / 2
-                            color: "transparent"
-                            border.width: 1
-                            border.color: resultDelegate.highlighted ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.disabledTextColor
-
-                            Label {
-                                id: modeBadgeLabel
-
-                                anchors.centerIn: parent
-                                text: resultDelegate.modeLabel
-                                font.pointSize: Kirigami.Theme.smallFont.pointSize
-                                color: resultDelegate.highlighted ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.disabledTextColor
-                            }
+                            text: resultDelegate.modeLabel
+                            tone: resultDelegate.highlighted ? "accent" : "neutral"
                         }
                     }
                 }
@@ -330,11 +306,11 @@ Item {
 
             // "Did you mean …" — clicking it re-runs the search with the
             // suggested term. Shown only on a zero-result query.
-            ItemDelegate {
+            QQC2.ItemDelegate {
                 Layout.fillWidth: true
                 visible: resultsList.count === 0 && searchController.suggestion.length > 0
                 text: i18nc("@action search did-you-mean suggestion", "Did you mean “%1”?", searchController.suggestion)
-                icon.name: "edit-find"
+                icon.name: "search"
                 onClicked: {
                     field.text = searchController.suggestion;
                     searchDebounce.restart();
@@ -342,15 +318,11 @@ Item {
             }
 
             // No results + no suggestion.
-            Label {
+            PhosphorDesign.EmptyState {
                 Layout.fillWidth: true
-                Layout.margins: Kirigami.Units.smallSpacing
                 visible: searchController.query.length > 0 && resultsList.count === 0 && searchController.suggestion.length === 0
+                iconName: "search"
                 text: i18nc("@info search empty state", "No matches for “%1”", searchController.query)
-                textFormat: Text.PlainText
-                color: Kirigami.Theme.disabledTextColor
-                horizontalAlignment: Text.AlignHCenter
-                wrapMode: Text.Wrap
             }
         }
     }

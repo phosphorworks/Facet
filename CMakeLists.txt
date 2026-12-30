@@ -91,7 +91,6 @@ foreach(_facet_private GuiPrivate ShaderToolsPrivate WaylandClientPrivate)
         find_package(Qt6${_facet_private} CONFIG REQUIRED)
     endif()
 endforeach()
-find_package(KF6Kirigami REQUIRED)
 
 if(QT_KNOWN_POLICY_QTP0001)
     qt_policy(SET QTP0001 NEW)
@@ -203,7 +202,6 @@ target_link_libraries(facet
         Qt6::Quick
         Qt6::QuickControls2
         Qt6::Widgets
-        KF6::Kirigami
 )
 
 # Link firewall: keep facet 100% app- and engine-neutral.
@@ -222,17 +220,24 @@ phosphor_link_firewall(facet
         "^PhosphorWorkspaces"
         "^PhosphorContextResolver"
         "^PhosphorRules"
-    REASON "Facet links only facet_host, phosphor-libs, PhosphorDesignQmlShared, Qt and Kirigami, with zero app or engine libraries."
+    REASON "Facet links only facet_host, phosphor-libs, PhosphorDesignQmlShared and Qt, with zero app or engine libraries."
 )
 
 # Shared QML modules loaded at run time from Facet's private QML import dir so
 # the host and every loaded control module share one instance of each module.
-set(_facet_shared_qml_modules Phosphor.Components Phosphor.Design org.phosphor.zonerendering)
+set(_facet_shared_qml_modules
+    Phosphor.Components
+    Phosphor.Design
+    Phosphor.Style
+    Phosphor.Settings
+    org.phosphor.zonerendering
+)
 if(NOT PHOSPHOR_LIBS_INSTALLED)
     list(APPEND _facet_shared_qml_modules org.phosphor.control org.phosphor.animation org.phosphor.surface)
 endif()
 
 foreach(_facet_qml_shared IN ITEMS PhosphorComponentsQmlShared PhosphorDesignQmlShared
+                                   PhosphorStyleQmlShared PhosphorSettingsQmlShared
                                    PhosphorZoneRenderingQmlShared
                                    PhosphorControlQmlShared PhosphorAnimationQmlShared
                                    PhosphorSurfaceQuickQmlShared)
