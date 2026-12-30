@@ -2,7 +2,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import QtQuick
-import QtQuick.Controls
+import QtQuick.Controls as QQC2
+import QtQuick.Templates as T
 import Phosphor.Design as PhosphorDesign
 
 // Release notes dialog, opened from the About page.
@@ -10,18 +11,18 @@ import Phosphor.Design as PhosphorDesign
 // Hosts the shared Phosphor.Design.ReleaseNotes view inside a DialogCard.
 // Escape clears non-empty SearchField text first, then closes via DialogCard
 // (or FocusScope if a focused child hid itself).
-Popup {
+T.Popup {
     id: root
 
     required property QtObject whatsNew
 
-    readonly property real _hostWidth: Overlay.overlay ? Overlay.overlay.width : (parent ? parent.width : 600)
-    readonly property real _hostHeight: Overlay.overlay ? Overlay.overlay.height : (parent ? parent.height : 640)
+    readonly property real _hostWidth: QQC2.Overlay.overlay ? QQC2.Overlay.overlay.width : (parent ? parent.width : 600)
+    readonly property real _hostHeight: QQC2.Overlay.overlay ? QQC2.Overlay.overlay.height : (parent ? parent.height : 640)
     readonly property real _maxHeight: Math.max(0, root._hostHeight - 2 * PhosphorDesign.Metrics.space16)
     readonly property real _cardChromeHeight: 2 * PhosphorDesign.Metrics.space20 + PhosphorDesign.Metrics.lineHeading + 2 * PhosphorDesign.Metrics.gapLoose + PhosphorDesign.Metrics.controlHeight
     readonly property real _availableBodyHeight: Math.max(0, root._maxHeight - root._cardChromeHeight)
 
-    anchors.centerIn: Overlay.overlay
+    anchors.centerIn: QQC2.Overlay.overlay
     width: Math.max(0, Math.min(600, root._hostWidth - 2 * PhosphorDesign.Metrics.space16))
     height: Math.min(card.implicitHeight, root._maxHeight)
     clip: true
@@ -30,7 +31,7 @@ Popup {
     focus: true
     padding: 0
     margins: 0
-    closePolicy: Popup.CloseOnPressOutside
+    closePolicy: QQC2.Popup.CloseOnPressOutside
 
     onAboutToShow: {
         releaseNotes.query = "";
@@ -40,7 +41,7 @@ Popup {
     onOpened: card.forceActiveFocus()
 
     background: Item {}
-    Overlay.modal: Rectangle {
+    QQC2.Overlay.modal: Rectangle {
         color: PhosphorDesign.Theme.shade
     }
 

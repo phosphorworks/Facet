@@ -4,7 +4,9 @@
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
+import QtQuick.Templates as T
 import Phosphor.Design as PhosphorDesign
+import Phosphor.Style as PhosphorStyle
 
 /**
  * Modal dialog listing keyboard shortcuts.
@@ -13,7 +15,7 @@ import Phosphor.Design as PhosphorDesign
  * WhatsNewDialog) so Qt Quick handles modal focus trapping, focus restoration,
  * and overlay stacking. Built on Phosphor.Design.DialogCard, Keycap, and Fade.
  */
-QQC2.Popup {
+T.Popup {
     id: root
 
     /// The ModuleHost supplying module-contributed keyboard shortcut reference
@@ -209,7 +211,7 @@ QQC2.Popup {
                     clip: true
                     boundsBehavior: Flickable.StopAtBounds
 
-                    QQC2.ScrollBar.vertical: QQC2.ScrollBar {
+                    QQC2.ScrollBar.vertical: PhosphorStyle.ScrollBar {
                         id: shortcutsScrollBar
 
                         policy: QQC2.ScrollBar.AsNeeded
@@ -218,7 +220,7 @@ QQC2.Popup {
                     ColumnLayout {
                         id: shortcutsColumn
 
-                        width: listFlickable.width - (shortcutsScrollBar.visible ? shortcutsScrollBar.width + PhosphorDesign.Metrics.space4 : 0)
+                        width: listFlickable.width - (shortcutsScrollBar.visible && shortcutsScrollBar.size < 1 ? shortcutsScrollBar.width + PhosphorDesign.Metrics.space4 : 0)
                         spacing: PhosphorDesign.Metrics.space8
 
                         Repeater {

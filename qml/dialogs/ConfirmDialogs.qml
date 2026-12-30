@@ -3,6 +3,7 @@
 
 import QtQuick
 import QtQuick.Controls as QQC2
+import QtQuick.Templates as T
 import Phosphor.Design as PhosphorDesign
 import org.phosphor.control as PhosphorControl
 
@@ -34,7 +35,7 @@ Item {
         return page !== null && typeof page.coversItsGroup === "function" && page.coversItsGroup();
     }
 
-    component ConfirmPopup: QQC2.Popup {
+    component ConfirmPopup: T.Popup {
         id: popup
 
         property string title

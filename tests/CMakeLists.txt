@@ -41,6 +41,7 @@ target_link_libraries(test_settings_host PRIVATE
     Qt6::Test
     Qt6::Core
     Qt6::DBus
+    Qt6::QuickControls2
     facet_host
     PhosphorControl::PhosphorControl
     PhosphorIpc::PhosphorIpcCore
