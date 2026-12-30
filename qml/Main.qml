@@ -2,10 +2,10 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import QtQuick
-import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import Phosphor.Design as PhosphorDesign
 import Phosphor.Settings as PhosphorSettings
+import Phosphor.Style as PhosphorStyle
 
 // The window of the settings app. The chrome (sidebar, breadcrumbs, module
 // header controls, the apply and discard footer, the notices of the modules)
@@ -144,9 +144,12 @@ PhosphorSettings.SettingsAppWindow {
                 text: i18n("Keyboard shortcuts")
                 onClicked: shortcutOverlay.visible ? shortcutOverlay.close() : shortcutOverlay.open()
 
-                QQC2.ToolTip.visible: shortcutsButton.hovered
-                QQC2.ToolTip.delay: 500
-                QQC2.ToolTip.text: i18nc("@info:tooltip, ? is the keyboard shortcut", "Keyboard shortcuts (?)")
+                PhosphorStyle.ToolTip {
+                    parent: shortcutsButton
+                    visible: shortcutsButton.hovered
+                    delay: 500
+                    text: i18nc("@info:tooltip, ? is the keyboard shortcut", "Keyboard shortcuts (?)")
+                }
             }
 
             PhosphorDesign.IconButton {
@@ -158,9 +161,12 @@ PhosphorSettings.SettingsAppWindow {
                 // The Menu lives at the window root, not inside this delegate.
                 onClicked: pageActionsMenu.popup(pageActionsButton, 0, pageActionsButton.height)
 
-                QQC2.ToolTip.visible: pageActionsButton.hovered
-                QQC2.ToolTip.delay: 500
-                QQC2.ToolTip.text: i18n("Page actions")
+                PhosphorStyle.ToolTip {
+                    parent: pageActionsButton
+                    visible: pageActionsButton.hovered
+                    delay: 500
+                    text: i18n("Page actions")
+                }
             }
         }
     }
@@ -292,10 +298,10 @@ PhosphorSettings.SettingsAppWindow {
         onActivated: shortcutOverlay.visible ? shortcutOverlay.close() : shortcutOverlay.open()
     }
 
-    QQC2.Menu {
+    PhosphorStyle.Menu {
         id: pageActionsMenu
 
-        QQC2.MenuItem {
+        PhosphorStyle.MenuItem {
             text: i18n("Reset page to defaults")
             Accessible.name: text
             icon.name: "restart"
@@ -308,7 +314,7 @@ PhosphorSettings.SettingsAppWindow {
             onTriggered: confirmDialogs.resetPage.open()
         }
 
-        QQC2.MenuItem {
+        PhosphorStyle.MenuItem {
             text: i18n("Discard changes on this page")
             Accessible.name: text
             icon.name: "undo"
@@ -396,7 +402,7 @@ PhosphorSettings.SettingsAppWindow {
                     elide: Text.ElideRight
                 }
 
-                QQC2.Switch {
+                PhosphorStyle.Switch {
                     id: advancedModeSwitch
 
                     Layout.alignment: Qt.AlignVCenter
@@ -404,9 +410,12 @@ PhosphorSettings.SettingsAppWindow {
                     Accessible.name: i18n("Toggle advanced settings")
                     onToggled: window.controller.registry.showAdvanced = checked
 
-                    QQC2.ToolTip.text: advancedModeFooter.modeLabel
-                    QQC2.ToolTip.visible: advancedModeFooter.compact && advancedModeSwitch.hovered
-                    QQC2.ToolTip.delay: 500
+                    PhosphorStyle.ToolTip {
+                        parent: advancedModeSwitch
+                        text: advancedModeFooter.modeLabel
+                        visible: advancedModeFooter.compact && advancedModeSwitch.hovered
+                        delay: 500
+                    }
                 }
 
                 Item {

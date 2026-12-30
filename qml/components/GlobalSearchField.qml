@@ -5,6 +5,7 @@ import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import Phosphor.Design as PhosphorDesign
+import Phosphor.Style as PhosphorStyle
 import org.phosphor.control as PhosphorControl
 
 /**
@@ -156,7 +157,7 @@ Item {
         }
     }
 
-    QQC2.Popup {
+    PhosphorStyle.Popup {
         id: resultsPopup
 
         y: field.height + PhosphorDesign.Metrics.space4
@@ -185,7 +186,7 @@ Item {
                 visible: count > 0
                 keyNavigationEnabled: true
 
-                QQC2.ScrollBar.vertical: QQC2.ScrollBar {
+                QQC2.ScrollBar.vertical: PhosphorStyle.ScrollBar {
                     id: resultsScrollBar
 
                     policy: QQC2.ScrollBar.AsNeeded
@@ -223,7 +224,7 @@ Item {
                     event.accepted = true;
                 }
 
-                delegate: QQC2.ItemDelegate {
+                delegate: PhosphorStyle.ItemDelegate {
                     id: resultDelegate
 
                     required property int index
@@ -235,7 +236,7 @@ Item {
 
                     // Reserve the scrollbar's gutter so the row content ends
                     // at the scrollbar's left edge instead of running beneath it.
-                    width: ListView.view ? ListView.view.width - (resultsScrollBar.visible ? resultsScrollBar.width : 0) : implicitWidth
+                    width: ListView.view ? ListView.view.width - (resultsScrollBar.visible && resultsScrollBar.size < 1 ? resultsScrollBar.width : 0) : implicitWidth
                     highlighted: ListView.isCurrentItem
                     topPadding: PhosphorDesign.Metrics.space6
                     bottomPadding: PhosphorDesign.Metrics.space6
@@ -306,7 +307,7 @@ Item {
 
             // "Did you mean …" — clicking it re-runs the search with the
             // suggested term. Shown only on a zero-result query.
-            QQC2.ItemDelegate {
+            PhosphorStyle.ItemDelegate {
                 Layout.fillWidth: true
                 visible: resultsList.count === 0 && searchController.suggestion.length > 0
                 text: i18nc("@action search did-you-mean suggestion", "Did you mean “%1”?", searchController.suggestion)

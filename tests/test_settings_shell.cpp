@@ -298,7 +298,9 @@ private Q_SLOTS:
     }
 
     /// Facet's own QML tree has zero org.kde.kirigami imports or Kirigami
-    /// references and zero PhosphorMotionAnimation usages.
+    /// references and zero PhosphorMotionAnimation usages, qualifies
+    /// QtQuick.Controls, and styles its own interactive shell controls through
+    /// Phosphor.Style so they stay readable under org.kde.desktop or Fusion.
     void qmlTree_hasZeroKirigamiImports()
     {
         QDirIterator it(QStringLiteral(P_SOURCE_DIR "/qml"), {QStringLiteral("*.qml")}, QDir::Files,
@@ -312,9 +314,26 @@ private Q_SLOTS:
             QVERIFY2(!text.contains(QStringLiteral("org.kde.kirigami")), qPrintable(path));
             QVERIFY2(!text.contains(QStringLiteral("Kirigami.")), qPrintable(path));
             QVERIFY2(!text.contains(QStringLiteral("PhosphorMotionAnimation")), qPrintable(path));
+            QVERIFY2(!text.contains(QRegularExpression(QStringLiteral("^import QtQuick\\.Controls(?!\\s+as\\s+\\w)"),
+                                                       QRegularExpression::MultilineOption)),
+                     qPrintable(path));
             ++checked;
         }
         QVERIFY2(checked >= 5, qPrintable(QStringLiteral("Expected at least 5 QML files, checked %1").arg(checked)));
+
+        const QString mainQml = readSource("qml/Main.qml");
+        QVERIFY(mainQml.contains(QStringLiteral("import Phosphor.Style as PhosphorStyle")));
+        QVERIFY(mainQml.contains(QStringLiteral("PhosphorStyle.Switch {")));
+        QVERIFY(mainQml.contains(QStringLiteral("PhosphorStyle.Menu {")));
+        QVERIFY(!mainQml.contains(QStringLiteral("QQC2.Switch")));
+        QVERIFY(!mainQml.contains(QStringLiteral("QQC2.Menu")));
+        QVERIFY(!mainQml.contains(QStringLiteral("QQC2.ToolTip")));
+
+        const QString searchQml = readSource("qml/components/GlobalSearchField.qml");
+        QVERIFY(searchQml.contains(QStringLiteral("import Phosphor.Style as PhosphorStyle")));
+        QVERIFY(searchQml.contains(QStringLiteral("PhosphorStyle.Popup {")));
+        QVERIFY(searchQml.contains(QStringLiteral("PhosphorStyle.ItemDelegate {")));
+        QVERIFY(!searchQml.contains(QStringLiteral("QQC2.ItemDelegate")));
     }
 
     /// The search of the window lists the shortcut overlay as an action, and
