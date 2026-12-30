@@ -825,8 +825,8 @@ private Q_SLOTS:
     }
 
     /// setUpStyle() leaves QT_QUICK_CONTROLS_STYLE overrides alone and probes
-    /// Qt's QML import paths for org/kde/desktop/qmldir when unset, falling
-    /// back to Fusion when absent.
+    /// Qt's QML import paths (including NIXPKGS_QT6_QML_IMPORT_PATH) for
+    /// org/kde/desktop/qmldir when unset, falling back to Fusion when absent.
     void setUpStyle_respectsEnvOverrideAndProbesImportPaths()
     {
         struct EnvRestore
@@ -839,6 +839,8 @@ private Q_SLOTS:
             {"QT_QUICK_CONTROLS_STYLE", qEnvironmentVariableIsSet("QT_QUICK_CONTROLS_STYLE"),
              qgetenv("QT_QUICK_CONTROLS_STYLE")},
             {"QML_IMPORT_PATH", qEnvironmentVariableIsSet("QML_IMPORT_PATH"), qgetenv("QML_IMPORT_PATH")},
+            {"NIXPKGS_QT6_QML_IMPORT_PATH", qEnvironmentVariableIsSet("NIXPKGS_QT6_QML_IMPORT_PATH"),
+             qgetenv("NIXPKGS_QT6_QML_IMPORT_PATH")},
             {"QML2_IMPORT_PATH", qEnvironmentVariableIsSet("QML2_IMPORT_PATH"), qgetenv("QML2_IMPORT_PATH")},
         };
         const QString priorStyle = QQuickStyle::name();
@@ -855,6 +857,24 @@ private Q_SLOTS:
             }
         });
 
+        // styleImportPaths() follows Qt's import search order:
+        // QML_IMPORT_PATH, NIXPKGS_QT6_QML_IMPORT_PATH, QML2_IMPORT_PATH,
+        // then QLibraryInfo::QmlImportsPath.
+        const QString qtImports = QLibraryInfo::path(QLibraryInfo::QmlImportsPath);
+        qputenv("QML_IMPORT_PATH", "/p/qml1");
+        qputenv("NIXPKGS_QT6_QML_IMPORT_PATH", "/p/nix1:/p/nix2");
+        qputenv("QML2_IMPORT_PATH", "/p/qml2");
+        QStringList expectedPaths{
+            QStringLiteral("/p/qml1"),
+            QStringLiteral("/p/nix1"),
+            QStringLiteral("/p/nix2"),
+            QStringLiteral("/p/qml2"),
+        };
+        if (!qtImports.isEmpty()) {
+            expectedPaths.append(qtImports);
+        }
+        QCOMPARE(Facet::SettingsHost::styleImportPaths(), expectedPaths);
+
         // Explicit QT_QUICK_CONTROLS_STYLE override: setUpStyle() returns early
         // without changing the active QQuickStyle.
         QQuickStyle::setStyle(QStringLiteral("Basic"));
@@ -866,15 +886,16 @@ private Q_SLOTS:
         // iff Qt's own QmlImportsPath holds org/kde/desktop/qmldir, else Fusion.
         qunsetenv("QT_QUICK_CONTROLS_STYLE");
         qunsetenv("QML_IMPORT_PATH");
+        qunsetenv("NIXPKGS_QT6_QML_IMPORT_PATH");
         qunsetenv("QML2_IMPORT_PATH");
         Facet::SettingsHost::setUpStyle();
-        const QString qtImports = QLibraryInfo::path(QLibraryInfo::QmlImportsPath);
         const bool systemHasDesktopStyle = !qtImports.isEmpty()
             && QFileInfo(QDir(qtImports).filePath(QStringLiteral("org/kde/desktop/qmldir"))).isFile();
         QCOMPARE(QQuickStyle::name(),
                  systemHasDesktopStyle ? QStringLiteral("org.kde.desktop") : QStringLiteral("Fusion"));
 
-        // QML_IMPORT_PATH and QML2_IMPORT_PATH are probed with QDir::listSeparator().
+        // QML_IMPORT_PATH, NIXPKGS_QT6_QML_IMPORT_PATH, and QML2_IMPORT_PATH
+        // are probed with QDir::listSeparator().
         QTemporaryDir emptyDir;
         QTemporaryDir desktopDir;
         QVERIFY(emptyDir.isValid());
@@ -888,12 +909,24 @@ private Q_SLOTS:
         const QString joined = emptyDir.path() + QDir::listSeparator() + desktopDir.path();
         QQuickStyle::setStyle(QStringLiteral("Basic"));
         qputenv("QML_IMPORT_PATH", joined.toLocal8Bit());
+        qunsetenv("NIXPKGS_QT6_QML_IMPORT_PATH");
         qunsetenv("QML2_IMPORT_PATH");
         Facet::SettingsHost::setUpStyle();
         QCOMPARE(QQuickStyle::name(), QStringLiteral("org.kde.desktop"));
 
         QQuickStyle::setStyle(QStringLiteral("Basic"));
         qunsetenv("QML_IMPORT_PATH");
+        qputenv("NIXPKGS_QT6_QML_IMPORT_PATH", joined.toLocal8Bit());
+        qunsetenv("QML2_IMPORT_PATH");
+        QVERIFY(Facet::SettingsHost::styleImportPaths().contains(desktopDir.path()));
+        QCOMPARE(Facet::SettingsHost::defaultStyleForImportPaths({emptyDir.path(), desktopDir.path()}),
+                 QStringLiteral("org.kde.desktop"));
+        Facet::SettingsHost::setUpStyle();
+        QCOMPARE(QQuickStyle::name(), QStringLiteral("org.kde.desktop"));
+
+        QQuickStyle::setStyle(QStringLiteral("Basic"));
+        qunsetenv("QML_IMPORT_PATH");
+        qunsetenv("NIXPKGS_QT6_QML_IMPORT_PATH");
         qputenv("QML2_IMPORT_PATH", joined.toLocal8Bit());
         Facet::SettingsHost::setUpStyle();
         QCOMPARE(QQuickStyle::name(), QStringLiteral("org.kde.desktop"));

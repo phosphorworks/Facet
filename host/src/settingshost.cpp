@@ -34,6 +34,22 @@ void SettingsHost::setUpApplication(QGuiApplication& app, const HostOptions& opt
     QGuiApplication::setWindowIcon(QIcon::fromTheme(HostIdentity::AppId));
 }
 
+QStringList SettingsHost::styleImportPaths()
+{
+    QStringList importPaths;
+    for (const char* envVar : {"QML_IMPORT_PATH", "NIXPKGS_QT6_QML_IMPORT_PATH", "QML2_IMPORT_PATH"}) {
+        const QString value = qEnvironmentVariable(envVar);
+        if (!value.isEmpty()) {
+            importPaths.append(value.split(QDir::listSeparator(), Qt::SkipEmptyParts));
+        }
+    }
+    const QString qtImports = QLibraryInfo::path(QLibraryInfo::QmlImportsPath);
+    if (!qtImports.isEmpty()) {
+        importPaths.append(qtImports);
+    }
+    return importPaths;
+}
+
 QString SettingsHost::defaultStyleForImportPaths(const QStringList& importPaths)
 {
     for (const QString& importPath : importPaths) {
@@ -61,18 +77,7 @@ void SettingsHost::setUpStyle()
     // import Phosphor.Design and Phosphor.Style explicitly, so keep
     // org.kde.desktop (or Fusion when qqc2-desktop-style is absent) as the
     // global style until all shipped modules finish porting to Phosphor.Design.
-    QStringList importPaths;
-    const QString qtImports = QLibraryInfo::path(QLibraryInfo::QmlImportsPath);
-    if (!qtImports.isEmpty()) {
-        importPaths.append(qtImports);
-    }
-    for (const char* envVar : {"QML_IMPORT_PATH", "QML2_IMPORT_PATH"}) {
-        const QString value = qEnvironmentVariable(envVar);
-        if (!value.isEmpty()) {
-            importPaths.append(value.split(QDir::listSeparator(), Qt::SkipEmptyParts));
-        }
-    }
-    QQuickStyle::setStyle(defaultStyleForImportPaths(importPaths));
+    QQuickStyle::setStyle(defaultStyleForImportPaths(styleImportPaths()));
 }
 
 bool SettingsHost::addSharedQmlImportDirectory(QQmlEngine& engine, const QString& relativeDirectory)

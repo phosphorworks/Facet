@@ -173,10 +173,10 @@ if(TARGET facet_translations)
     add_test(NAME test_settings_catalogs COMMAND test_settings_catalogs)
 endif()
 
-# ── Offscreen page check (facet --check-pages with staged placement.so) ──────
+# ── Offscreen page check (facet --check-pages with staged placement modules) ─
 # Writes a temporary placement host descriptor into the isolated test XDG data
-# dir so placement.so resolves a host and exercises all of its QML pages in
-# both simple and advanced modes alongside Facet's own shell QML files.
+# dir so the placement modules resolve a host and exercise all of their QML
+# pages in both simple and advanced modes alongside Facet's own shell QML files.
 set(_facet_page_check_data "${CMAKE_CURRENT_BINARY_DIR}/page-check-data")
 file(MAKE_DIRECTORY "${_facet_page_check_data}/phosphor-works/placement-hosts")
 file(WRITE "${_facet_page_check_data}/phosphor-works/placement-hosts/facet-page-check.json" [=[
@@ -190,6 +190,41 @@ file(WRITE "${_facet_page_check_data}/phosphor-works/placement-hosts/facet-page-
     "Desktops": ["FacetTest"]
 }
 ]=])
+
+# ── Placement module coexistence & isolation tests ───────────────────────────
+add_executable(test_placement_modules test_placement_modules.cpp)
+target_link_libraries(test_placement_modules PRIVATE
+    Qt6::Test
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Widgets
+    facet_host
+    PhosphorControl::PhosphorControl
+    PhosphorRegistry::PhosphorRegistry
+)
+add_dependencies(test_placement_modules facet_modules)
+foreach(_facet_meta_target IN ITEMS
+        PhosphorPlacementSettingsModule_module_metadata
+        PhosphorPlacementSnappingModule_module_metadata
+        PhosphorPlacementTilingModule_module_metadata
+        PhosphorPlacementScrollingModule_module_metadata)
+    if(TARGET ${_facet_meta_target})
+        add_dependencies(test_placement_modules ${_facet_meta_target})
+    endif()
+endforeach()
+target_compile_definitions(test_placement_modules PRIVATE
+    "P_PLACEMENT_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementSettingsModule>\""
+    "P_SNAPPING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementSnappingModule>\""
+    "P_TILING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementTilingModule>\""
+    "P_SCROLLING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementScrollingModule>\""
+    "P_PLACEMENT_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementSettingsModule,MODULE_METADATA_FILE>\""
+    "P_SNAPPING_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementSnappingModule,MODULE_METADATA_FILE>\""
+    "P_TILING_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementTilingModule,MODULE_METADATA_FILE>\""
+    "P_SCROLLING_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementScrollingModule,MODULE_METADATA_FILE>\""
+    "P_MODULE_STAGING_DIR=\"${FACET_MODULE_STAGING_DIR}\""
+)
+add_test(NAME test_placement_modules COMMAND test_placement_modules)
+phosphor_add_test_data_dirs(test_placement_modules "${_facet_page_check_data}")
 
 add_test(NAME test_settings_page_check COMMAND facet --check-pages)
 set_tests_properties(test_settings_page_check PROPERTIES TIMEOUT 900)
@@ -206,3 +241,8 @@ phosphor_append_test_environment(test_settings_page_check
 
 # ─── ABOVE THIS LINE: ADD NEW TESTS ───
 phosphor_apply_directory_test_isolation()
+
+phosphor_append_test_environment(test_placement_modules
+    "XDG_CURRENT_DESKTOP=FacetTest"
+    "PHOSPHOR_PLACEMENT_SOCKET=/nonexistent/phosphor-placement-modules-test.sock"
+)
