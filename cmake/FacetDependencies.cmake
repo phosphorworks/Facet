@@ -56,29 +56,30 @@ set(FACET_DEPS phosphor-libs phosphor-engine-libs phosphor-components branding)
 
 # The phosphor-libs commit (LGPL-2.1-or-later, phosphorworks/phosphor-libs)
 # Facet builds against. A commit, not a release, so VERSION is the commit hash.
-set(FACET_DEP_phosphor-libs_VERSION "46397b4d34768ee6489cae07b4a091883e03e967")
-set(FACET_DEP_phosphor-libs_URL "${PHOSPHOR_FORGE}/phosphor-libs/archive/46397b4d34768ee6489cae07b4a091883e03e967.tar.gz")
-set(FACET_DEP_phosphor-libs_FILE "phosphor-libs-46397b4d34768ee6489cae07b4a091883e03e967.tar.gz")
-set(FACET_DEP_phosphor-libs_SHA256 "a6d20011f718bae41f7b084558bc8f1e888fadc3f8d51be9a74a1a64b2c5167b")
+set(FACET_DEP_phosphor-libs_VERSION "383bc7441219a466abdd046aa77fe74afee0eced")
+set(FACET_DEP_phosphor-libs_URL "${PHOSPHOR_FORGE}/phosphor-libs/archive/383bc7441219a466abdd046aa77fe74afee0eced.tar.gz")
+set(FACET_DEP_phosphor-libs_FILE "phosphor-libs-383bc7441219a466abdd046aa77fe74afee0eced.tar.gz")
+set(FACET_DEP_phosphor-libs_SHA256 "30453455b642f5ef0b9aa168fcf391fdd914bc3d7eb549d16524a6a331cfa283")
 
 # The phosphor-engine-libs commit (LGPL-2.1-or-later,
-# phosphorworks/phosphor-engine-libs): provides PhosphorPlacementSettingsModule
-# (placement.so) and org.phosphor.zonerendering. Added as a subproject after
-# phosphor-libs so it builds on this tree's phosphor-libs. Facet itself links
-# zero engine libraries (enforced by phosphor_link_firewall).
-set(FACET_DEP_phosphor-engine-libs_VERSION "63a65a32f30bf079295c06fa9268b422aa7d7fe3")
-set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/63a65a32f30bf079295c06fa9268b422aa7d7fe3.tar.gz")
-set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-63a65a32f30bf079295c06fa9268b422aa7d7fe3.tar.gz")
-set(FACET_DEP_phosphor-engine-libs_SHA256 "ed483fc2686bc88b2dd06d8fc9ce6da23388e775cf0df8f5a1ec2d11e15a9094")
+# phosphorworks/phosphor-engine-libs): provides the placement control modules
+# (placement.so, placement-snapping.so, placement-tiling.so,
+# placement-scrolling.so) and org.phosphor.zonerendering. Added as a subproject
+# after phosphor-libs so it builds on this tree's phosphor-libs. Facet itself
+# links zero engine libraries (enforced by phosphor_link_firewall).
+set(FACET_DEP_phosphor-engine-libs_VERSION "12df6dfa3de7fae905d2c09442391267381dae6e")
+set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/12df6dfa3de7fae905d2c09442391267381dae6e.tar.gz")
+set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-12df6dfa3de7fae905d2c09442391267381dae6e.tar.gz")
+set(FACET_DEP_phosphor-engine-libs_SHA256 "0afea954b903e7d62a7dd99693d21b75a38f4f4dc819b4f2fada69e990c8d311")
 
 # The phosphor-components commit (LGPL-2.1-or-later,
 # phosphorworks/phosphor-components): Phosphor.Design, Phosphor.Style,
 # Phosphor.Settings, and Phosphor.Components shared QML modules. Added as a
 # subproject after phosphor-libs so it builds on this tree's phosphor-libs.
-set(FACET_DEP_phosphor-components_VERSION "377fa659a91f0e995a3e7603d42233e5fabb3634")
-set(FACET_DEP_phosphor-components_URL "${PHOSPHOR_FORGE}/phosphor-components/archive/377fa659a91f0e995a3e7603d42233e5fabb3634.tar.gz")
-set(FACET_DEP_phosphor-components_FILE "phosphor-components-377fa659a91f0e995a3e7603d42233e5fabb3634.tar.gz")
-set(FACET_DEP_phosphor-components_SHA256 "c4543eb0438e1db7bc47bad48faffaa98ac1e45119836d881049851000f94d32")
+set(FACET_DEP_phosphor-components_VERSION "b36068058c90b1b6a089b6f1c727711732f9237d")
+set(FACET_DEP_phosphor-components_URL "${PHOSPHOR_FORGE}/phosphor-components/archive/b36068058c90b1b6a089b6f1c727711732f9237d.tar.gz")
+set(FACET_DEP_phosphor-components_FILE "phosphor-components-b36068058c90b1b6a089b6f1c727711732f9237d.tar.gz")
+set(FACET_DEP_phosphor-components_SHA256 "7f4c2cde6cbf63f3d1ef2d287ba7fc3dff5a012b4e916defe740f42bba1a4e16")
 
 # The suite's branding release (CC-BY-SA-4.0, phosphorworks/branding):
 # Facet's icon, installed from it with its cmake/PhosphorBranding.cmake.
@@ -352,7 +353,8 @@ endmacro()
 # facet_add_phosphor_engine_libs()
 #
 # Adds the phosphor-engine-libs tree as a subproject after phosphor-libs so it
-# builds PhosphorPlacementSettingsModule (placement.so) and the shared
+# builds the placement control modules (placement.so, placement-snapping.so,
+# placement-tiling.so, placement-scrolling.so) and the shared
 # org.phosphor.zonerendering QML module on this tree's phosphor-libs.
 macro(facet_add_phosphor_engine_libs)
     if(NOT TARGET PhosphorIpc::PhosphorIpcCore)
@@ -376,10 +378,16 @@ macro(facet_add_phosphor_engine_libs)
                       URL "${FACET_DEP_phosphor-engine-libs_URL}"
                       URL_HASH SHA256=${FACET_DEP_phosphor-engine-libs_SHA256})
     endif()
-    if(NOT TARGET PhosphorPlacementSettingsModule)
-        message(FATAL_ERROR "phosphor-engine-libs at ${phosphor-engine-libs_SOURCE_DIR} defines no "
-                            "PhosphorPlacementSettingsModule")
-    endif()
+    foreach(_f_placement_target IN ITEMS
+            PhosphorPlacementSettingsModule
+            PhosphorPlacementSnappingModule
+            PhosphorPlacementTilingModule
+            PhosphorPlacementScrollingModule)
+        if(NOT TARGET ${_f_placement_target})
+            message(FATAL_ERROR "phosphor-engine-libs at ${phosphor-engine-libs_SOURCE_DIR} defines no "
+                                "${_f_placement_target}")
+        endif()
+    endforeach()
 endmacro()
 
 # facet_add_phosphor_components()

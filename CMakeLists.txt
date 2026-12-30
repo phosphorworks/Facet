@@ -246,17 +246,31 @@ foreach(_facet_qml_shared IN ITEMS PhosphorComponentsQmlShared PhosphorDesignQml
     endif()
 endforeach()
 
-# Stage placement.so under <build>/plugins/control/ (or <superbuild>/Facet/plugins/control/)
-# for build-tree and --check-pages runs (PluginCatalog requires non-symlink, go-w permissions).
+# Stage the placement control modules under <build>/plugins/control/ (or
+# <superbuild>/Facet/plugins/control/) for build-tree and --check-pages runs
+# (PluginCatalog requires non-symlink, go-w permissions).
+set(_facet_placement_modules
+    PhosphorPlacementSettingsModule
+    PhosphorPlacementSnappingModule
+    PhosphorPlacementTilingModule
+    PhosphorPlacementScrollingModule
+)
 set(FACET_PLUGIN_PATH "${CMAKE_CURRENT_BINARY_DIR}/plugins")
 add_custom_target(facet_modules ALL
     COMMAND ${CMAKE_COMMAND} -E make_directory "${FACET_PLUGIN_PATH}/control"
-    COMMAND ${CMAKE_COMMAND} -E copy_if_different $<TARGET_FILE:PhosphorPlacementSettingsModule>
+    COMMAND ${CMAKE_COMMAND} -E copy_if_different
+        $<TARGET_FILE:PhosphorPlacementSettingsModule>
+        $<TARGET_FILE:PhosphorPlacementSnappingModule>
+        $<TARGET_FILE:PhosphorPlacementTilingModule>
+        $<TARGET_FILE:PhosphorPlacementScrollingModule>
         "${FACET_PLUGIN_PATH}/control/"
     COMMAND chmod go-w "${FACET_PLUGIN_PATH}" "${FACET_PLUGIN_PATH}/control"
         "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:PhosphorPlacementSettingsModule>"
-    DEPENDS PhosphorPlacementSettingsModule
-    COMMENT "Copying placement settings module to ${FACET_PLUGIN_PATH}/control"
+        "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:PhosphorPlacementSnappingModule>"
+        "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:PhosphorPlacementTilingModule>"
+        "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:PhosphorPlacementScrollingModule>"
+    DEPENDS ${_facet_placement_modules}
+    COMMENT "Copying placement settings modules to ${FACET_PLUGIN_PATH}/control"
     VERBATIM
 )
 add_dependencies(facet facet_modules)
@@ -318,13 +332,13 @@ if(FACET_TOP_LEVEL)
     )
 
     phosphor_install_embedded(
-        FOR facet PhosphorPlacementSettingsModule
+        FOR facet ${_facet_placement_modules}
         QML_MODULES ${_facet_shared_qml_modules}
     )
 
     # ABI capability manifests for packaging recipes: one for Facet itself
-    # (phosphor-libs + phosphor-components) and one for placement.so
-    # (phosphor-libs + phosphor-engine-libs).
+    # (phosphor-libs + phosphor-components) and one for the placement control
+    # modules (phosphor-libs + phosphor-engine-libs).
     phosphor_install_abi_manifest(
         DESTINATION "${KDE_INSTALL_DATADIR}/${PHOSPHOR_SUITE_DIRECTORY_NAME}/facet"
         FOR facet
@@ -332,7 +346,7 @@ if(FACET_TOP_LEVEL)
     )
     phosphor_install_abi_manifest(
         DESTINATION "${KDE_INSTALL_DATADIR}/${PHOSPHOR_SUITE_DIRECTORY_NAME}/facet"
-        FOR PhosphorPlacementSettingsModule
+        FOR ${_facet_placement_modules}
         FILENAME placement-abi.txt
     )
 
