@@ -67,10 +67,10 @@ set(FACET_DEP_phosphor-libs_SHA256 "30453455b642f5ef0b9aa168fcf391fdd914bc3d7eb5
 # placement-scrolling.so) and org.phosphor.zonerendering. Added as a subproject
 # after phosphor-libs so it builds on this tree's phosphor-libs. Facet itself
 # links zero engine libraries (enforced by phosphor_link_firewall).
-set(FACET_DEP_phosphor-engine-libs_VERSION "12df6dfa3de7fae905d2c09442391267381dae6e")
-set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/12df6dfa3de7fae905d2c09442391267381dae6e.tar.gz")
-set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-12df6dfa3de7fae905d2c09442391267381dae6e.tar.gz")
-set(FACET_DEP_phosphor-engine-libs_SHA256 "0afea954b903e7d62a7dd99693d21b75a38f4f4dc819b4f2fada69e990c8d311")
+set(FACET_DEP_phosphor-engine-libs_VERSION "55af81319ea00d59d6f29c53569456250923cf07")
+set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/55af81319ea00d59d6f29c53569456250923cf07.tar.gz")
+set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-55af81319ea00d59d6f29c53569456250923cf07.tar.gz")
+set(FACET_DEP_phosphor-engine-libs_SHA256 "e9cfaed05b26da1dce72082c1bbcd78b57f400d68028e5d9309fdca53cd2fc61")
 
 # The phosphor-components commit (LGPL-2.1-or-later,
 # phosphorworks/phosphor-components): Phosphor.Design, Phosphor.Style,
