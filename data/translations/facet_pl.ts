@@ -622,6 +622,11 @@
         <translation>Pokaż określoną sekcję na stronie (odnośnik bezpośredni)</translation>
     </message>
     <message>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="106"/>
+        <source>About %1</source>
+        <translation>O programie %1</translation>
+    </message>
+    <message>
         <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="354"/>
         <source>Appearance</source>
         <translation>Wygląd</translation>

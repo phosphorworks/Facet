@@ -622,6 +622,11 @@
         <translation>Einen bestimmten Abschnitt auf der Seite anzeigen (Deep Link)</translation>
     </message>
     <message>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="106"/>
+        <source>About %1</source>
+        <translation>Über %1</translation>
+    </message>
+    <message>
         <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="354"/>
         <source>Appearance</source>
         <translation>Darstellung</translation>

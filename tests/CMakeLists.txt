@@ -162,6 +162,69 @@ target_compile_definitions(test_whatsnew_dialog PRIVATE
 )
 add_test(NAME test_whatsnew_dialog COMMAND test_whatsnew_dialog)
 
+# ── Sidebar About titles QML test (Main.qml in Simple & Advanced modes) ──────
+add_executable(test_sidebar_titles
+    test_sidebar_titles.cpp
+    "${PROJECT_SOURCE_DIR}/src/app/shellqmli18n.cpp"
+    "${PROJECT_SOURCE_DIR}/src/appstate/whatsnewhistory.cpp"
+)
+target_include_directories(test_sidebar_titles PRIVATE
+    "${PROJECT_SOURCE_DIR}/src/appstate"
+)
+set(_facet_sidebar_test_qml_dir "${PROJECT_SOURCE_DIR}/qml")
+set(_facet_sidebar_test_qml_files
+    Main.qml
+    components/GlobalSearchField.qml
+    dialogs/ConfirmDialogs.qml
+    dialogs/KeyboardShortcutOverlay.qml
+    dialogs/WhatsNewDialog.qml
+)
+set(_facet_sidebar_test_qml_paths)
+foreach(_facet_qml_rel IN LISTS _facet_sidebar_test_qml_files)
+    set(_facet_qml_abs "${_facet_sidebar_test_qml_dir}/${_facet_qml_rel}")
+    set_source_files_properties("${_facet_qml_abs}"
+        PROPERTIES QT_RESOURCE_ALIAS "qml/${_facet_qml_rel}")
+    list(APPEND _facet_sidebar_test_qml_paths "${_facet_qml_abs}")
+endforeach()
+qt_add_qml_module(test_sidebar_titles
+    URI org.phosphor.facet
+    VERSION 1.0
+    IMPORT_PATH ${_facet_qml_import_paths}
+    RESOURCE_PREFIX /qt/qml
+    SOURCES
+        "${PROJECT_SOURCE_DIR}/src/appstate/windowgeometry.h"
+        "${PROJECT_SOURCE_DIR}/src/appstate/windowgeometry.cpp"
+    QML_FILES ${_facet_sidebar_test_qml_paths}
+    NO_PLUGIN
+)
+target_link_libraries(test_sidebar_titles PRIVATE
+    Qt6::Test
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Qml
+    Qt6::Quick
+    Qt6::QuickControls2
+    facet_host
+    PhosphorControl::PhosphorControl
+    PhosphorFsLoader::PhosphorFsLoader
+    PhosphorPaths::PhosphorPaths
+    PhosphorRegistry::PhosphorRegistry
+)
+add_dependencies(test_sidebar_titles test_whatsnew_module)
+foreach(_facet_qml_shared IN ITEMS PhosphorComponentsQmlShared PhosphorDesignQmlShared
+                                   PhosphorStyleQmlShared PhosphorSettingsQmlShared
+                                   PhosphorControlQmlShared PhosphorAnimationQmlShared)
+    if(TARGET ${_facet_qml_shared})
+        add_dependencies(test_sidebar_titles ${_facet_qml_shared}plugin)
+    endif()
+endforeach()
+target_compile_definitions(test_sidebar_titles PRIVATE
+    "P_TEST_MODULE_PLUGIN=\"$<TARGET_FILE:test_whatsnew_module>\""
+    "P_MODULE_STAGING_DIR=\"${FACET_MODULE_STAGING_DIR}\""
+    "P_QML_IMPORT_DIR=\"${CMAKE_BINARY_DIR}/qml_install\""
+)
+add_test(NAME test_sidebar_titles COMMAND test_sidebar_titles)
+
 # ── Translation catalogs test ────────────────────────────────────────────────
 if(TARGET facet_translations)
     add_executable(test_settings_catalogs test_settings_catalogs.cpp)
