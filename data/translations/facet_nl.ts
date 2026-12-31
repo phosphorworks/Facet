@@ -622,6 +622,11 @@
         <translation>Een specifieke sectie op de pagina tonen (deeplink)</translation>
     </message>
     <message>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="106"/>
+        <source>About %1</source>
+        <translation>Over %1</translation>
+    </message>
+    <message>
         <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="354"/>
         <source>Appearance</source>
         <translation>Uiterlijk</translation>

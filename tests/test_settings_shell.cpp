@@ -427,6 +427,7 @@ private Q_SLOTS:
         const QString mainQml = readSource("qml/Main.qml");
         const QList<QPair<const char*, const QMetaObject*>> handlers{
             {"function onShowAdvancedChanged()", &PhosphorControl::PageRegistry::staticMetaObject},
+            {"function onPageRegistered()", &PhosphorControl::PageRegistry::staticMetaObject},
             {"function onCurrentPageIdChanged()", &PhosphorControl::ApplicationController::staticMetaObject},
         };
         for (const auto& [handler, meta] : handlers) {

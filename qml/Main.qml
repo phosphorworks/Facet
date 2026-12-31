@@ -30,6 +30,9 @@ PhosphorSettings.SettingsAppWindow {
     // Counts the dirtyPagesChanged of the controller, so that a binding over
     // controller.isPageOwnDirty() runs again (the page actions menu).
     property int _dirtyPagesRevision: 0
+    // Counts pageRegistered signals on the registry so flat title overrides
+    // stay in sync if a module page registers after startup.
+    property int _pagesRevision: 0
     // Whether the current page has something to reset. canResetPage()
     // notifies nothing: the revision re-runs the binding.
     readonly property bool _canResetCurrentPage: {
@@ -52,6 +55,59 @@ PhosphorSettings.SettingsAppWindow {
         if (window.whatsNew.unseenAppCount > 0)
             counts["about"] = window.whatsNew.unseenAppCount;
         return counts;
+    }
+    // Per-page display titles for Simple mode (flattened sidebar and
+    // breadcrumbs). Flattening dissolves collapsible module headers, which
+    // leaves every module's `<id>:about` page as a bare "About" row under
+    // Apps. Qualify each one with its module's display name.
+    readonly property var _flatTitleOverrides: {
+        void window._pagesRevision;
+        const overrides = {
+            "placement:window-appearance": flatTitleLabelsObject.windowAppearance
+        };
+        const summaries = (window.host && window.host.modules && window.host.modules.moduleSummaries) ? window.host.modules.moduleSummaries : [];
+        for (let i = 0; i < summaries.length; ++i) {
+            const summary = summaries[i];
+            const id = summary && summary.id ? String(summary.id) : "";
+            const name = summary && summary.name ? String(summary.name).trim() : "";
+            if (id.length > 0 && name.length > 0)
+                overrides[id + ":about"] = window._aboutFlatTitle(name);
+        }
+        const registry = window.controller ? window.controller.registry : null;
+        const pages = registry ? registry.allPagesData() : [];
+        const aboutSuffix = ":about";
+        for (let i = 0; i < pages.length; ++i) {
+            const page = pages[i];
+            const pageId = page && page.id ? String(page.id) : "";
+            if (!pageId.endsWith(aboutSuffix) || pageId.length <= aboutSuffix.length || Object.prototype.hasOwnProperty.call(overrides, pageId))
+                continue;
+            const moduleId = pageId.slice(0, pageId.length - aboutSuffix.length);
+            let moduleName = "";
+            if (!moduleId.startsWith("@category/")) {
+                const moduleEntry = registry.pageData(moduleId);
+                if (moduleEntry && moduleEntry.title)
+                    moduleName = String(moduleEntry.title).trim();
+            }
+            if (moduleName.length === 0 && page.parentId) {
+                const parentId = String(page.parentId);
+                if (!parentId.startsWith("@category/")) {
+                    const parentEntry = registry.pageData(parentId);
+                    if (parentEntry && parentEntry.title)
+                        moduleName = String(parentEntry.title).trim();
+                }
+            }
+            if (moduleName.length > 0)
+                overrides[pageId] = window._aboutFlatTitle(moduleName);
+        }
+        return overrides;
+    }
+
+    function _aboutFlatTitle(moduleName: string): string {
+        return i18n("About %1", moduleName);
+    }
+
+    function _bumpPagesRevision(): void {
+        ++window._pagesRevision;
     }
 
     // Called by module About pages.
@@ -179,6 +235,10 @@ PhosphorSettings.SettingsAppWindow {
             // Deferred: `sidebar.flattenTree` binds to the same property, and
             // nothing orders that binding against this handler.
             Qt.callLater(window._drillIntoActivePage);
+        }
+
+        function onPageRegistered() {
+            Qt.callLater(window._bumpPagesRevision);
         }
 
         target: window.controller.registry
@@ -358,9 +418,7 @@ PhosphorSettings.SettingsAppWindow {
     sidebar.dirtyBadges: true
     sidebar.badgeCounts: window._unseenBadgeCounts
     sidebar.flattenTree: !window.controller.registry.showAdvanced
-    sidebar.flatTitleOverrides: ({
-            "placement:window-appearance": flatTitleLabelsObject.windowAppearance
-        })
+    sidebar.flatTitleOverrides: window._flatTitleOverrides
 
     // The switch of the simple and the advanced mode, at the foot of the
     // sidebar.

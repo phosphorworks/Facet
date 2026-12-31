@@ -622,6 +622,11 @@
         <translation>გვერდზე კონკრეტული სექციის ჩვენება (ღრმა ბმული)</translation>
     </message>
     <message>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="106"/>
+        <source>About %1</source>
+        <translation>%1-ის შესახებ</translation>
+    </message>
+    <message>
         <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="354"/>
         <source>Appearance</source>
         <translation>გარეგნობა</translation>
