@@ -16272,10 +16272,13 @@
         <comment>@label screen orientation</comment>
         <translation>Paisagem</translation>
     </message>
-    <message>
+    <message numerus="yes">
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="571"/>
-        <source>%1×%2 Grid (%3 screens)</source>
-        <translation>Grade %1×%2 (%3 telas)</translation>
+        <source>%1×%2 Grid (%n screen)</source>
+        <translation>
+            <numerusform>Grade %1×%2 (%n tela)</numerusform>
+            <numerusform>Grade %1×%2 (%n telas)</numerusform>
+        </translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="573"/>
