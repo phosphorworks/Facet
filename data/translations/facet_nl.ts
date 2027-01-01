@@ -243,7 +243,7 @@
     <name>PhosphorControl::ModuleHost</name>
     <message>
         <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="113"/>
-        <source>Window Management</source>
+        <source>Window management</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

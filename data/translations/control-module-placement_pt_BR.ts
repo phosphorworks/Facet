@@ -20243,5 +20243,249 @@
         <source>Your old settings could not be converted yet. Log out and log in again to try again.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>application</source>
+        <translation>aplicativo</translation>
+    </message>
+    <message>
+        <source>auto scroll</source>
+        <translation>rolagem automática</translation>
+    </message>
+    <message>
+        <source>axis</source>
+        <translation>eixo</translation>
+    </message>
+    <message>
+        <source>band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>center</source>
+        <translation>centro</translation>
+    </message>
+    <message>
+        <source>clip</source>
+        <translation>recortar</translation>
+    </message>
+    <message>
+        <source>column</source>
+        <translation>coluna</translation>
+    </message>
+    <message>
+        <source>columns</source>
+        <translation>colunas</translation>
+    </message>
+    <message>
+        <source>crop</source>
+        <translation>cortar</translation>
+    </message>
+    <message>
+        <source>cut off</source>
+        <translation>truncar</translation>
+    </message>
+    <message>
+        <source>delay</source>
+        <translation>atraso</translation>
+    </message>
+    <message>
+        <source>direction</source>
+        <translation>direção</translation>
+    </message>
+    <message>
+        <source>display</source>
+        <translation>tela</translation>
+    </message>
+    <message>
+        <source>distance</source>
+        <translation>distância</translation>
+    </message>
+    <message>
+        <source>drag</source>
+        <translation>arrastar</translation>
+    </message>
+    <message>
+        <source>drag scroll</source>
+        <translation>rolagem ao arrastar</translation>
+    </message>
+    <message>
+        <source>drop</source>
+        <translation>soltar</translation>
+    </message>
+    <message>
+        <source>edge</source>
+        <translation>borda</translation>
+    </message>
+    <message>
+        <source>edge scroll</source>
+        <translation>rolagem na borda</translation>
+    </message>
+    <message>
+        <source>fast</source>
+        <translation>rápido</translation>
+    </message>
+    <message>
+        <source>focus</source>
+        <translation>foco</translation>
+    </message>
+    <message>
+        <source>group</source>
+        <translation>grupo</translation>
+    </message>
+    <message>
+        <source>height</source>
+        <translation>altura</translation>
+    </message>
+    <message>
+        <source>horizontal</source>
+        <translation>horizontal</translation>
+    </message>
+    <message>
+        <source>invert</source>
+        <translation>inverter</translation>
+    </message>
+    <message>
+        <source>layouts</source>
+        <translation>layouts</translation>
+    </message>
+    <message>
+        <source>linked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>milliseconds</source>
+        <translation>milissegundos</translation>
+    </message>
+    <message>
+        <source>modifier</source>
+        <translation>modificador</translation>
+    </message>
+    <message>
+        <source>monitor</source>
+        <translation>monitor</translation>
+    </message>
+    <message>
+        <source>mouse</source>
+        <translation>mouse</translation>
+    </message>
+    <message>
+        <source>multi-zone</source>
+        <translation>várias zonas</translation>
+    </message>
+    <message>
+        <source>niri</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>open</source>
+        <translation>abrir</translation>
+    </message>
+    <message>
+        <source>paint</source>
+        <translation>pintar</translation>
+    </message>
+    <message>
+        <source>pan</source>
+        <translation>deslocar</translation>
+    </message>
+    <message>
+        <source>picker</source>
+        <translation>escolher</translation>
+    </message>
+    <message>
+        <source>pixels</source>
+        <translation>pixels</translation>
+    </message>
+    <message>
+        <source>portrait</source>
+        <translation>retrato</translation>
+    </message>
+    <message>
+        <source>same app</source>
+        <translation>mesmo aplicativo</translation>
+    </message>
+    <message>
+        <source>screens</source>
+        <translation>telas</translation>
+    </message>
+    <message>
+        <source>scroll</source>
+        <translation>rolar</translation>
+    </message>
+    <message>
+        <source>scroll key</source>
+        <translation>tecla de rolagem</translation>
+    </message>
+    <message>
+        <source>short</source>
+        <translation>baixa</translation>
+    </message>
+    <message>
+        <source>shortcut</source>
+        <translation>atalho</translation>
+    </message>
+    <message>
+        <source>side</source>
+        <translation>lado</translation>
+    </message>
+    <message>
+        <source>single</source>
+        <translation>único</translation>
+    </message>
+    <message>
+        <source>snap assist</source>
+        <translation>assistente de encaixe</translation>
+    </message>
+    <message>
+        <source>span</source>
+        <translation>estender</translation>
+    </message>
+    <message>
+        <source>speed</source>
+        <translation>velocidade</translation>
+    </message>
+    <message>
+        <source>step</source>
+        <translation>passo</translation>
+    </message>
+    <message>
+        <source>strip</source>
+        <translation>faixa</translation>
+    </message>
+    <message>
+        <source>tabbed</source>
+        <translation>em abas</translation>
+    </message>
+    <message>
+        <source>tabs</source>
+        <translation>abas</translation>
+    </message>
+    <message>
+        <source>tap</source>
+        <translation>toque</translation>
+    </message>
+    <message>
+        <source>trigger</source>
+        <translation>acionador</translation>
+    </message>
+    <message>
+        <source>vertical</source>
+        <translation>vertical</translation>
+    </message>
+    <message>
+        <source>view</source>
+        <translation>visão</translation>
+    </message>
+    <message>
+        <source>wheel</source>
+        <translation>roda</translation>
+    </message>
+    <message>
+        <source>width</source>
+        <translation>largura</translation>
+    </message>
+    <message>
+        <source>zone span</source>
+        <translation>extensão de zonas</translation>
+    </message>
 </context>
 </TS>
