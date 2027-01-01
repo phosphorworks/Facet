@@ -249,26 +249,29 @@ endforeach()
 # Stage the placement control modules under <build>/plugins/control/ (or
 # <superbuild>/Facet/plugins/control/) for build-tree and --check-pages runs
 # (PluginCatalog requires non-symlink, go-w permissions).
-set(_facet_placement_modules
-    PhosphorPlacementSettingsModule
-    PhosphorPlacementSnappingModule
-    PhosphorPlacementTilingModule
-    PhosphorPlacementScrollingModule
-)
 set(FACET_PLUGIN_PATH "${CMAKE_CURRENT_BINARY_DIR}/plugins")
+set(_facet_placement_modules PhosphorPlacementSettingsModule)
+foreach(_facet_mod IN ITEMS
+        PhosphorPlacementSnappingModule
+        PhosphorPlacementTilingModule
+        PhosphorPlacementScrollingModule)
+    if(TARGET ${_facet_mod})
+        list(APPEND _facet_placement_modules ${_facet_mod})
+    endif()
+endforeach()
+set(_facet_placement_module_files)
+set(_facet_placement_staged_files)
+foreach(_facet_mod IN LISTS _facet_placement_modules)
+    list(APPEND _facet_placement_module_files "$<TARGET_FILE:${_facet_mod}>")
+    list(APPEND _facet_placement_staged_files "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:${_facet_mod}>")
+endforeach()
 add_custom_target(facet_modules ALL
     COMMAND ${CMAKE_COMMAND} -E make_directory "${FACET_PLUGIN_PATH}/control"
     COMMAND ${CMAKE_COMMAND} -E copy_if_different
-        $<TARGET_FILE:PhosphorPlacementSettingsModule>
-        $<TARGET_FILE:PhosphorPlacementSnappingModule>
-        $<TARGET_FILE:PhosphorPlacementTilingModule>
-        $<TARGET_FILE:PhosphorPlacementScrollingModule>
+        ${_facet_placement_module_files}
         "${FACET_PLUGIN_PATH}/control/"
     COMMAND chmod go-w "${FACET_PLUGIN_PATH}" "${FACET_PLUGIN_PATH}/control"
-        "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:PhosphorPlacementSettingsModule>"
-        "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:PhosphorPlacementSnappingModule>"
-        "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:PhosphorPlacementTilingModule>"
-        "${FACET_PLUGIN_PATH}/control/$<TARGET_FILE_NAME:PhosphorPlacementScrollingModule>"
+        ${_facet_placement_staged_files}
     DEPENDS ${_facet_placement_modules}
     COMMENT "Copying placement settings modules to ${FACET_PLUGIN_PATH}/control"
     VERBATIM

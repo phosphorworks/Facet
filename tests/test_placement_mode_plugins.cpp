@@ -72,15 +72,6 @@
 #ifndef P_PLACEMENT_MODULE_PLUGIN
 #error "P_PLACEMENT_MODULE_PLUGIN must be defined by tests/CMakeLists.txt"
 #endif
-#ifndef P_SNAPPING_MODULE_PLUGIN
-#error "P_SNAPPING_MODULE_PLUGIN must be defined by tests/CMakeLists.txt"
-#endif
-#ifndef P_TILING_MODULE_PLUGIN
-#error "P_TILING_MODULE_PLUGIN must be defined by tests/CMakeLists.txt"
-#endif
-#ifndef P_SCROLLING_MODULE_PLUGIN
-#error "P_SCROLLING_MODULE_PLUGIN must be defined by tests/CMakeLists.txt"
-#endif
 #ifndef P_MONOCLE_MODULE_PLUGIN
 #error "P_MONOCLE_MODULE_PLUGIN must be defined by tests/CMakeLists.txt"
 #endif
@@ -364,12 +355,16 @@ private Q_SLOTS:
         QVERIFY(staging.isValid());
 
         const QString controlDir = staging.filePath(QStringLiteral("control"));
-        QVERIFY(stageModules(controlDir,
-                             {
-                                 {QStringLiteral("placement.so"), QStringLiteral(P_PLACEMENT_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)},
-                             }));
+        QList<PluginSpec> stagedModules{
+            {QStringLiteral("placement.so"), QStringLiteral(P_PLACEMENT_MODULE_PLUGIN)},
+        };
+#ifdef P_SNAPPING_MODULE_PLUGIN
+        stagedModules.append({QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)});
+#endif
+#ifdef P_TILING_MODULE_PLUGIN
+        stagedModules.append({QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)});
+#endif
+        QVERIFY(stageModules(controlDir, stagedModules));
 
         // Point XDG_CONFIG_HOME to our staging directory and seed config.json with
         // keys for the omitted placement-scrolling mode. Also seed an omitted
@@ -421,8 +416,16 @@ private Q_SLOTS:
         // ModuleHost discovers the present modules. Omitted mode plugins stay absent.
         const QStringList ids = modules->moduleIds();
         QVERIFY(ids.contains(QStringLiteral("placement")));
+#ifdef P_SNAPPING_MODULE_PLUGIN
         QVERIFY(ids.contains(QStringLiteral("placement-snapping")));
+#else
+        QVERIFY(!ids.contains(QStringLiteral("placement-snapping")));
+#endif
+#ifdef P_TILING_MODULE_PLUGIN
         QVERIFY(ids.contains(QStringLiteral("placement-tiling")));
+#else
+        QVERIFY(!ids.contains(QStringLiteral("placement-tiling")));
+#endif
         QVERIFY(!ids.contains(QStringLiteral("placement-scrolling")));
         QVERIFY(!ids.contains(QStringLiteral("placement-monocle")));
 
@@ -437,19 +440,27 @@ private Q_SLOTS:
             messages.warningsMentioning({QStringLiteral("placement-scrolling"), QStringLiteral("placement-monocle")});
         QVERIFY2(omittedWarnings.isEmpty(), qPrintable(omittedWarnings.join(QLatin1Char('\n'))));
 
-        // Core placement pages and both present mode plugins' pages are
+        // Core placement pages and any present optional mode plugins' pages are
         // registered, bound, and visible in the sidebar.
         const QSet<QString> simpleSidebar = collectVisibleSidebarIds(app.registry(), false);
         const QSet<QString> advancedSidebar = collectVisibleSidebarIds(app.registry(), true);
-        const QStringList expectedPresentPages{
+        QStringList expectedPresentPages{
             QStringLiteral("placement:overview"),
             QStringLiteral("placement:general"),
             QStringLiteral("placement:rules"),
+        };
+#ifdef P_SNAPPING_MODULE_PLUGIN
+        expectedPresentPages.append({
             QStringLiteral("placement-snapping:snapping-general"),
             QStringLiteral("placement-snapping:snapping-layouts"),
+        });
+#endif
+#ifdef P_TILING_MODULE_PLUGIN
+        expectedPresentPages.append({
             QStringLiteral("placement-tiling:tiling-general"),
             QStringLiteral("placement-tiling:tiling-algorithms"),
-        };
+        });
+#endif
         for (const QString& pageId : expectedPresentPages) {
             QVERIFY2(app.registry()->hasPage(pageId), qPrintable(QStringLiteral("Missing page %1").arg(pageId)));
             QVERIFY2(app.registry()->controller(pageId) != nullptr,
@@ -457,8 +468,16 @@ private Q_SLOTS:
             QVERIFY2(simpleSidebar.contains(pageId) || advancedSidebar.contains(pageId),
                      qPrintable(QStringLiteral("Expected %1 visible in sidebar").arg(pageId)));
         }
+#ifdef P_SNAPPING_MODULE_PLUGIN
         QVERIFY(app.pageToggle(QStringLiteral("placement-snapping:snapping")) != nullptr);
+#else
+        QCOMPARE(app.pageToggle(QStringLiteral("placement-snapping:snapping")), nullptr);
+#endif
+#ifdef P_TILING_MODULE_PLUGIN
         QVERIFY(app.pageToggle(QStringLiteral("placement-tiling:tiling")) != nullptr);
+#else
+        QCOMPARE(app.pageToggle(QStringLiteral("placement-tiling:tiling")), nullptr);
+#endif
 
         // Omitted mode plugins register no pages, no sidebar rows, no toggles,
         // and no extensions anywhere in Facet.
@@ -580,14 +599,20 @@ private Q_SLOTS:
         QVERIFY(staging.isValid());
 
         const QString controlDir = staging.filePath(QStringLiteral("control"));
-        QVERIFY(stageModules(controlDir,
-                             {
-                                 {QStringLiteral("placement.so"), QStringLiteral(P_PLACEMENT_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-scrolling.so"), QStringLiteral(P_SCROLLING_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-monocle.so"), QStringLiteral(P_MONOCLE_MODULE_PLUGIN)},
-                             }));
+        QList<PluginSpec> stagedModules{
+            {QStringLiteral("placement.so"), QStringLiteral(P_PLACEMENT_MODULE_PLUGIN)},
+        };
+#ifdef P_SNAPPING_MODULE_PLUGIN
+        stagedModules.append({QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)});
+#endif
+#ifdef P_TILING_MODULE_PLUGIN
+        stagedModules.append({QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)});
+#endif
+#ifdef P_SCROLLING_MODULE_PLUGIN
+        stagedModules.append({QStringLiteral("placement-scrolling.so"), QStringLiteral(P_SCROLLING_MODULE_PLUGIN)});
+#endif
+        stagedModules.append({QStringLiteral("placement-monocle.so"), QStringLiteral(P_MONOCLE_MODULE_PLUGIN)});
+        QVERIFY(stageModules(controlDir, stagedModules));
 
         const QString xdgConfigHome = staging.filePath(QStringLiteral("xdg-config"));
         QVERIFY(QDir().mkpath(xdgConfigHome));
@@ -608,17 +633,23 @@ private Q_SLOTS:
         modules->setPlaceholderPageSource(QUrl(QStringLiteral("qrc:/qt/qml/Phosphor/Settings/ModulePage.qml")));
         modules->start();
 
-        // Real ABI vetting accepted all five control modules, including the
-        // dynamically added 4th placement mode plugin.
+        // Real ABI vetting accepted every staged control module, including the
+        // dynamically added placement-monocle plugin.
         QVERIFY2(modules->refusedModules().isEmpty(),
                  "No staged module (including placement-monocle) should be refused");
         QVERIFY2(modules->refusedExtensions().isEmpty(), "placement-monocle extension should resolve cleanly");
 
         const QStringList ids = modules->moduleIds();
         QVERIFY(ids.contains(QStringLiteral("placement")));
+#ifdef P_SNAPPING_MODULE_PLUGIN
         QVERIFY(ids.contains(QStringLiteral("placement-snapping")));
+#endif
+#ifdef P_TILING_MODULE_PLUGIN
         QVERIFY(ids.contains(QStringLiteral("placement-tiling")));
+#endif
+#ifdef P_SCROLLING_MODULE_PLUGIN
         QVERIFY(ids.contains(QStringLiteral("placement-scrolling")));
+#endif
         QVERIFY(ids.contains(QStringLiteral("placement-monocle")));
 
         // Metadata placed the 4th mode's group, page, and extension before
