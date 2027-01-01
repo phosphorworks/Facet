@@ -16272,10 +16272,13 @@
         <comment>@label screen orientation</comment>
         <translation>Liggande</translation>
     </message>
-    <message>
+    <message numerus="yes">
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="571"/>
-        <source>%1×%2 Grid (%3 screens)</source>
-        <translation>%1×%2-rutnät (%3 skärmar)</translation>
+        <source>%1×%2 Grid (%n screen)</source>
+        <translation>
+            <numerusform>%1×%2-rutnät (%n skärm)</numerusform>
+            <numerusform>%1×%2-rutnät (%n skärmar)</numerusform>
+        </translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="573"/>

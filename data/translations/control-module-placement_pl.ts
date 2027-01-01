@@ -16307,10 +16307,14 @@
         <comment>@label screen orientation</comment>
         <translation>Pozioma</translation>
     </message>
-    <message>
+    <message numerus="yes">
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="571"/>
-        <source>%1×%2 Grid (%3 screens)</source>
-        <translation>Siatka %1×%2 (ekrany: %3)</translation>
+        <source>%1×%2 Grid (%n screen)</source>
+        <translation>
+            <numerusform>Siatka %1×%2 (%n ekran)</numerusform>
+            <numerusform>Siatka %1×%2 (%n ekrany)</numerusform>
+            <numerusform>Siatka %1×%2 (%n ekranów)</numerusform>
+        </translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="573"/>

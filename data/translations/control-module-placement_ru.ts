@@ -16307,10 +16307,14 @@
         <comment>@label screen orientation</comment>
         <translation>Альбомная</translation>
     </message>
-    <message>
+    <message numerus="yes">
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="571"/>
-        <source>%1×%2 Grid (%3 screens)</source>
-        <translation>Сетка %1×%2 (%3 экрана(ов))</translation>
+        <source>%1×%2 Grid (%n screen)</source>
+        <translation>
+            <numerusform>Сетка %1×%2 (%n экран)</numerusform>
+            <numerusform>Сетка %1×%2 (%n экрана)</numerusform>
+            <numerusform>Сетка %1×%2 (%n экранов)</numerusform>
+        </translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="573"/>

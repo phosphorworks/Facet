@@ -56,10 +56,10 @@ set(FACET_DEPS phosphor-libs phosphor-engine-libs phosphor-components branding)
 
 # The phosphor-libs commit (LGPL-2.1-or-later, phosphorworks/phosphor-libs)
 # Facet builds against. A commit, not a release, so VERSION is the commit hash.
-set(FACET_DEP_phosphor-libs_VERSION "780e047f9c8d6c47c18ad8d4eb3323d1eb6a47da")
-set(FACET_DEP_phosphor-libs_URL "${PHOSPHOR_FORGE}/phosphor-libs/archive/780e047f9c8d6c47c18ad8d4eb3323d1eb6a47da.tar.gz")
-set(FACET_DEP_phosphor-libs_FILE "phosphor-libs-780e047f9c8d6c47c18ad8d4eb3323d1eb6a47da.tar.gz")
-set(FACET_DEP_phosphor-libs_SHA256 "d647ad7b2d81a216de451cbf67cfc66bc15b58cd1cd90f494527877a00fdd78a")
+set(FACET_DEP_phosphor-libs_VERSION "b337a23fcedd884daf6a99f01fa2cf4bdbea5515")
+set(FACET_DEP_phosphor-libs_URL "${PHOSPHOR_FORGE}/phosphor-libs/archive/b337a23fcedd884daf6a99f01fa2cf4bdbea5515.tar.gz")
+set(FACET_DEP_phosphor-libs_FILE "phosphor-libs-b337a23fcedd884daf6a99f01fa2cf4bdbea5515.tar.gz")
+set(FACET_DEP_phosphor-libs_SHA256 "b0d48f8e69025b66b2a36fcd96b80ef33fec92c11915d2cea2aa76ed2e961c9a")
 
 # The phosphor-engine-libs commit (LGPL-2.1-or-later,
 # phosphorworks/phosphor-engine-libs): provides the placement control modules
@@ -67,19 +67,19 @@ set(FACET_DEP_phosphor-libs_SHA256 "d647ad7b2d81a216de451cbf67cfc66bc15b58cd1cd9
 # placement-scrolling.so) and org.phosphor.zonerendering. Added as a subproject
 # after phosphor-libs so it builds on this tree's phosphor-libs. Facet itself
 # links zero engine libraries (enforced by phosphor_link_firewall).
-set(FACET_DEP_phosphor-engine-libs_VERSION "4f72c97967d8e0518ef05345f3581520381a4ef7")
-set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/4f72c97967d8e0518ef05345f3581520381a4ef7.tar.gz")
-set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-4f72c97967d8e0518ef05345f3581520381a4ef7.tar.gz")
-set(FACET_DEP_phosphor-engine-libs_SHA256 "03f162dae995e92a4ba69871046b86ade814bddc9344d8d254bb8ee498a91e72")
+set(FACET_DEP_phosphor-engine-libs_VERSION "f667fc29adc53b30870b8e045e2b60e1b41f151b")
+set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/f667fc29adc53b30870b8e045e2b60e1b41f151b.tar.gz")
+set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-f667fc29adc53b30870b8e045e2b60e1b41f151b.tar.gz")
+set(FACET_DEP_phosphor-engine-libs_SHA256 "62e0814d6a9c152e9c4ee934c17d87ca7065b55dd68a6a8b0418ca0afe89816c")
 
 # The phosphor-components commit (LGPL-2.1-or-later,
 # phosphorworks/phosphor-components): Phosphor.Design, Phosphor.Style,
 # Phosphor.Settings, and Phosphor.Components shared QML modules. Added as a
 # subproject after phosphor-libs so it builds on this tree's phosphor-libs.
-set(FACET_DEP_phosphor-components_VERSION "6b99ebac85c5752cf836b414fa0c4027188fff9b")
-set(FACET_DEP_phosphor-components_URL "${PHOSPHOR_FORGE}/phosphor-components/archive/6b99ebac85c5752cf836b414fa0c4027188fff9b.tar.gz")
-set(FACET_DEP_phosphor-components_FILE "phosphor-components-6b99ebac85c5752cf836b414fa0c4027188fff9b.tar.gz")
-set(FACET_DEP_phosphor-components_SHA256 "a30858961a64d28affda6fedceee185b59bce0be94db8613efcfff10b635ed4c")
+set(FACET_DEP_phosphor-components_VERSION "c8ac715419daa3cb14e8f975973f846c2246a697")
+set(FACET_DEP_phosphor-components_URL "${PHOSPHOR_FORGE}/phosphor-components/archive/c8ac715419daa3cb14e8f975973f846c2246a697.tar.gz")
+set(FACET_DEP_phosphor-components_FILE "phosphor-components-c8ac715419daa3cb14e8f975973f846c2246a697.tar.gz")
+set(FACET_DEP_phosphor-components_SHA256 "c04ab71132b6e308853e3ac0d96ee548f7c003e140ec3fee128212e915a76505")
 
 # The suite's branding release (CC-BY-SA-4.0, phosphorworks/branding):
 # Facet's icon, installed from it with its cmake/PhosphorBranding.cmake.
