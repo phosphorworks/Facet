@@ -20288,5 +20288,249 @@
         <source>Your old settings could not be converted yet. Log out and log in again to try again.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>application</source>
+        <translation>приложение</translation>
+    </message>
+    <message>
+        <source>auto scroll</source>
+        <translation>автопрокрутка</translation>
+    </message>
+    <message>
+        <source>axis</source>
+        <translation>ось</translation>
+    </message>
+    <message>
+        <source>band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>center</source>
+        <translation>центр</translation>
+    </message>
+    <message>
+        <source>clip</source>
+        <translation>усечь</translation>
+    </message>
+    <message>
+        <source>column</source>
+        <translation>столбец</translation>
+    </message>
+    <message>
+        <source>columns</source>
+        <translation>столбцы</translation>
+    </message>
+    <message>
+        <source>crop</source>
+        <translation>обрезать</translation>
+    </message>
+    <message>
+        <source>cut off</source>
+        <translation>отсечь</translation>
+    </message>
+    <message>
+        <source>delay</source>
+        <translation>задержка</translation>
+    </message>
+    <message>
+        <source>direction</source>
+        <translation>направление</translation>
+    </message>
+    <message>
+        <source>display</source>
+        <translation>дисплей</translation>
+    </message>
+    <message>
+        <source>distance</source>
+        <translation>расстояние</translation>
+    </message>
+    <message>
+        <source>drag</source>
+        <translation>перетаскивание</translation>
+    </message>
+    <message>
+        <source>drag scroll</source>
+        <translation>прокрутка перетаскиванием</translation>
+    </message>
+    <message>
+        <source>drop</source>
+        <translation>сбросить</translation>
+    </message>
+    <message>
+        <source>edge</source>
+        <translation>край</translation>
+    </message>
+    <message>
+        <source>edge scroll</source>
+        <translation>прокрутка у края</translation>
+    </message>
+    <message>
+        <source>fast</source>
+        <translation>быстро</translation>
+    </message>
+    <message>
+        <source>focus</source>
+        <translation>фокус</translation>
+    </message>
+    <message>
+        <source>group</source>
+        <translation>группа</translation>
+    </message>
+    <message>
+        <source>height</source>
+        <translation>высота</translation>
+    </message>
+    <message>
+        <source>horizontal</source>
+        <translation>горизонтальное</translation>
+    </message>
+    <message>
+        <source>invert</source>
+        <translation>обратить</translation>
+    </message>
+    <message>
+        <source>layouts</source>
+        <translation>раскладки</translation>
+    </message>
+    <message>
+        <source>linked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>milliseconds</source>
+        <translation>миллисекунды</translation>
+    </message>
+    <message>
+        <source>modifier</source>
+        <translation>модификатор</translation>
+    </message>
+    <message>
+        <source>monitor</source>
+        <translation>экран</translation>
+    </message>
+    <message>
+        <source>mouse</source>
+        <translation>мышь</translation>
+    </message>
+    <message>
+        <source>multi-zone</source>
+        <translation>несколько зон</translation>
+    </message>
+    <message>
+        <source>niri</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>open</source>
+        <translation>открытие</translation>
+    </message>
+    <message>
+        <source>paint</source>
+        <translation>рисование</translation>
+    </message>
+    <message>
+        <source>pan</source>
+        <translation>панорамирование</translation>
+    </message>
+    <message>
+        <source>picker</source>
+        <translation>выбор</translation>
+    </message>
+    <message>
+        <source>pixels</source>
+        <translation>пиксели</translation>
+    </message>
+    <message>
+        <source>portrait</source>
+        <translation>портретная</translation>
+    </message>
+    <message>
+        <source>same app</source>
+        <translation>то же приложение</translation>
+    </message>
+    <message>
+        <source>screens</source>
+        <translation>экраны</translation>
+    </message>
+    <message>
+        <source>scroll</source>
+        <translation>прокрутка</translation>
+    </message>
+    <message>
+        <source>scroll key</source>
+        <translation>клавиша прокрутки</translation>
+    </message>
+    <message>
+        <source>short</source>
+        <translation>низкое</translation>
+    </message>
+    <message>
+        <source>shortcut</source>
+        <translation>комбинация клавиш</translation>
+    </message>
+    <message>
+        <source>side</source>
+        <translation>сторона</translation>
+    </message>
+    <message>
+        <source>single</source>
+        <translation>одиночный</translation>
+    </message>
+    <message>
+        <source>snap assist</source>
+        <translation>помощник прилипания</translation>
+    </message>
+    <message>
+        <source>span</source>
+        <translation>охват</translation>
+    </message>
+    <message>
+        <source>speed</source>
+        <translation>скорость</translation>
+    </message>
+    <message>
+        <source>step</source>
+        <translation>шаг</translation>
+    </message>
+    <message>
+        <source>strip</source>
+        <translation>лента</translation>
+    </message>
+    <message>
+        <source>tabbed</source>
+        <translation>с вкладками</translation>
+    </message>
+    <message>
+        <source>tabs</source>
+        <translation>вкладки</translation>
+    </message>
+    <message>
+        <source>tap</source>
+        <translation>касание</translation>
+    </message>
+    <message>
+        <source>trigger</source>
+        <translation>триггер</translation>
+    </message>
+    <message>
+        <source>vertical</source>
+        <translation>вертикальное</translation>
+    </message>
+    <message>
+        <source>view</source>
+        <translation>вид</translation>
+    </message>
+    <message>
+        <source>wheel</source>
+        <translation>колесо</translation>
+    </message>
+    <message>
+        <source>width</source>
+        <translation>ширина</translation>
+    </message>
+    <message>
+        <source>zone span</source>
+        <translation>охват зоны</translation>
+    </message>
 </context>
 </TS>
