@@ -62,11 +62,13 @@ set(FACET_DEP_phosphor-libs_FILE "phosphor-libs-a58857c2ad0ffcc9475e7ab87409c537
 set(FACET_DEP_phosphor-libs_SHA256 "9c83472df9601f4fe20ac068e3d3a04e12133090f0943455ecc9564b929a6c51")
 
 # The phosphor-engine-libs commit (LGPL-2.1-or-later,
-# phosphorworks/phosphor-engine-libs): provides the placement control modules
-# (placement.so, placement-snapping.so, placement-tiling.so,
-# placement-scrolling.so) and org.phosphor.zonerendering. Added as a subproject
-# after phosphor-libs so it builds on this tree's phosphor-libs. Facet itself
-# links zero engine libraries (enforced by phosphor_link_firewall).
+# phosphorworks/phosphor-engine-libs): provides the core placement control
+# module (placement.so) and org.phosphor.zonerendering. Mode-specific
+# placement control modules (such as placement-snapping.so,
+# placement-tiling.so, and placement-scrolling.so) are optional and staged
+# when defined by phosphor-engine-libs. Added as a subproject after
+# phosphor-libs so it builds on this tree's phosphor-libs. Facet itself links
+# zero engine libraries (enforced by phosphor_link_firewall).
 set(FACET_DEP_phosphor-engine-libs_VERSION "cac86433196d6906dc155ea1e16dbf85ee2e05e2")
 set(FACET_DEP_phosphor-engine-libs_URL "${PHOSPHOR_FORGE}/phosphor-engine-libs/archive/cac86433196d6906dc155ea1e16dbf85ee2e05e2.tar.gz")
 set(FACET_DEP_phosphor-engine-libs_FILE "phosphor-engine-libs-cac86433196d6906dc155ea1e16dbf85ee2e05e2.tar.gz")
@@ -353,9 +355,10 @@ endmacro()
 # facet_add_phosphor_engine_libs()
 #
 # Adds the phosphor-engine-libs tree as a subproject after phosphor-libs so it
-# builds the placement control modules (placement.so, placement-snapping.so,
-# placement-tiling.so, placement-scrolling.so) and the shared
-# org.phosphor.zonerendering QML module on this tree's phosphor-libs.
+# builds the core placement control module (placement.so), any optional
+# mode-specific placement control modules that phosphor-engine-libs defines
+# (staged when present), and the shared org.phosphor.zonerendering QML module
+# on this tree's phosphor-libs.
 macro(facet_add_phosphor_engine_libs)
     if(NOT TARGET PhosphorIpc::PhosphorIpcCore)
         message(FATAL_ERROR "facet_add_phosphor_engine_libs() needs phosphor-libs added first "
@@ -378,16 +381,10 @@ macro(facet_add_phosphor_engine_libs)
                       URL "${FACET_DEP_phosphor-engine-libs_URL}"
                       URL_HASH SHA256=${FACET_DEP_phosphor-engine-libs_SHA256})
     endif()
-    foreach(_f_placement_target IN ITEMS
-            PhosphorPlacementSettingsModule
-            PhosphorPlacementSnappingModule
-            PhosphorPlacementTilingModule
-            PhosphorPlacementScrollingModule)
-        if(NOT TARGET ${_f_placement_target})
-            message(FATAL_ERROR "phosphor-engine-libs at ${phosphor-engine-libs_SOURCE_DIR} defines no "
-                                "${_f_placement_target}")
-        endif()
-    endforeach()
+    if(NOT TARGET PhosphorPlacementSettingsModule)
+        message(FATAL_ERROR "phosphor-engine-libs at ${phosphor-engine-libs_SOURCE_DIR} defines no "
+                            "PhosphorPlacementSettingsModule")
+    endif()
 endmacro()
 
 # facet_add_phosphor_components()
