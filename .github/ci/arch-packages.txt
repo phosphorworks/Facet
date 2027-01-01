@@ -20,8 +20,6 @@ wayland-protocols
 plasma-wayland-protocols
 # Qt declares QVulkanInstance only when the Vulkan headers are present.
 vulkan-headers
-# Runtime QML import for legacy placement.so pages until workspace#57.
-kirigami
 # Optional lookup in phosphor-shortcuts.
 kglobalaccel
 # Offscreen QML tests and private test D-Bus sessions.

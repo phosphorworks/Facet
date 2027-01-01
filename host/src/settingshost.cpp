@@ -16,7 +16,6 @@
 #include <QFileInfo>
 #include <QGuiApplication>
 #include <QIcon>
-#include <QLibraryInfo>
 #include <QQmlEngine>
 #include <QQuickStyle>
 
@@ -34,50 +33,12 @@ void SettingsHost::setUpApplication(QGuiApplication& app, const HostOptions& opt
     QGuiApplication::setWindowIcon(QIcon::fromTheme(HostIdentity::AppId));
 }
 
-QStringList SettingsHost::styleImportPaths()
-{
-    QStringList importPaths;
-    for (const char* envVar : {"QML_IMPORT_PATH", "NIXPKGS_QT6_QML_IMPORT_PATH", "QML2_IMPORT_PATH"}) {
-        const QString value = qEnvironmentVariable(envVar);
-        if (!value.isEmpty()) {
-            importPaths.append(value.split(QDir::listSeparator(), Qt::SkipEmptyParts));
-        }
-    }
-    const QString qtImports = QLibraryInfo::path(QLibraryInfo::QmlImportsPath);
-    if (!qtImports.isEmpty()) {
-        importPaths.append(qtImports);
-    }
-    return importPaths;
-}
-
-QString SettingsHost::defaultStyleForImportPaths(const QStringList& importPaths)
-{
-    for (const QString& importPath : importPaths) {
-        if (importPath.isEmpty()) {
-            continue;
-        }
-        if (QFileInfo(QDir(importPath).filePath(QStringLiteral("org/kde/desktop/qmldir"))).isFile()) {
-            return QStringLiteral("org.kde.desktop");
-        }
-    }
-    return QStringLiteral("Fusion");
-}
-
 void SettingsHost::setUpStyle()
 {
     if (!qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {
         return;
     }
-
-    // Legacy Kirigami control modules rely on Kirigami's PlatformPluginFactory,
-    // which only recognizes styles it knows about. Setting Phosphor.Style as
-    // the global QQuickStyle makes Kirigami fall back to its hardcoded light
-    // BasicTheme while Phosphor.Style draws light-on-dark labels, producing
-    // white-on-white cards in dark mode. Facet's own shell and ported modules
-    // import Phosphor.Design and Phosphor.Style explicitly, so keep
-    // org.kde.desktop (or Fusion when qqc2-desktop-style is absent) as the
-    // global style until all shipped modules finish porting to Phosphor.Design.
-    QQuickStyle::setStyle(defaultStyleForImportPaths(styleImportPaths()));
+    QQuickStyle::setStyle(QStringLiteral("Phosphor.Style"));
 }
 
 bool SettingsHost::addSharedQmlImportDirectory(QQmlEngine& engine, const QString& relativeDirectory)

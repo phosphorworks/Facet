@@ -53,8 +53,8 @@ int main(int argc, char* argv[])
     // to 6.12.1 can destroy the wrapper of a live object (QTBUG-152364).
     PhosphorPaths::applyQmlRuntimeFixes();
 
-    // QApplication (not QGuiApplication): legacy control modules and
-    // InterfaceFont still rely on QApplication::style() and QApplication::setFont().
+    // QApplication (not QGuiApplication): InterfaceFont relies on
+    // QApplication::style() and QApplication::setFont().
     QApplication app(argc, argv);
 
     Facet::SettingsHost::setUpApplication(
