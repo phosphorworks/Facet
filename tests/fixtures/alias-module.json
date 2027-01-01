@@ -2,6 +2,9 @@
     "Id": "aliastest",
     "ApiVersion": 1,
     "Name": "AliasTest",
+    "AppName": "Alias App",
+    "License": "LGPL-2.1-or-later",
+    "SourceUrl": "https://example.org/aliastest",
     "Icon": "help-about",
     "Prepare": true,
     "Pages": [

@@ -68,32 +68,32 @@
 <context>
     <name>ExtensionFrame</name>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="160"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="162"/>
         <source>From %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="197"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="199"/>
         <source>This section is turned off, because %1 closed unexpectedly the last time it loaded the module it comes from.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="199"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="201"/>
         <source>This section could not be shown, because the module it comes from did not load.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="201"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="203"/>
         <source>This section could not be shown, because its QML did not load.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="202"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="204"/>
         <source>This section could not be shown.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="209"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="211"/>
         <source>Open Module Page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -242,32 +242,32 @@
 <context>
     <name>PhosphorControl::ModuleHost</name>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="113"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="114"/>
         <source>Window management</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="115"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="116"/>
         <source>Appearance</source>
         <translation>Aparência</translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="117"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="118"/>
         <source>Desktop</source>
         <translation>Área de trabalho</translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="118"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="119"/>
         <source>Input</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="119"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="120"/>
         <source>Apps</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="120"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/modulehost.cpp" line="121"/>
         <source>System</source>
         <translation>Sistema</translation>
     </message>
@@ -279,10 +279,13 @@
         <source>%1 is assigned to %2.</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
+    <message numerus="yes">
         <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/shortcuttablemodel.cpp" line="610"/>
-        <source>%1 shortcut conflicts: %2.</source>
-        <translation type="unfinished"></translation>
+        <source>%n shortcut conflicts: %1.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -648,7 +651,7 @@
         <translation>Sobre o %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="412"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="429"/>
         <source>Appearance</source>
         <translation>Aparência</translation>
     </message>
@@ -664,8 +667,8 @@
     </message>
     <message>
         <location filename="../../src/app/shellsearch.cpp" line="19"/>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="144"/>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="186"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="145"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="187"/>
         <source>Keyboard Shortcuts</source>
         <translation>Atalhos de teclado</translation>
     </message>
@@ -700,69 +703,69 @@
         <translation>ajuda</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="200"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="206"/>
         <source>Keyboard shortcuts</source>
         <translation>Atalhos de teclado</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="207"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="213"/>
         <source>Keyboard shortcuts (?)</source>
         <comment>@info:tooltip, ? is the keyboard shortcut</comment>
         <translation>Atalhos de teclado (?)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="216"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="224"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="222"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="230"/>
         <source>Page actions</source>
         <translation>Ações da página</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="307"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="320"/>
         <source>Save did not complete. %1</source>
         <translation>O salvamento não foi concluído. %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="316"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="329"/>
         <source>No details were reported.</source>
         <translation>Nenhum detalhe foi informado.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="317"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="330"/>
         <source>Discard did not complete. %1</source>
         <translation>O descarte não foi concluído. %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="309"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="322"/>
         <source>Save did not complete. Some pages still have unsaved changes.</source>
         <translation>O salvamento não foi concluído. Algumas páginas ainda têm alterações não salvas.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="311"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="324"/>
         <source>Save did not complete. Still unsaved on: %1</source>
         <translation>O salvamento não foi concluído. Ainda há alterações não salvas em: %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="365"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="378"/>
         <source>Reset page to defaults</source>
         <translation>Restaurar os padrões da página</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="378"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="391"/>
         <source>Discard changes on this page</source>
         <translation>Descartar as alterações desta página</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="431"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="448"/>
         <source>Advanced</source>
         <translation>Avançado</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="431"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="448"/>
         <source>Simple</source>
         <translation>Simples</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="468"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="485"/>
         <source>Toggle advanced settings</source>
         <translation>Alternar as configurações avançadas</translation>
     </message>
@@ -868,7 +871,7 @@
         <translation>Alternar esta sobreposição</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="187"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="188"/>
         <source>Press ? or Escape to close</source>
         <translation>Pressione ? ou Esc para fechar</translation>
     </message>
@@ -894,17 +897,116 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="188"/>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="70"/>
+        <source>Credits</source>
+        <translation>Créditos</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="71"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="189"/>
         <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="73"/>
         <source>Close</source>
         <translation>Fechar</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="69"/>
-        <location filename="../../src/main.cpp" line="71"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="159"/>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="116"/>
+        <source>Created by the Phosphor Works Team</source>
+        <translation>Criado pela equipe Phosphor Works</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="123"/>
+        <source>Snapping is inspired by FancyZones and scrolling by the niri compositor.</source>
+        <translation>O encaixe se inspira no FancyZones e a rolagem no compositor niri.</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="128"/>
+        <source>Built with Qt, KDE Frameworks, Vulkan and Wayland.</source>
+        <translation>Feito com Qt, KDE Frameworks, Vulkan e Wayland.</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="191"/>
+        <source>Documentation</source>
+        <translation>Documentação</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="193"/>
+        <source>Documentation of %1</source>
+        <translation>Documentação de %1</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="198"/>
+        <source>Source code</source>
+        <translation>Código-fonte</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="200"/>
+        <source>Source code of %1</source>
+        <translation>Código-fonte de %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="70"/>
+        <location filename="../../src/main.cpp" line="72"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="165"/>
+        <location filename=".qml-stubs/host/qml/pages/AboutPage.qml.cpp" line="20"/>
         <source>Facet</source>
-        <translation type="unfinished"></translation>
+        <translation>Facet</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="42"/>
+        <source>Open About</source>
+        <comment>button that opens the page about this app</comment>
+        <translation>Abrir “Sobre”</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="165"/>
+        <source>About</source>
+        <comment>the page about this app</comment>
+        <translation>Sobre</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <source>version</source>
+        <translation>versão</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <source>license</source>
+        <translation>licença</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <source>credits</source>
+        <translation>créditos</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="172"/>
+        <source>release notes</source>
+        <translation>notas de lançamento</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="172"/>
+        <source>documentation</source>
+        <translation>documentação</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="173"/>
+        <source>source code</source>
+        <translation>código-fonte</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="173"/>
+        <source>report a problem</source>
+        <translation>relatar um problema</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="174"/>
+        <source>community</source>
+        <translation>comunidade</translation>
+    </message>
+    <message>
+        <location filename="../../src/app/aboutpage.cpp" line="174"/>
+        <source>modules</source>
+        <translation>módulos</translation>
     </message>
 </context>
 </TS>

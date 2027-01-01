@@ -1,0 +1,16 @@
+{
+    "Id": "sectiontest",
+    "ApiVersion": 1,
+    "Name": "SectionTest",
+    "Icon": "help-about",
+    "Extensions": [
+        {
+            "Id": "section",
+            "Target": "placement-monocle:monocle-general",
+            "Slot": "top",
+            "TargetVersion": 1,
+            "Name": "Section",
+            "Icon": "help-about"
+        }
+    ]
+}

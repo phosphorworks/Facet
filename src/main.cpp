@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Phosphor Works Team
 // SPDX-License-Identifier: GPL-3.0-or-later
 
+#include "app/aboutpage.h"
 #include "app/interfacefont.h"
 #include "app/pagecheck.h"
 #include "app/shellqmli18n.h"
@@ -151,6 +152,8 @@ int main(int argc, char* argv[])
     modules->setSearchController(&searchController);
     modules->setPrimaryModule(QStringLiteral("placement"));
     modules->setPlaceholderPageSource(QUrl(QStringLiteral("qrc:/qt/qml/Phosphor/Settings/ModulePage.qml")));
+    // A section whose module has no page of its own says there why it did not load.
+    host.setModulesPage(Facet::AboutPageController::pageId(), Facet::AboutPageController::openText());
     modules->start();
 
     // The chord recorders suspend every global shortcut while they capture,
@@ -161,6 +164,13 @@ int main(int argc, char* argv[])
     }
 
     Facet::WhatsNew whatsNew(modules);
+
+    // The page of Facet itself, after the pages of the modules. An address of
+    // the About page that a module had before opens it too.
+    Facet::registerAboutPage(controller, &searchController, modules, &whatsNew);
+    host.setAddressMap([&controller](const QString& address) {
+        return Facet::mapAboutAddress(*controller.registry(), address);
+    });
 
     QQmlApplicationEngine engine;
     Facet::SettingsHost::addSharedQmlImportDirectory(engine, QStringLiteral(FACET_QML_IMPORT_DIR));
