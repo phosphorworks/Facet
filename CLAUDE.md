@@ -38,7 +38,7 @@ links zero engine or app libraries, enforced by `phosphor_link_firewall`.
 | `cmake/FacetCatalogs.cmake` | Qt Linguist catalog compilation (`facet_*.qm`, `control-module-placement_*.qm`) and `update-ts` target |
 | `host/` | App-neutral host tier (`facet_host`): CLI parsing, `SettingsHost`, `HostLaunchController`, and `SettingsHostFirewall.cmake` |
 | `src/` | Application entry point (`main.cpp`), shell helpers (`src/app/`), and persisted window/mode/migration/release-notes state (`src/appstate/`) |
-| `qml/` | Window shell (`Main.qml`), global search (`components/GlobalSearchField.qml`), and shell dialogs (`dialogs/`) |
+| `qml/` | Window shell (`Main.qml`), global search (`components/GlobalSearchField.qml`), shell dialogs (`dialogs/`), and the page About (`pages/`) |
 | `data/` | Desktop entry (`org.phosphor_works.Facet.desktop`), AppStream metainfo, and `.ts` translation catalogs |
 | `tests/` | Unit and integration tests for the host tier, host firewall (9 cases), shell state, dialogs, sidebar, placement mode plugins, catalogs, and `--check-pages` |
 | `tools/` | `qml-i18n-stubs.py` for extracting QML `i18n()` calls with `lupdate` |

@@ -33,6 +33,23 @@ phosphor_add_control_module_metadata(test_alias_module
 )
 phosphor_stamp_seam_plugin(test_alias_module)
 
+# Self-contained test control module with one section and no page, for
+# test_about_page.
+add_library(test_section_module MODULE fixtures/testsectionmodule.cpp)
+set_target_properties(test_section_module PROPERTIES
+    PREFIX ""
+    OUTPUT_NAME sectiontest
+    AUTOMOC ON
+)
+target_link_libraries(test_section_module PRIVATE
+    PhosphorControl::PhosphorControl
+    Qt6::Core
+)
+phosphor_add_control_module_metadata(test_section_module
+    METADATA "${CMAKE_CURRENT_SOURCE_DIR}/fixtures/section-module.json"
+)
+phosphor_stamp_seam_plugin(test_section_module)
+
 # ── Host tier tests ──────────────────────────────────────────────────────────
 # Links only facet_host, phosphor-control, phosphor-ipc, and Qt (matching the
 # host firewall), plus Qt6::DBus to assert that the host claims no D-Bus name.
@@ -176,8 +193,10 @@ set(_facet_sidebar_test_qml_files
     Main.qml
     components/GlobalSearchField.qml
     dialogs/ConfirmDialogs.qml
+    dialogs/CreditsDialog.qml
     dialogs/KeyboardShortcutOverlay.qml
     dialogs/WhatsNewDialog.qml
+    pages/AboutPage.qml
 )
 set(_facet_sidebar_test_qml_paths)
 foreach(_facet_qml_rel IN LISTS _facet_sidebar_test_qml_files)
@@ -224,6 +243,77 @@ target_compile_definitions(test_sidebar_titles PRIVATE
     "P_QML_IMPORT_DIR=\"${CMAKE_BINARY_DIR}/qml_install\""
 )
 add_test(NAME test_sidebar_titles COMMAND test_sidebar_titles)
+
+# ── Page About QML test (Main.qml) ───────────────────────────────────────────
+add_executable(test_about_page
+    test_about_page.cpp
+    "${PROJECT_SOURCE_DIR}/src/app/aboutpage.cpp"
+    "${PROJECT_SOURCE_DIR}/src/app/shellqmli18n.cpp"
+    "${PROJECT_SOURCE_DIR}/src/appstate/whatsnewhistory.cpp"
+)
+target_include_directories(test_about_page PRIVATE
+    "${PROJECT_SOURCE_DIR}/src/appstate"
+)
+set(_facet_about_test_qml_dir "${PROJECT_SOURCE_DIR}/qml")
+set(_facet_about_test_qml_files
+    Main.qml
+    components/GlobalSearchField.qml
+    dialogs/ConfirmDialogs.qml
+    dialogs/CreditsDialog.qml
+    dialogs/KeyboardShortcutOverlay.qml
+    dialogs/WhatsNewDialog.qml
+    pages/AboutPage.qml
+)
+set(_facet_about_test_qml_paths)
+foreach(_facet_qml_rel IN LISTS _facet_about_test_qml_files)
+    set(_facet_qml_abs "${_facet_about_test_qml_dir}/${_facet_qml_rel}")
+    set_source_files_properties("${_facet_qml_abs}"
+        PROPERTIES QT_RESOURCE_ALIAS "qml/${_facet_qml_rel}")
+    list(APPEND _facet_about_test_qml_paths "${_facet_qml_abs}")
+endforeach()
+qt_add_qml_module(test_about_page
+    URI org.phosphor.facet
+    VERSION 1.0
+    IMPORT_PATH ${_facet_qml_import_paths}
+    RESOURCE_PREFIX /qt/qml
+    OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/about-page-qml"
+    SOURCES
+        "${PROJECT_SOURCE_DIR}/src/appstate/windowgeometry.h"
+        "${PROJECT_SOURCE_DIR}/src/appstate/windowgeometry.cpp"
+    QML_FILES ${_facet_about_test_qml_paths}
+    NO_PLUGIN
+)
+target_link_libraries(test_about_page PRIVATE
+    Qt6::Test
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Qml
+    Qt6::Quick
+    Qt6::QuickControls2
+    facet_host
+    PhosphorControl::PhosphorControl
+    PhosphorFsLoader::PhosphorFsLoader
+    PhosphorPaths::PhosphorPaths
+    PhosphorRegistry::PhosphorRegistry
+)
+add_dependencies(test_about_page test_whatsnew_module test_alias_module test_monocle_module test_section_module)
+foreach(_facet_qml_shared IN ITEMS PhosphorComponentsQmlShared PhosphorDesignQmlShared
+                                   PhosphorStyleQmlShared PhosphorSettingsQmlShared
+                                   PhosphorControlQmlShared PhosphorAnimationQmlShared)
+    if(TARGET ${_facet_qml_shared})
+        add_dependencies(test_about_page ${_facet_qml_shared}plugin)
+    endif()
+endforeach()
+target_compile_definitions(test_about_page PRIVATE
+    "P_MONOCLE_MODULE_PLUGIN=\"$<TARGET_FILE:test_monocle_module>\""
+    "P_SECTION_MODULE_PLUGIN=\"$<TARGET_FILE:test_section_module>\""
+    "P_SOURCE_DIR=\"${PROJECT_SOURCE_DIR}\""
+    "P_ALIAS_MODULE_PLUGIN=\"$<TARGET_FILE:test_alias_module>\""
+    "P_TEST_MODULE_PLUGIN=\"$<TARGET_FILE:test_whatsnew_module>\""
+    "P_MODULE_STAGING_DIR=\"${FACET_MODULE_STAGING_DIR}\""
+    "P_QML_IMPORT_DIR=\"${CMAKE_BINARY_DIR}/qml_install\""
+)
+add_test(NAME test_about_page COMMAND test_about_page)
 
 # ── Translation catalogs test ────────────────────────────────────────────────
 if(TARGET facet_translations)

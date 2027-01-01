@@ -12,7 +12,7 @@ import Phosphor.Style as PhosphorStyle
 // comes from PhosphorSettings.SettingsAppWindow, over the ApplicationController
 // that the modules register their pages into. This file holds only the
 // app-neutral shell around it: the global search, the shortcut overlay, What is
-// new, the simple or advanced mode, the window geometry, the page-step
+// new, the credits, the simple or advanced mode, the window geometry, the page-step
 // shortcuts and the page Reset and Discard.
 PhosphorSettings.SettingsAppWindow {
     id: window
@@ -40,7 +40,7 @@ PhosphorSettings.SettingsAppWindow {
         return window.controller.canResetPage(window.controller.currentPageId);
     }
     // The guard of the page-step shortcuts and the history inputs.
-    readonly property bool _navShortcutsEnabled: window.active && !whatsNewDialog.visible && !confirmDialogs.anyOpen && !window.closeDialog.visible && !shortcutOverlay.visible && !window._searchOpen && !pageActionsMenu.visible
+    readonly property bool _navShortcutsEnabled: window.active && !whatsNewDialog.visible && !creditsDialog.visible && !confirmDialogs.anyOpen && !window.closeDialog.visible && !shortcutOverlay.visible && !window._searchOpen && !pageActionsMenu.visible
     // Per-page unseen release badge counts for SettingsSidebar.badgeCounts.
     readonly property var _unseenBadgeCounts: {
         const counts = {};
@@ -57,9 +57,9 @@ PhosphorSettings.SettingsAppWindow {
         return counts;
     }
     // Per-page display titles for Simple mode (flattened sidebar and
-    // breadcrumbs). Flattening dissolves collapsible module headers, which
-    // leaves every module's `<id>:about` page as a bare "About" row under
-    // Apps. Qualify each one with its module's display name.
+    // breadcrumbs). Flattening dissolves collapsible module headers, so the
+    // `<id>:about` page of a module that still has one is a bare "About" row
+    // under Apps. Qualify each one with its module's display name.
     readonly property var _flatTitleOverrides: {
         void window._pagesRevision;
         const overrides = {
@@ -110,9 +110,15 @@ PhosphorSettings.SettingsAppWindow {
         ++window._pagesRevision;
     }
 
-    // Called by module About pages.
+    // Called by the About page.
     function showWhatsNew(): void {
         whatsNewDialog.open();
+    }
+
+    // Called by the About page, with the apps that have a module.
+    function showCredits(apps: var): void {
+        creditsDialog.apps = apps;
+        creditsDialog.open();
     }
 
     // Called by module pages to show a passive toast notification.
@@ -249,7 +255,8 @@ PhosphorSettings.SettingsAppWindow {
     Connections {
         function onCurrentPageIdChanged() {
             window._drillIntoActivePage();
-            if (window.controller.currentPageId.endsWith(":about") && !whatsNewDialog.visible)
+            const page = window.controller.currentPageId;
+            if ((page === "about" || page.endsWith(":about")) && !whatsNewDialog.visible)
                 window.whatsNew.refresh();
         }
 
@@ -266,6 +273,12 @@ PhosphorSettings.SettingsAppWindow {
     }
 
     Component.onCompleted: {
+        // The mark of Facet, from svg/mark/mono/facet.svg of the branding repository. Phosphor.Design holds only the
+        // mark of the suite, and each app registers its own.
+        PhosphorDesign.Icons.register("facet", {
+            "box": [240, 240, 544],
+            "d": "M554.7 408.9L615.1 469.3L615.1 554.7L554.7 615.1L469.3 615.1L408.9 554.7L408.9 469.3L469.3 408.9ZM469.3 392.2L512 250.5L554.7 392.2ZM566.5 397.1L696.9 327.1L626.9 457.5ZM631.8 469.3L773.5 512L631.8 554.7ZM626.9 566.5L696.9 696.9L566.5 626.9ZM554.7 631.8L512 773.5L469.3 631.8ZM457.5 626.9L327.1 696.9L397.1 566.5ZM392.2 554.7L250.5 512L392.2 469.3ZM397.1 457.5L327.1 327.1L457.5 397.1Z"
+        });
         var geo = WindowGeometry.load();
         if (geo.width > 0 && geo.height > 0) {
             window.width = geo.width;
@@ -336,7 +349,7 @@ PhosphorSettings.SettingsAppWindow {
     Shortcut {
         sequence: "?"
         enabled: {
-            if (whatsNewDialog.visible || confirmDialogs.anyOpen || window.closeDialog.visible || pageActionsMenu.visible || window._searchOpen || window.historyInputHeld)
+            if (whatsNewDialog.visible || creditsDialog.visible || confirmDialogs.anyOpen || window.closeDialog.visible || pageActionsMenu.visible || window._searchOpen || window.historyInputHeld)
                 return false;
 
             // `?` is a character in a text field: no overlay while one has
@@ -398,6 +411,10 @@ PhosphorSettings.SettingsAppWindow {
         id: whatsNewDialog
 
         whatsNew: window.whatsNew
+    }
+
+    CreditsDialog {
+        id: creditsDialog
     }
 
     KeyboardShortcutOverlay {

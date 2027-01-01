@@ -105,6 +105,14 @@ void SettingsHost::setAddressMap(AddressMap map)
     m_addressMap = std::move(map);
 }
 
+void SettingsHost::setModulesPage(const QString& pageId, const QString& actionText)
+{
+    m_modulesPage = pageId;
+    if (m_modules) {
+        m_modules->setModulesPage(pageId, actionText);
+    }
+}
+
 void SettingsHost::navigateTo(const QString& address)
 {
     if (address.isEmpty()) {
@@ -115,6 +123,9 @@ void SettingsHost::navigateTo(const QString& address)
     if (address.startsWith(kModulePrefix)) {
         const QString moduleId = address.mid(kModulePrefix.size());
         target = firstPageForModule(moduleId);
+        if (target.isEmpty() && m_modules && m_modules->moduleIds().contains(moduleId)) {
+            target = m_modulesPage;
+        }
         if (target.isEmpty()) {
             qCWarning(lcHost) << "No navigable page found for module:" << moduleId;
             return;

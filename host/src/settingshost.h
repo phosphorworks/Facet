@@ -116,6 +116,13 @@ public:
     /// the default. @p map must stay callable for the life of the host.
     void setAddressMap(AddressMap map);
 
+    /// The page of the app that lists its modules. navigateTo() opens it for
+    /// "@module/<id>" when module @p id has no visible page, and modules()
+    /// opens it from the card of a section that did not load, with a button
+    /// that has the translated @p actionText. Call it before modules() starts.
+    /// Default: empty, which names no page.
+    void setModulesPage(const QString& pageId, const QString& actionText);
+
     /// Opens @p address: a page id with an optional "#anchor", or
     /// "@module/<id>" to open the first visible page of module @p id. Every
     /// deep link comes through here, and so does each search result of the
@@ -157,6 +164,7 @@ private:
     PhosphorControl::ModuleHost* m_modules = nullptr;
     Navigator m_navigator;
     AddressMap m_addressMap;
+    QString m_modulesPage;
     HostLaunchController* m_launcher = nullptr;
 };
 

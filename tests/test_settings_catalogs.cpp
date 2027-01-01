@@ -44,6 +44,13 @@ private Q_SLOTS:
         QCOMPARE(german(QStringLiteral("facet"), "Search settings"), QStringLiteral("Einstellungen durchsuchen"));
     }
 
+    /// The credits of the page About.
+    void facet_translatesTheCredits()
+    {
+        QCOMPARE(german(QStringLiteral("facet"), "Created by the Phosphor Works Team"),
+                 QStringLiteral("Erstellt vom Phosphor Works Team"));
+    }
+
     /// The shared controls of phosphor-control are in facet, each in the context
     /// of its file name. The placement pages use them too.
     void facet_translatesTheSharedControls()

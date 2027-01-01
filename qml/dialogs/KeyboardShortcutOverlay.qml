@@ -137,6 +137,7 @@ T.Popup {
     contentItem: FocusScope {
         id: focusScope
 
+        objectName: "shortcutOverlay"
         implicitWidth: card.implicitWidth
         implicitHeight: card.implicitHeight
         focus: true
