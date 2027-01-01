@@ -1,0 +1,42 @@
+{
+    "Id": "placement-monocle",
+    "ApiVersion": 1,
+    "Name": "Monocle",
+    "Icon": "window",
+    "Category": "window-management",
+    "Order": 40,
+    "Pages": [
+        {
+            "Id": "monocle",
+            "Name": "Monocle",
+            "Icon": "window",
+            "Category": "window-management",
+            "Group": true
+        },
+        {
+            "Id": "monocle-general",
+            "Name": "General",
+            "Icon": "tune",
+            "Parent": "monocle",
+            "Keywords": ["monocle", "fullscreen", "single", "focus"],
+            "Anchors": ["monocleBehavior"]
+        }
+    ],
+    "Extensions": [
+        {
+            "Id": "general-summary",
+            "Target": "placement:general",
+            "Slot": "after:onScreenDisplay",
+            "TargetVersion": 1,
+            "Name": "Monocle",
+            "Icon": "window",
+            "Keywords": ["monocle", "single window"],
+            "Order": 40,
+            "Anchors": ["monocleSummary"]
+        }
+    ],
+    "Search": [
+        {"Page": "monocle-general", "Anchor": "monocleBehavior", "Kind": "Section", "Title": "Monocle behavior"},
+        {"Extension": "general-summary", "Anchor": "monocleSummary", "Title": "Monocle summary"}
+    ]
+}
