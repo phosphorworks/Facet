@@ -289,6 +289,88 @@ target_compile_definitions(test_placement_modules PRIVATE
 add_test(NAME test_placement_modules COMMAND test_placement_modules)
 phosphor_add_test_data_dirs(test_placement_modules "${_facet_page_check_data}")
 
+# ── Placement mode plugin integration tests ──────────────────────────────────
+# Test-only fourth placement mode control module (not installed). It carries
+# the real control seam ABI stamp so PluginCatalog vets it like shipped plugins.
+add_library(test_monocle_module MODULE fixtures/testmonoclemodule.cpp)
+set_target_properties(test_monocle_module PROPERTIES
+    PREFIX ""
+    OUTPUT_NAME placement-monocle
+    AUTOMOC ON
+)
+qt_add_resources(test_monocle_module "monocle_qml"
+    PREFIX "/phosphor/test/monocle"
+    BASE "${CMAKE_CURRENT_SOURCE_DIR}/fixtures"
+    FILES
+        fixtures/MonoclePage.qml
+        fixtures/MonocleExtension.qml
+)
+target_link_libraries(test_monocle_module PRIVATE
+    PhosphorControl::PhosphorControl
+    Qt6::Core
+)
+phosphor_add_control_module_metadata(test_monocle_module
+    METADATA "${CMAKE_CURRENT_SOURCE_DIR}/fixtures/monocle-module.json"
+)
+phosphor_stamp_seam_plugin(test_monocle_module)
+
+add_executable(test_placement_mode_plugins
+    test_placement_mode_plugins.cpp
+    "${PROJECT_SOURCE_DIR}/src/app/shellqmli18n.cpp"
+    "${PROJECT_SOURCE_DIR}/src/appstate/whatsnewhistory.cpp"
+)
+target_include_directories(test_placement_mode_plugins PRIVATE
+    "${PROJECT_SOURCE_DIR}/src/appstate"
+)
+qt_add_qml_module(test_placement_mode_plugins
+    URI org.phosphor.facet
+    VERSION 1.0
+    IMPORT_PATH ${_facet_qml_import_paths}
+    RESOURCE_PREFIX /qt/qml
+    OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/placement-mode-plugins-qml"
+    SOURCES
+        "${PROJECT_SOURCE_DIR}/src/appstate/windowgeometry.h"
+        "${PROJECT_SOURCE_DIR}/src/appstate/windowgeometry.cpp"
+    QML_FILES ${_facet_sidebar_test_qml_paths}
+    NO_PLUGIN
+)
+target_link_libraries(test_placement_mode_plugins PRIVATE
+    Qt6::Test
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Qml
+    Qt6::Quick
+    Qt6::QuickControls2
+    Qt6::Widgets
+    facet_host
+    PhosphorAnimation::PhosphorAnimation
+    PhosphorAnimation::PhosphorAnimationQmlShared
+    PhosphorControl::PhosphorControl
+    PhosphorPaths::PhosphorPaths
+    PhosphorRegistry::PhosphorRegistry
+)
+add_dependencies(test_placement_mode_plugins facet_modules test_monocle_module)
+foreach(_facet_qml_shared IN ITEMS PhosphorComponentsQmlShared PhosphorDesignQmlShared
+                                   PhosphorStyleQmlShared PhosphorSettingsQmlShared
+                                   PhosphorZoneRenderingQmlShared
+                                   PhosphorControlQmlShared PhosphorAnimationQmlShared
+                                   PhosphorSurfaceQuickQmlShared)
+    if(TARGET ${_facet_qml_shared})
+        add_dependencies(test_placement_mode_plugins ${_facet_qml_shared}plugin)
+    endif()
+endforeach()
+target_compile_definitions(test_placement_mode_plugins PRIVATE
+    "P_PLACEMENT_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementSettingsModule>\""
+    "P_SNAPPING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementSnappingModule>\""
+    "P_TILING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementTilingModule>\""
+    "P_SCROLLING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementScrollingModule>\""
+    "P_MONOCLE_MODULE_PLUGIN=\"$<TARGET_FILE:test_monocle_module>\""
+    "P_MODULE_STAGING_DIR=\"${FACET_MODULE_STAGING_DIR}\""
+    "P_QML_IMPORT_DIR=\"${CMAKE_BINARY_DIR}/qml_install\""
+)
+add_test(NAME test_placement_mode_plugins COMMAND test_placement_mode_plugins)
+phosphor_add_test_data_dirs(test_placement_mode_plugins "${_facet_page_check_data}")
+
 add_test(NAME test_settings_page_check COMMAND facet --check-pages)
 set_tests_properties(test_settings_page_check PROPERTIES TIMEOUT 900)
 phosphor_apply_test_isolation(facet test_settings_page_check)
@@ -308,4 +390,10 @@ phosphor_apply_directory_test_isolation()
 phosphor_append_test_environment(test_placement_modules
     "XDG_CURRENT_DESKTOP=FacetTest"
     "PHOSPHOR_PLACEMENT_SOCKET=/nonexistent/phosphor-placement-modules-test.sock"
+)
+phosphor_append_test_environment(test_placement_mode_plugins
+    "QSG_RHI_BACKEND=software"
+    "QML_DISABLE_DISK_CACHE=1"
+    "XDG_CURRENT_DESKTOP=FacetTest"
+    "PHOSPHOR_PLACEMENT_SOCKET=/nonexistent/phosphor-placement-mode-plugins-test.sock"
 )

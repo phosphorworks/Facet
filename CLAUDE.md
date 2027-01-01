@@ -40,7 +40,7 @@ links zero engine or app libraries, enforced by `phosphor_link_firewall`.
 | `src/` | Application entry point (`main.cpp`), shell helpers (`src/app/`), and persisted window/mode/migration/release-notes state (`src/appstate/`) |
 | `qml/` | Window shell (`Main.qml`), global search (`components/GlobalSearchField.qml`), and shell dialogs (`dialogs/`) |
 | `data/` | Desktop entry (`org.phosphor_works.Facet.desktop`), AppStream metainfo, and `.ts` translation catalogs |
-| `tests/` | Unit tests for the host tier, host firewall (9 cases), shell state and contracts, What is new dialog, catalogs, and `--check-pages` |
+| `tests/` | Unit and integration tests for the host tier, host firewall (9 cases), shell state, dialogs, sidebar, placement mode plugins, catalogs, and `--check-pages` |
 | `tools/` | `qml-i18n-stubs.py` for extracting QML `i18n()` calls with `lupdate` |
 | `flake.nix`, `nix/` | Nix flake and derivations (`nix/package.nix`, `nix/phosphor-libs.nix`) |
 
