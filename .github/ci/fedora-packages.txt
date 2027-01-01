@@ -21,8 +21,6 @@ wayland-protocols-devel
 plasma-wayland-protocols-devel
 pipewire-devel
 vulkan-headers
-# Runtime QML import for legacy placement.so pages until workspace#57.
-kf6-kirigami
 # Optional lookup in phosphor-shortcuts.
 kf6-kglobalaccel-devel
 # dbus-run-session for PhosphorTestIsolation and offscreen Qt rendering.

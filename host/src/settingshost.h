@@ -77,19 +77,10 @@ public:
     /// translates.
     static void setUpApplication(QGuiApplication& app, const HostOptions& options);
 
-    /// Picks the Qt Quick Controls style when QT_QUICK_CONTROLS_STYLE does not
-    /// name one: org.kde.desktop when its QML module is available on Qt's
-    /// import paths, else Fusion. Call it before the first QML file loads.
+    /// Sets the Qt Quick Controls style to Phosphor.Style when
+    /// QT_QUICK_CONTROLS_STYLE does not name one. Call it before the first QML
+    /// file loads.
     static void setUpStyle();
-
-    /// Returns the QML import paths probed for the fallback style in Qt's
-    /// search order: QML_IMPORT_PATH, NIXPKGS_QT6_QML_IMPORT_PATH,
-    /// QML2_IMPORT_PATH, then QLibraryInfo::QmlImportsPath.
-    [[nodiscard]] static QStringList styleImportPaths();
-
-    /// Resolves the fallback Qt Quick Controls style for @p importPaths:
-    /// org.kde.desktop when any path holds org/kde/desktop/qmldir, else Fusion.
-    [[nodiscard]] static QString defaultStyleForImportPaths(const QStringList& importPaths);
 
     /// Adds the import directory of the shared QML modules (Phosphor.Components,
     /// Phosphor.Design, Phosphor.Style, Phosphor.Settings,

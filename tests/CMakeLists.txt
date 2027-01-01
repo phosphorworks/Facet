@@ -377,6 +377,7 @@ phosphor_apply_test_isolation(facet test_settings_page_check)
 phosphor_add_test_data_dirs(test_settings_page_check "${_facet_page_check_data}")
 phosphor_append_test_environment(test_settings_page_check
     "QT_QPA_PLATFORM=offscreen"
+    "QT_QUICK_CONTROLS_STYLE="
     "QT_FORCE_STDERR_LOGGING=1"
     "QML_DISABLE_DISK_CACHE=1"
     "XDG_CURRENT_DESKTOP=FacetTest"
@@ -393,6 +394,7 @@ phosphor_append_test_environment(test_placement_modules
 )
 phosphor_append_test_environment(test_placement_mode_plugins
     "QSG_RHI_BACKEND=software"
+    "QT_QUICK_CONTROLS_STYLE="
     "QML_DISABLE_DISK_CACHE=1"
     "XDG_CURRENT_DESKTOP=FacetTest"
     "PHOSPHOR_PLACEMENT_SOCKET=/nonexistent/phosphor-placement-mode-plugins-test.sock"

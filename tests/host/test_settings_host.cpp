@@ -28,8 +28,6 @@
 #include <QDBusConnectionInterface>
 #include <QDir>
 #include <QFile>
-#include <QFileInfo>
-#include <QLibraryInfo>
 #include <QLocale>
 #include <QPointer>
 #include <QQuickStyle>
@@ -794,86 +792,23 @@ private Q_SLOTS:
         QTRY_COMPARE(opened, QStringList{QStringLiteral("first")});
     }
 
-    /// defaultStyleForImportPaths() selects org.kde.desktop only when a path
-    /// contains an org/kde/desktop/qmldir file, and falls back to Fusion
-    /// otherwise.
-    void defaultStyleForImportPaths_selectsDesktopStyleOrFusion()
+    /// setUpStyle() sets Phosphor.Style when QT_QUICK_CONTROLS_STYLE is unset
+    /// or empty, and leaves explicit environment overrides alone.
+    void setUpStyle_setsPhosphorStyleUnlessOverridden()
     {
-        QCOMPARE(Facet::SettingsHost::defaultStyleForImportPaths({}), QStringLiteral("Fusion"));
-
-        QTemporaryDir emptyDir;
-        QVERIFY(emptyDir.isValid());
-        QCOMPARE(Facet::SettingsHost::defaultStyleForImportPaths({QString(), emptyDir.path()}),
-                 QStringLiteral("Fusion"));
-
-        // A directory named qmldir is not a qmldir file.
-        QTemporaryDir dirOnly;
-        QVERIFY(dirOnly.isValid());
-        QVERIFY(QDir(dirOnly.path()).mkpath(QStringLiteral("org/kde/desktop/qmldir")));
-        QCOMPARE(Facet::SettingsHost::defaultStyleForImportPaths({dirOnly.path()}), QStringLiteral("Fusion"));
-
-        // A real org/kde/desktop/qmldir file triggers org.kde.desktop.
-        QTemporaryDir desktopDir;
-        QVERIFY(desktopDir.isValid());
-        QVERIFY(QDir(desktopDir.path()).mkpath(QStringLiteral("org/kde/desktop")));
-        QFile qmldir(QDir(desktopDir.path()).filePath(QStringLiteral("org/kde/desktop/qmldir")));
-        QVERIFY(qmldir.open(QIODevice::WriteOnly));
-        qmldir.write("module org.kde.desktop\n");
-        qmldir.close();
-        QCOMPARE(Facet::SettingsHost::defaultStyleForImportPaths({emptyDir.path(), desktopDir.path()}),
-                 QStringLiteral("org.kde.desktop"));
-    }
-
-    /// setUpStyle() leaves QT_QUICK_CONTROLS_STYLE overrides alone and probes
-    /// Qt's QML import paths (including NIXPKGS_QT6_QML_IMPORT_PATH) for
-    /// org/kde/desktop/qmldir when unset, falling back to Fusion when absent.
-    void setUpStyle_respectsEnvOverrideAndProbesImportPaths()
-    {
-        struct EnvRestore
-        {
-            const char* name;
-            bool hadValue;
-            QByteArray value;
-        };
-        const QList<EnvRestore> saved{
-            {"QT_QUICK_CONTROLS_STYLE", qEnvironmentVariableIsSet("QT_QUICK_CONTROLS_STYLE"),
-             qgetenv("QT_QUICK_CONTROLS_STYLE")},
-            {"QML_IMPORT_PATH", qEnvironmentVariableIsSet("QML_IMPORT_PATH"), qgetenv("QML_IMPORT_PATH")},
-            {"NIXPKGS_QT6_QML_IMPORT_PATH", qEnvironmentVariableIsSet("NIXPKGS_QT6_QML_IMPORT_PATH"),
-             qgetenv("NIXPKGS_QT6_QML_IMPORT_PATH")},
-            {"QML2_IMPORT_PATH", qEnvironmentVariableIsSet("QML2_IMPORT_PATH"), qgetenv("QML2_IMPORT_PATH")},
-        };
+        const bool hadEnv = qEnvironmentVariableIsSet("QT_QUICK_CONTROLS_STYLE");
+        const QByteArray savedEnv = qgetenv("QT_QUICK_CONTROLS_STYLE");
         const QString priorStyle = QQuickStyle::name();
-        const auto restore = qScopeGuard([&saved, &priorStyle]() {
-            for (const EnvRestore& entry : saved) {
-                if (entry.hadValue) {
-                    qputenv(entry.name, entry.value);
-                } else {
-                    qunsetenv(entry.name);
-                }
+        const auto restore = qScopeGuard([hadEnv, savedEnv, priorStyle]() {
+            if (hadEnv) {
+                qputenv("QT_QUICK_CONTROLS_STYLE", savedEnv);
+            } else {
+                qunsetenv("QT_QUICK_CONTROLS_STYLE");
             }
             if (!priorStyle.isEmpty()) {
                 QQuickStyle::setStyle(priorStyle);
             }
         });
-
-        // styleImportPaths() follows Qt's import search order:
-        // QML_IMPORT_PATH, NIXPKGS_QT6_QML_IMPORT_PATH, QML2_IMPORT_PATH,
-        // then QLibraryInfo::QmlImportsPath.
-        const QString qtImports = QLibraryInfo::path(QLibraryInfo::QmlImportsPath);
-        qputenv("QML_IMPORT_PATH", "/p/qml1");
-        qputenv("NIXPKGS_QT6_QML_IMPORT_PATH", "/p/nix1:/p/nix2");
-        qputenv("QML2_IMPORT_PATH", "/p/qml2");
-        QStringList expectedPaths{
-            QStringLiteral("/p/qml1"),
-            QStringLiteral("/p/nix1"),
-            QStringLiteral("/p/nix2"),
-            QStringLiteral("/p/qml2"),
-        };
-        if (!qtImports.isEmpty()) {
-            expectedPaths.append(qtImports);
-        }
-        QCOMPARE(Facet::SettingsHost::styleImportPaths(), expectedPaths);
 
         // Explicit QT_QUICK_CONTROLS_STYLE override: setUpStyle() returns early
         // without changing the active QQuickStyle.
@@ -882,54 +817,16 @@ private Q_SLOTS:
         Facet::SettingsHost::setUpStyle();
         QCOMPARE(QQuickStyle::name(), QStringLiteral("Basic"));
 
-        // Unset override with no extra QML import paths: picks org.kde.desktop
-        // iff Qt's own QmlImportsPath holds org/kde/desktop/qmldir, else Fusion.
+        // Unset override: setUpStyle() selects Phosphor.Style.
         qunsetenv("QT_QUICK_CONTROLS_STYLE");
-        qunsetenv("QML_IMPORT_PATH");
-        qunsetenv("NIXPKGS_QT6_QML_IMPORT_PATH");
-        qunsetenv("QML2_IMPORT_PATH");
         Facet::SettingsHost::setUpStyle();
-        const bool systemHasDesktopStyle = !qtImports.isEmpty()
-            && QFileInfo(QDir(qtImports).filePath(QStringLiteral("org/kde/desktop/qmldir"))).isFile();
-        QCOMPARE(QQuickStyle::name(),
-                 systemHasDesktopStyle ? QStringLiteral("org.kde.desktop") : QStringLiteral("Fusion"));
+        QCOMPARE(QQuickStyle::name(), QStringLiteral("Phosphor.Style"));
 
-        // QML_IMPORT_PATH, NIXPKGS_QT6_QML_IMPORT_PATH, and QML2_IMPORT_PATH
-        // are probed with QDir::listSeparator().
-        QTemporaryDir emptyDir;
-        QTemporaryDir desktopDir;
-        QVERIFY(emptyDir.isValid());
-        QVERIFY(desktopDir.isValid());
-        QVERIFY(QDir(desktopDir.path()).mkpath(QStringLiteral("org/kde/desktop")));
-        QFile qmldir(QDir(desktopDir.path()).filePath(QStringLiteral("org/kde/desktop/qmldir")));
-        QVERIFY(qmldir.open(QIODevice::WriteOnly));
-        qmldir.write("module org.kde.desktop\n");
-        qmldir.close();
-
-        const QString joined = emptyDir.path() + QDir::listSeparator() + desktopDir.path();
+        // Empty override: setUpStyle() selects Phosphor.Style.
         QQuickStyle::setStyle(QStringLiteral("Basic"));
-        qputenv("QML_IMPORT_PATH", joined.toLocal8Bit());
-        qunsetenv("NIXPKGS_QT6_QML_IMPORT_PATH");
-        qunsetenv("QML2_IMPORT_PATH");
+        qputenv("QT_QUICK_CONTROLS_STYLE", "");
         Facet::SettingsHost::setUpStyle();
-        QCOMPARE(QQuickStyle::name(), QStringLiteral("org.kde.desktop"));
-
-        QQuickStyle::setStyle(QStringLiteral("Basic"));
-        qunsetenv("QML_IMPORT_PATH");
-        qputenv("NIXPKGS_QT6_QML_IMPORT_PATH", joined.toLocal8Bit());
-        qunsetenv("QML2_IMPORT_PATH");
-        QVERIFY(Facet::SettingsHost::styleImportPaths().contains(desktopDir.path()));
-        QCOMPARE(Facet::SettingsHost::defaultStyleForImportPaths({emptyDir.path(), desktopDir.path()}),
-                 QStringLiteral("org.kde.desktop"));
-        Facet::SettingsHost::setUpStyle();
-        QCOMPARE(QQuickStyle::name(), QStringLiteral("org.kde.desktop"));
-
-        QQuickStyle::setStyle(QStringLiteral("Basic"));
-        qunsetenv("QML_IMPORT_PATH");
-        qunsetenv("NIXPKGS_QT6_QML_IMPORT_PATH");
-        qputenv("QML2_IMPORT_PATH", joined.toLocal8Bit());
-        Facet::SettingsHost::setUpStyle();
-        QCOMPARE(QQuickStyle::name(), QStringLiteral("org.kde.desktop"));
+        QCOMPARE(QQuickStyle::name(), QStringLiteral("Phosphor.Style"));
     }
 };
 

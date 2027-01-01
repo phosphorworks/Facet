@@ -119,9 +119,6 @@ stdenv.mkDerivation {
     qt6.qtwayland
     wayland
     vulkan-headers
-    # Runtime QML imports for legacy placement.so pages until workspace#57.
-    kdePackages.kirigami
-    kdePackages.qqc2-desktop-style
   ];
 
   # dbus-run-session gives each test a private session bus

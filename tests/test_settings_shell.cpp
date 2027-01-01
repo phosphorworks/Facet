@@ -297,10 +297,10 @@ private Q_SLOTS:
         QVERIFY(!mainQml.contains(QStringLiteral("plasmazones:about")));
     }
 
-    /// Facet's own QML tree has zero org.kde.kirigami imports or Kirigami
-    /// references and zero PhosphorMotionAnimation usages, qualifies
-    /// QtQuick.Controls, and styles its own interactive shell controls through
-    /// Phosphor.Style so they stay readable under org.kde.desktop or Fusion.
+    /// Facet's own QML tree has zero org.kde.kirigami imports, Kirigami
+    /// references, or PhosphorMotionAnimation uses. It qualifies
+    /// QtQuick.Controls and styles interactive shell controls explicitly
+    /// through Phosphor.Style.
     void qmlTree_hasZeroKirigamiImports()
     {
         QDirIterator it(QStringLiteral(P_SOURCE_DIR "/qml"), {QStringLiteral("*.qml")}, QDir::Files,
