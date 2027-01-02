@@ -286,11 +286,14 @@ add_test(NAME test_about_page COMMAND test_about_page)
 # ── Translation catalogs test ────────────────────────────────────────────────
 if(TARGET facet_translations)
     add_executable(test_settings_catalogs test_settings_catalogs.cpp)
+    get_property(_design_qm_files GLOBAL PROPERTY PHOSPHOR_DESIGN_QM_FILES)
+    list(JOIN _design_qm_files "|" _design_qm_files)
     target_compile_definitions(test_settings_catalogs PRIVATE
         "P_QM_DIR=\"${PROJECT_BINARY_DIR}\""
+        "P_DESIGN_QM_FILES=\"${_design_qm_files}\""
     )
     target_link_libraries(test_settings_catalogs PRIVATE Qt6::Test Qt6::Core)
-    add_dependencies(test_settings_catalogs facet_translations)
+    add_dependencies(test_settings_catalogs facet_translations phosphor_design_translations)
     add_test(NAME test_settings_catalogs COMMAND test_settings_catalogs)
 endif()
 

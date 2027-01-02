@@ -695,6 +695,34 @@ private Q_SLOTS:
         QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
     }
 
+    // The focus is on the Loader after the release notes open. The keys that scroll work there at once.
+    void theKeysScrollTheReleaseNotesAtOnce()
+    {
+        Window w;
+        QVERIFY2(w.open(), qPrintable(w.problems()));
+        QVERIFY(QTest::qWaitForWindowActive(w.window));
+        QVERIFY(w.openNotes());
+        QVariantList releases;
+        for (int i = 40; i > 0; --i) {
+            const QVariantMap highlight{{QStringLiteral("kind"), QStringLiteral("new")},
+                                        {QStringLiteral("text"), QStringLiteral("A text")}};
+            releases.append(QVariantMap{{QStringLiteral("version"), QStringLiteral("1.%1.0").arg(i)},
+                                        {QStringLiteral("date"), QStringLiteral("2026-01-01")},
+                                        {QStringLiteral("highlights"), QVariantList{highlight}}});
+        }
+        QVERIFY(w.notes()->setProperty("releases", releases));
+        QQuickItem* const list = findItem(w.notes(), QStringLiteral("releaseList"));
+        QVERIFY(list);
+        QTRY_VERIFY(list->property("contentHeight").toReal() > list->height());
+        const qreal top = list->property("contentY").toReal();
+        QVERIFY(w.notes()->parentItem()->hasActiveFocus());
+        QTest::keyClick(w.window, Qt::Key_PageDown);
+        QTRY_VERIFY(list->property("contentY").toReal() > top);
+        QTest::keyClick(w.window, Qt::Key_PageUp);
+        QTRY_COMPARE(list->property("contentY").toReal(), top);
+        QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
+    }
+
     // The button that clears the search goes away with the text. The keys work after that.
     void theKeysWorkAfterTheClearButtonIsGone()
     {

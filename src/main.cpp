@@ -65,7 +65,8 @@ int main(int argc, char* argv[])
             .version = QStringLiteral(FACET_VERSION),
             .appCatalogs = {QStringLiteral("facet"), QStringLiteral("control-module-placement")},
             .commonCatalogs = {QStringLiteral("facet"), QStringLiteral("control-module-placement"),
-                               QStringLiteral("phosphor-settings"), QStringLiteral("phosphor-components")},
+                               QStringLiteral("phosphor-settings"), QStringLiteral("phosphor-components"),
+                               QStringLiteral("phosphor-design")},
         });
     QGuiApplication::setApplicationDisplayName(Facet::HostI18n::tr("Facet"));
 
