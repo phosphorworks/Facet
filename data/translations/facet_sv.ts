@@ -943,8 +943,8 @@
         <translation>Källkod för %1</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="70"/>
-        <location filename="../../src/main.cpp" line="72"/>
+        <location filename="../../src/main.cpp" line="71"/>
+        <location filename="../../src/main.cpp" line="73"/>
         <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="160"/>
         <location filename=".qml-stubs/host/qml/pages/AboutPage.qml.cpp" line="57"/>
         <source>Facet</source>

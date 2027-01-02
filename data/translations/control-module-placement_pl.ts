@@ -10,7 +10,7 @@
         <translation>Rozmieszczenie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="494"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="490"/>
         <source>Overview</source>
         <extracomment>control module metadata: title of search entry &quot;screens#overview&quot;</extracomment>
         <translation type="unfinished">Przegląd</translation>
@@ -48,7 +48,7 @@
     <message>
         <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="112"/>
         <source>profile</source>
-        <extracomment>control module metadata: a search keyword of page &quot;profiles&quot;; a search keyword of page &quot;animations-presets&quot;; a search keyword of page &quot;animations-motionsets&quot;; a search keyword of page &quot;decorations-sets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;profiles&quot;</extracomment>
         <translation>profil</translation>
     </message>
     <message>
@@ -60,7 +60,7 @@
     <message>
         <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="116"/>
         <source>preset</source>
-        <extracomment>control module metadata: a search keyword of page &quot;profiles&quot;; a search keyword of page &quot;snapping-layouts&quot;; a search keyword of page &quot;scrolling-columns&quot;; a search keyword of page &quot;animations-presets&quot;; a search keyword of page &quot;decorations-sets&quot;; a search keyword of page &quot;overlays-sets&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthPresetIndex&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightPresetIndex&quot;; a search keyword of search entry &quot;scrolling-columns#presetColumnWidths&quot;; a search keyword of search entry &quot;scrolling-columns#presetWindowHeights&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthPresetIndex&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;profiles&quot;; a search keyword of page &quot;library&quot;; a search keyword of page &quot;snapping-layouts&quot;; a search keyword of page &quot;scrolling-columns&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthPresetIndex&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightPresetIndex&quot;; a search keyword of search entry &quot;scrolling-columns#presetColumnWidths&quot;; a search keyword of search entry &quot;scrolling-columns#presetWindowHeights&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthPresetIndex&quot;; a search keyword of search entry &quot;library#curves&quot;; a search keyword of search entry &quot;library#springs&quot;</extracomment>
         <translation>nastawa</translation>
     </message>
     <message>
@@ -72,13 +72,13 @@
     <message>
         <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="22"/>
         <source>import</source>
-        <extracomment>control module metadata: a search keyword of page &quot;general&quot;; a search keyword of page &quot;profiles&quot;; a search keyword of page &quot;snapping-layouts&quot;; a search keyword of page &quot;tiling-library&quot;; a search keyword of page &quot;scrolling-templates&quot;; a search keyword of page &quot;animations-motionsets&quot;; a search keyword of page &quot;decorations-sets&quot;; a search keyword of page &quot;overlays-sets&quot;; a search keyword of search entry &quot;general#restore&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;general&quot;; a search keyword of page &quot;profiles&quot;; a search keyword of page &quot;library&quot;; a search keyword of page &quot;snapping-layouts&quot;; a search keyword of page &quot;tiling-library&quot;; a search keyword of page &quot;scrolling-templates&quot;; a search keyword of search entry &quot;general#restore&quot;; a search keyword of search entry &quot;library#effectPacks&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;; a search keyword of search entry &quot;library#overlayPacks&quot;</extracomment>
         <translation>import</translation>
     </message>
     <message>
         <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="20"/>
         <source>export</source>
-        <extracomment>control module metadata: a search keyword of page &quot;general&quot;; a search keyword of page &quot;profiles&quot;; a search keyword of page &quot;snapping-layouts&quot;; a search keyword of page &quot;tiling-library&quot;; a search keyword of page &quot;scrolling-templates&quot;; a search keyword of page &quot;animations-motionsets&quot;; a search keyword of page &quot;decorations-sets&quot;; a search keyword of page &quot;overlays-sets&quot;; a search keyword of search entry &quot;general#backup&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;general&quot;; a search keyword of page &quot;profiles&quot;; a search keyword of page &quot;library&quot;; a search keyword of page &quot;snapping-layouts&quot;; a search keyword of page &quot;tiling-library&quot;; a search keyword of page &quot;scrolling-templates&quot;; a search keyword of search entry &quot;general#backup&quot;; a search keyword of search entry &quot;library#sets&quot;</extracomment>
         <translation>eksport</translation>
     </message>
     <message>
@@ -96,7 +96,7 @@
     <message>
         <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="124"/>
         <source>save</source>
-        <extracomment>control module metadata: a search keyword of page &quot;profiles&quot;; a search keyword of search entry &quot;general#backup&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;profiles&quot;; a search keyword of search entry &quot;general#backup&quot;; a search keyword of search entry &quot;library#saveSet&quot;</extracomment>
         <translation>zapis</translation>
     </message>
     <message>
@@ -142,7 +142,7 @@
         <translation>kopia zapasowa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="214"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="240"/>
         <source>reset</source>
         <extracomment>control module metadata: a search keyword of page &quot;compatibility&quot;</extracomment>
         <translation>wyzerowanie</translation>
@@ -172,7 +172,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="498"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="494"/>
         <source>Behavior</source>
         <extracomment>control module metadata: title of search entry &quot;workspaces#workspacesBehavior&quot;</extracomment>
         <translation>Zachowanie</translation>
@@ -244,55 +244,55 @@
         <translation>Zmień nazwę</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="154"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="180"/>
         <source>shortcut</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;; a search keyword of page &quot;editor&quot;; a search keyword of search entry &quot;general#navigationOsd&quot;; a search keyword of search entry &quot;general#sessionOnlyLayoutSwitches&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingColumnWidthStep&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingWindowHeightStep&quot;; a search keyword of search entry &quot;editor#editorDuplicateShortcut&quot;; a search keyword of search entry &quot;editor#editorSplitHorizontalShortcut&quot;; a search keyword of search entry &quot;editor#editorSplitVerticalShortcut&quot;; a search keyword of search entry &quot;editor#editorFillShortcut&quot;; a search keyword of search entry &quot;editor#editorResetShortcuts&quot;</extracomment>
         <translation>skrót</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="156"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="182"/>
         <source>hotkey</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;</extracomment>
         <translation>klawisz skrótu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="158"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="184"/>
         <source>keybind</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;</extracomment>
         <translation>skrót klawiszowy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="160"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="186"/>
         <source>keyboard</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;</extracomment>
         <translation>klawiatura</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="162"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="188"/>
         <source>key</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;; a search keyword of page &quot;snapping-window-behavior&quot;</extracomment>
         <translation>klawisz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="166"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="192"/>
         <source>quick shortcut</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="168"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="194"/>
         <source>move window</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;</extracomment>
         <translation>Przenieś okno</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="170"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="196"/>
         <source>focus workspace</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="478"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="476"/>
         <source>Appearance</source>
         <extracomment>control module metadata: name of page &quot;overlays-appearance&quot;; title of search entry &quot;editor#editorAppearance&quot;</extracomment>
         <translation>Wygląd</translation>
@@ -346,7 +346,7 @@
         <translation>aktywność</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="192"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="218"/>
         <source>editor</source>
         <extracomment>control module metadata: a search keyword of page &quot;editor&quot;; a search keyword of page &quot;animations-motion&quot;</extracomment>
         <translation>edytor</translation>
@@ -358,37 +358,37 @@
         <translation>układ</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="194"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="220"/>
         <source>design</source>
         <extracomment>control module metadata: a search keyword of page &quot;editor&quot;</extracomment>
         <translation>projekt</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="196"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="222"/>
         <source>zones</source>
         <extracomment>control module metadata: a search keyword of page &quot;editor&quot;; a search keyword of page &quot;snapping-simple&quot;</extracomment>
         <translation>strefy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="198"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="224"/>
         <source>opacity</source>
         <extracomment>control module metadata: a search keyword of page &quot;editor&quot;; a search keyword of page &quot;overlays-appearance&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorOpacity&quot;</extracomment>
         <translation>nieprzezroczystość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="200"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="226"/>
         <source>background</source>
         <extracomment>control module metadata: a search keyword of page &quot;editor&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="202"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="228"/>
         <source>duplicate</source>
         <extracomment>control module metadata: a search keyword of page &quot;editor&quot;</extracomment>
         <translation>Powiel</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="204"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="230"/>
         <source>grid</source>
         <extracomment>control module metadata: a search keyword of page &quot;editor&quot;; a search keyword of page &quot;snapping-layouts&quot;; a search keyword of page &quot;tiling-simple&quot;; a search keyword of search entry &quot;tiling-simple#simpleAlgorithm&quot;; a search keyword of search entry &quot;snapping-zoneselector#arrangement&quot;; a search keyword of search entry &quot;editor#editorGridSnapping&quot;; a search keyword of search entry &quot;editor#editorSnapIntervalX&quot;; a search keyword of search entry &quot;editor#editorSnapIntervalY&quot;</extracomment>
         <translation>siatka</translation>
@@ -400,7 +400,7 @@
         <translation>przyciąganie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="206"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="232"/>
         <source>fill</source>
         <extracomment>control module metadata: a search keyword of page &quot;editor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorColor&quot;; a search keyword of search entry &quot;editor#editorFillOnDropModifier&quot;</extracomment>
         <translation>wypełnienie</translation>
@@ -424,37 +424,37 @@
         <translation>Przewijanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="226"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="252"/>
         <source>trigger</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-simple&quot;; a search keyword of page &quot;snapping-overlay-behavior&quot;; a search keyword of page &quot;scrolling-window&quot;; a search keyword of search entry &quot;snapping-overlay-behavior#activateOnEveryDrag&quot;; a search keyword of search entry &quot;snapping-simple#simpleActivateOnEveryDrag&quot;; a search keyword of search entry &quot;snapping-simple#simpleHoldToActivate&quot;</extracomment>
         <translation>wyzwalacz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="228"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="254"/>
         <source>magnet</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-simple&quot;; a search keyword of page &quot;snapping-overlay-behavior&quot;</extracomment>
         <translation>magnes</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="230"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="256"/>
         <source>drag</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-simple&quot;; a search keyword of page &quot;snapping-window-behavior&quot;; a search keyword of page &quot;scrolling-window&quot;; a search keyword of page &quot;scrolling-zoneselector&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;snapping-simple#simpleActivateOnEveryDrag&quot;; a search keyword of search entry &quot;animations-simple#window.movement.move&quot;; a search keyword of search entry &quot;animations-motion#window.movement.move&quot;</extracomment>
         <translation>przeciąganie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="232"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="258"/>
         <source>Layouts</source>
         <extracomment>control module metadata: name of page &quot;snapping-layouts&quot;; name of page &quot;overlays-assignments&quot;</extracomment>
         <translation type="unfinished">Układy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="234"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="260"/>
         <source>zone</source>
-        <extracomment>control module metadata: a search keyword of page &quot;snapping-layouts&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;snapping-layouts&quot;; a search keyword of search entry &quot;library#overlayPacks&quot;</extracomment>
         <translation>strefa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="236"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="262"/>
         <source>aspect ratio</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-layouts&quot;</extracomment>
         <translation>proporcje</translation>
@@ -466,73 +466,73 @@
         <translation>przyciąganie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="238"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="264"/>
         <source>Overlay</source>
         <extracomment>control module metadata: name of page &quot;snapping-overlay-behavior&quot;</extracomment>
         <translation>Nakładka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="240"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="266"/>
         <source>overlay</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-overlay-behavior&quot;; a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;overlays-assignments&quot;; a search keyword of search entry &quot;general#overlayDisplayMode&quot;; a search keyword of search entry &quot;snapping-overlay-behavior#activateOnEveryDrag&quot;; a search keyword of search entry &quot;snapping-simple#simpleActivateOnEveryDrag&quot;; a search keyword of search entry &quot;animations-transitions#popup.zoneSelector.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.zoneSelector.hide&quot;; a search keyword of search entry &quot;animations-transitions#popup.layoutPicker.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.layoutPicker.hide&quot;; a search keyword of search entry &quot;animations-transitions#popup.snapAssist.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.snapAssist.hide&quot;; a search keyword of search entry &quot;animations-transitions#popup.cheatsheet.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.cheatsheet.hide&quot;</extracomment>
         <translation>nakładka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="242"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="268"/>
         <source>edge</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-overlay-behavior&quot;; a search keyword of search entry &quot;window-appearance#outerGap&quot;; a search keyword of search entry &quot;window-appearance#perSideOuterGaps&quot;; a search keyword of search entry &quot;scrolling-simple#cropStraddlers&quot;; a search keyword of search entry &quot;snapping-zoneselector#triggerDistance&quot;; a search keyword of search entry &quot;scrolling-zoneselector#triggerDistance&quot;; a search keyword of search entry &quot;editor#editorEdgeSnapping&quot;</extracomment>
         <translation>krawędź</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="244"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="270"/>
         <source>Zone Selector</source>
         <extracomment>control module metadata: name of page &quot;snapping-zoneselector&quot;</extracomment>
         <translation>Wybór strefy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="246"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="272"/>
         <source>zone selector</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-zoneselector&quot;; a search keyword of search entry &quot;animations-transitions#popup.zoneSelector.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.zoneSelector.hide&quot;</extracomment>
         <translation>wybór strefy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="248"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="274"/>
         <source>picker</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-zoneselector&quot;; a search keyword of page &quot;scrolling-zoneselector&quot;; a search keyword of search entry &quot;general#sessionOnlyLayoutSwitches&quot;; a search keyword of search entry &quot;snapping-simple#simpleSnapAssist&quot;; a search keyword of search entry &quot;snapping-zoneselector#zoneSelectorEnabled&quot;; a search keyword of search entry &quot;scrolling-zoneselector#scrollingZoneSelectorEnabled&quot;</extracomment>
         <translation>wybierak</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="250"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="276"/>
         <source>chooser</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-zoneselector&quot;</extracomment>
         <translation>wybierak</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="252"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="278"/>
         <source>popup</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-zoneselector&quot;; a search keyword of page &quot;scrolling-zoneselector&quot;; a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;decorations-popups&quot;; a search keyword of search entry &quot;animations-transitions#popup.zoneSelector.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.zoneSelector.hide&quot;; a search keyword of search entry &quot;animations-transitions#popup.layoutPicker.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.layoutPicker.hide&quot;; a search keyword of search entry &quot;animations-transitions#popup.snapAssist.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.snapAssist.hide&quot;; a search keyword of search entry &quot;animations-transitions#popup.cheatsheet.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.cheatsheet.hide&quot;</extracomment>
         <translation>okno wyskakujące</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="254"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="280"/>
         <source>Window</source>
         <extracomment>control module metadata: name of page &quot;snapping-window-behavior&quot;; name of page &quot;tiling-behavior&quot;; name of page &quot;scrolling-window&quot;</extracomment>
         <translation>Okno</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="256"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="282"/>
         <source>window</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-window-behavior&quot;; a search keyword of page &quot;scrolling-window&quot;; a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;window-appearance&quot;; a search keyword of page &quot;decorations-windows&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightKind&quot;; a search keyword of search entry &quot;animations-transitions#window.appearance.open&quot;; a search keyword of search entry &quot;animations-transitions#window.appearance.close&quot;; a search keyword of search entry &quot;animations-transitions#window.appearance.minimize&quot;; a search keyword of search entry &quot;animations-transitions#window.appearance.focus&quot;; a search keyword of search entry &quot;animations-motion#window.movement.placeIn&quot;; a search keyword of search entry &quot;animations-motion#window.movement.placeOut&quot;; a search keyword of search entry &quot;animations-motion#window.movement.layoutSwitch&quot;; a search keyword of search entry &quot;animations-motion#window.movement.move&quot;</extracomment>
         <translation>okno</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="258"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="284"/>
         <source>modifier</source>
         <extracomment>control module metadata: a search keyword of page &quot;snapping-window-behavior&quot;; a search keyword of page &quot;scrolling-window&quot;; a search keyword of search entry &quot;snapping-overlay-behavior#holdToActivate&quot;; a search keyword of search entry &quot;scrolling-window#scrollingHoldToReinsert&quot;; a search keyword of search entry &quot;tiling-behavior#holdToReinsert&quot;; a search keyword of search entry &quot;snapping-simple#simpleHoldToActivate&quot;; a search keyword of search entry &quot;scrolling-simple#wheelFocusTriggers&quot;; a search keyword of search entry &quot;scrolling-simple#wheelViewTriggers&quot;; a search keyword of search entry &quot;snapping-simple#spanModifier&quot;; a search keyword of search entry &quot;editor#editorSnapOverrideModifier&quot;; a search keyword of search entry &quot;editor#editorFillOnDropModifier&quot;</extracomment>
         <translation>modyfikator</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1264"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1262"/>
         <source>Configuration</source>
         <extracomment>control module metadata: title of search entry &quot;general#configuration&quot;</extracomment>
         <translation>Konfiguracja</translation>
@@ -568,43 +568,43 @@
         <translation>algorytm</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="260"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="286"/>
         <source>master</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-simple&quot;; a search keyword of page &quot;tiling-algorithm&quot;; a search keyword of search entry &quot;tiling-algorithm#masterRatio&quot;; a search keyword of search entry &quot;tiling-algorithm#masterCount&quot;; a search keyword of search entry &quot;tiling-simple#simpleAlgorithm&quot;</extracomment>
         <translation>główny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="262"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="288"/>
         <source>bsp</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-simple&quot;; a search keyword of page &quot;tiling-algorithm&quot;; a search keyword of search entry &quot;tiling-simple#simpleAlgorithm&quot;</extracomment>
         <translation>bsp</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="264"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="290"/>
         <source>autotile</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-simple&quot;; a search keyword of page &quot;tiling-library&quot;</extracomment>
         <translation>automatyczne kafelkowanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="266"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="152"/>
         <source>Library</source>
-        <extracomment>control module metadata: name of page &quot;tiling-library&quot;; name of page &quot;animations-library&quot;; name of page &quot;decorations-library&quot;; name of page &quot;overlays-library&quot;</extracomment>
+        <extracomment>control module metadata: name of page &quot;library&quot;; name of page &quot;tiling-library&quot;</extracomment>
         <translation type="unfinished">Biblioteka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="268"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="292"/>
         <source>script</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-library&quot;</extracomment>
         <translation>skrypt</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="270"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="294"/>
         <source>luau</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-library&quot;</extracomment>
         <translation>luau</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="272"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="296"/>
         <source>capability</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-library&quot;</extracomment>
         <translation>możliwość</translation>
@@ -616,49 +616,49 @@
         <translation>kafelkowanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="274"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="298"/>
         <source>library</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-library&quot;</extracomment>
         <translation>biblioteka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="276"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="300"/>
         <source>auto</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-behavior&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightKind&quot;</extracomment>
         <translation>automatycznie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="278"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="302"/>
         <source>gap</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-behavior&quot;; a search keyword of page &quot;window-appearance&quot;; a search keyword of search entry &quot;window-appearance#primaryGap&quot;; a search keyword of search entry &quot;window-appearance#outerGap&quot;; a search keyword of search entry &quot;window-appearance#perSideOuterGaps&quot;; a search keyword of search entry &quot;tiling-behavior#smartGaps&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorGap&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorGapsBetweenTabs&quot;; a search keyword of search entry &quot;scrolling-window#scrollingSmartGaps&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingSmartGaps&quot;</extracomment>
         <translation>odstęp</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="280"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="304"/>
         <source>spacing</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-behavior&quot;; a search keyword of page &quot;window-appearance&quot;; a search keyword of search entry &quot;window-appearance#primaryGap&quot;; a search keyword of search entry &quot;window-appearance#outerGap&quot;; a search keyword of search entry &quot;window-appearance#perSideOuterGaps&quot;; a search keyword of search entry &quot;tiling-behavior#smartGaps&quot;; a search keyword of search entry &quot;editor#editorSnapIntervalX&quot;; a search keyword of search entry &quot;editor#editorSnapIntervalY&quot;</extracomment>
         <translation>odstępy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="282"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="306"/>
         <source>Algorithm</source>
         <extracomment>control module metadata: name of page &quot;tiling-algorithm&quot;; title of search entry &quot;tiling-algorithm#algorithm&quot;</extracomment>
         <translation>Algorytm</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="284"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="308"/>
         <source>binary</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-algorithm&quot;</extracomment>
         <translation>binarny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="286"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="310"/>
         <source>spiral</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-algorithm&quot;; a search keyword of search entry &quot;tiling-simple#simpleAlgorithm&quot;</extracomment>
         <translation>spirala</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="288"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="312"/>
         <source>stack</source>
         <extracomment>control module metadata: a search keyword of page &quot;tiling-algorithm&quot;; a search keyword of search entry &quot;tiling-behavior#alwaysReinsertOnDrag&quot;; a search keyword of search entry &quot;tiling-behavior#holdToReinsert&quot;</extracomment>
         <translation>stos</translation>
@@ -676,19 +676,19 @@
         <translation>przewijanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="290"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="314"/>
         <source>column</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-simple&quot;; a search keyword of page &quot;scrolling-templates&quot;; a search keyword of page &quot;scrolling-columns&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthKind&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnDisplay&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorPlaceWithinColumn&quot;; a search keyword of search entry &quot;scrolling-window#scrollingNewWindowPlacement&quot;; a search keyword of search entry &quot;scrolling-window#scrollingSmartGaps&quot;; a search keyword of search entry &quot;scrolling-window#scrollingRestoreStripsOnLogin&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthKind&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingNewWindowPlacement&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingSmartGaps&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRestoreStripsOnLogin&quot;; a search keyword of search entry &quot;scrolling-simple#centerFocusedColumn&quot;; a search keyword of search entry &quot;scrolling-simple#alwaysCenterSingleColumn&quot;; a search keyword of search entry &quot;animations-motion#scrolling.view&quot;</extracomment>
         <translation>kolumna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="292"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="316"/>
         <source>strip</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-simple&quot;; a search keyword of page &quot;scrolling-templates&quot;; a search keyword of page &quot;scrolling-window&quot;; a search keyword of page &quot;scrolling-zoneselector&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorEnabled&quot;; a search keyword of search entry &quot;scrolling-window#scrollingAlwaysReinsertOnDrag&quot;; a search keyword of search entry &quot;scrolling-window#scrollingHoldToReinsert&quot;; a search keyword of search entry &quot;scrolling-window#scrollingSmartGaps&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorEnabled&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingSmartGaps&quot;; a search keyword of search entry &quot;scrolling-simple#stripAxis&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;animations-motion#scrolling.view&quot;</extracomment>
         <translation>pas</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="294"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="318"/>
         <source>Templates</source>
         <extracomment>control module metadata: name of page &quot;scrolling-templates&quot;</extracomment>
         <translation type="unfinished">Szablony</translation>
@@ -700,187 +700,187 @@
         <translation>szablon</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="296"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="320"/>
         <source>width</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-templates&quot;; a search keyword of page &quot;scrolling-columns&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthKind&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthProportion&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthFixed&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthPresetIndex&quot;; a search keyword of search entry &quot;scrolling-columns#presetColumnWidths&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorWidth&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderWidth&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthKind&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthProportion&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthFixed&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthPresetIndex&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingColumnWidthStep&quot;</extracomment>
         <translation>szerokość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="298"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="322"/>
         <source>Columns</source>
         <extracomment>control module metadata: name of page &quot;scrolling-columns&quot;</extracomment>
         <translation>Kolumny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="300"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="324"/>
         <source>tab</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-columns&quot;; a search keyword of page &quot;scrolling-tabs&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorEnabled&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorHideWhenSingleTab&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorStyle&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorPosition&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorPlaceWithinColumn&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorGap&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorWidth&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorLength&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorGapsBetweenTabs&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFullyRounded&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorCornerRadius&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorActiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorInactiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorUrgentColor&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorEnabled&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorStyle&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorPosition&quot;; a search keyword of search entry &quot;animations-motion#scrolling.tabSwitch&quot;</extracomment>
         <translation>karta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="302"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="326"/>
         <source>Tabs</source>
         <extracomment>control module metadata: name of page &quot;scrolling-tabs&quot;; title of search entry &quot;scrolling-simple#simpleTabs&quot;</extracomment>
         <translation>Karty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="304"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="328"/>
         <source>indicator</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-tabs&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorEnabled&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorOpacity&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorEnabled&quot;</extracomment>
         <translation>wskaźnik</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="306"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="330"/>
         <source>color</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-tabs&quot;; a search keyword of page &quot;window-appearance&quot;; a search keyword of page &quot;overlays-appearance&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorActiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorInactiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorUrgentColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;</extracomment>
         <translation>kolor</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="308"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="332"/>
         <source>urgent</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-tabs&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorUrgentColor&quot;</extracomment>
         <translation>pilny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="310"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="334"/>
         <source>focus</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-window&quot;; a search keyword of page &quot;animations-transitions&quot;; a search keyword of search entry &quot;window-appearance#decorationAnimateFocusedOnly&quot;; a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowFollowWindow&quot;; a search keyword of search entry &quot;snapping-window-behavior#focusNewWindows&quot;; a search keyword of search entry &quot;snapping-window-behavior#focusFollowsMouse&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusNewWindows&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouse&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;tiling-behavior#overflowFollowWindow&quot;; a search keyword of search entry &quot;tiling-behavior#focusNewWindows&quot;; a search keyword of search entry &quot;tiling-behavior#focusFollowsMouse&quot;; a search keyword of search entry &quot;scrolling-simple#centerFocusedColumn&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusNewWindows&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusFollowsMouse&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowFollowWindow&quot;; a search keyword of search entry &quot;snapping-simple#focusNewWindows&quot;; a search keyword of search entry &quot;snapping-simple#focusFollowsMouse&quot;; a search keyword of search entry &quot;tiling-simple#overflowFollowWindow&quot;; a search keyword of search entry &quot;tiling-simple#focusNewWindows&quot;; a search keyword of search entry &quot;tiling-simple#focusFollowsMouse&quot;; a search keyword of search entry &quot;animations-transitions#window.appearance.focus&quot;</extracomment>
         <translation>aktywacja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="312"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="336"/>
         <source>center</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-window&quot;; a search keyword of search entry &quot;tiling-algorithm#masterRatio&quot;; a search keyword of search entry &quot;tiling-algorithm#masterCount&quot;; a search keyword of search entry &quot;tiling-simple#simpleMasterRatio&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingCenterShortColumns&quot;; a search keyword of search entry &quot;scrolling-simple#centerFocusedColumn&quot;; a search keyword of search entry &quot;scrolling-simple#alwaysCenterSingleColumn&quot;</extracomment>
         <translation>środek</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="314"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="338"/>
         <source>wheel</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-window&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingViewScrollStep&quot;; a search keyword of search entry &quot;scrolling-simple#wheelFocusEnabled&quot;; a search keyword of search entry &quot;scrolling-simple#wheelFocusTriggers&quot;; a search keyword of search entry &quot;scrolling-simple#wheelViewTriggers&quot;; a search keyword of search entry &quot;scrolling-simple#wheelFocusInverted&quot;</extracomment>
         <translation>kółko</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="316"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="340"/>
         <source>insert</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-window&quot;; a search keyword of search entry &quot;scrolling-window#scrollingAlwaysReinsertOnDrag&quot;; a search keyword of search entry &quot;scrolling-window#scrollingNewWindowPlacement&quot;; a search keyword of search entry &quot;tiling-behavior#alwaysReinsertOnDrag&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingNewWindowPlacement&quot;; a search keyword of search entry &quot;tiling-simple#newWindowPlacement&quot;</extracomment>
         <translation>wstaw</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="318"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="342"/>
         <source>Strip Selector</source>
         <extracomment>control module metadata: name of page &quot;scrolling-zoneselector&quot;</extracomment>
         <translation type="unfinished">Wybór pasa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="320"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="344"/>
         <source>selector</source>
         <extracomment>control module metadata: a search keyword of page &quot;scrolling-zoneselector&quot;</extracomment>
         <translation>wybór</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="322"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="346"/>
         <source>animation</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-simple&quot;; a search keyword of page &quot;animations-general&quot;; a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;shaders#frameRate&quot;; a search keyword of search entry &quot;overlays-appearance#flashOnLayoutSwitch&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;animations-simple&quot;; a search keyword of page &quot;animations-general&quot;; a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;shaders#frameRate&quot;; a search keyword of search entry &quot;overlays-appearance#flashOnLayoutSwitch&quot;; a search keyword of search entry &quot;library#effectPacks&quot;</extracomment>
         <translation>animacja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="324"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="348"/>
         <source>motion</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-simple&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;animations-motionsets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;animations-simple&quot;; a search keyword of page &quot;animations-motion&quot;</extracomment>
         <translation>ruch</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="326"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="162"/>
         <source>easing</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-simple&quot;; a search keyword of page &quot;animations-general&quot;; a search keyword of page &quot;animations-presets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;; a search keyword of page &quot;animations-simple&quot;; a search keyword of page &quot;animations-general&quot;; a search keyword of search entry &quot;library#curves&quot;</extracomment>
         <translation>wygładzanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="328"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="350"/>
         <source>duration</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-simple&quot;; a search keyword of page &quot;animations-general&quot;</extracomment>
         <translation>czas trwania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="330"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="158"/>
         <source>effect</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-simple&quot;; a search keyword of page &quot;animations-shaders&quot;; a search keyword of page &quot;overlays-shaders&quot;; a search keyword of search entry &quot;animations-simple#window.appearance.open&quot;; a search keyword of search entry &quot;animations-simple#window.appearance.minimize&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;; a search keyword of page &quot;animations-simple&quot;; a search keyword of search entry &quot;animations-simple#window.appearance.open&quot;; a search keyword of search entry &quot;animations-simple#window.appearance.minimize&quot;</extracomment>
         <translation>efekt</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="332"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="160"/>
         <source>curve</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-general&quot;; a search keyword of page &quot;animations-presets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;; a search keyword of page &quot;animations-general&quot;; a search keyword of search entry &quot;library#curves&quot;; a search keyword of search entry &quot;library#springs&quot;</extracomment>
         <translation>krzywa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="334"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="164"/>
         <source>spring</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-general&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;; a search keyword of page &quot;animations-general&quot;; a search keyword of search entry &quot;library#springs&quot;</extracomment>
         <translation>sprężyna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="336"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="352"/>
         <source>speed</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-general&quot;; a search keyword of search entry &quot;gestures#gesturesPanSensitivity&quot;</extracomment>
         <translation>prędkość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="338"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="354"/>
         <source>Transitions</source>
         <extracomment>control module metadata: name of page &quot;animations-transitions&quot;</extracomment>
         <translation type="unfinished">Przejścia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="374"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="390"/>
         <source>Motion</source>
         <extracomment>control module metadata: name of page &quot;animations-motion&quot;</extracomment>
         <translation type="unfinished">Ruch</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="438"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="442"/>
         <source>Windows</source>
         <extracomment>control module metadata: name of page &quot;decorations-windows&quot;</extracomment>
         <translation>Okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="344"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="360"/>
         <source>appearance</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;window-appearance&quot;; a search keyword of page &quot;decorations-windows&quot;</extracomment>
         <translation>wygląd</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="346"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="362"/>
         <source>open</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of search entry &quot;scrolling-window#scrollingNewWindowPlacement&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusNewWindows&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusNewWindows&quot;; a search keyword of search entry &quot;animations-simple#window.appearance.open&quot;; a search keyword of search entry &quot;animations-transitions#window.appearance.open&quot;</extracomment>
         <translation>otwórz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="348"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="364"/>
         <source>close</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of search entry &quot;animations-simple#window.appearance.open&quot;; a search keyword of search entry &quot;animations-transitions#window.appearance.close&quot;</extracomment>
         <translation>zamknij</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="350"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="366"/>
         <source>minimize</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of search entry &quot;animations-simple#window.appearance.minimize&quot;; a search keyword of search entry &quot;animations-transitions#window.appearance.minimize&quot;</extracomment>
         <translation>minimalizuj</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="442"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="446"/>
         <source>OSDs</source>
         <extracomment>control module metadata: name of page &quot;decorations-osds&quot;</extracomment>
         <translation>OSD</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="352"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="368"/>
         <source>notification</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of search entry &quot;general#showOsd&quot;; a search keyword of search entry &quot;general#osdOnLayoutSwitch&quot;; a search keyword of search entry &quot;general#osdOnDesktopSwitch&quot;; a search keyword of search entry &quot;general#navigationOsd&quot;</extracomment>
         <translation>powiadomienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="354"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="370"/>
         <source>on-screen display</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;decorations-osds&quot;; a search keyword of search entry &quot;animations-simple#excludeNotificationsAndOsds&quot;; a search keyword of search entry &quot;animations-general#excludeNotificationsAndOsds&quot;; a search keyword of search entry &quot;animations-transitions#osd.show&quot;; a search keyword of search entry &quot;animations-transitions#osd.pop&quot;; a search keyword of search entry &quot;animations-transitions#osd.hide&quot;</extracomment>
         <translation>wyświetlacz ekranowy</translation>
@@ -892,19 +892,19 @@
         <translation type="unfinished">Nakładki</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="356"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="372"/>
         <source>desktop</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowFollowWindow&quot;; a search keyword of search entry &quot;tiling-behavior#overflowFollowWindow&quot;; a search keyword of search entry &quot;animations-simple#desktop.switch&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowFollowWindow&quot;; a search keyword of search entry &quot;tiling-simple#overflowFollowWindow&quot;; a search keyword of search entry &quot;animations-transitions#desktop.switch&quot;</extracomment>
         <translation>pulpit</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="358"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="374"/>
         <source>peek</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of search entry &quot;animations-transitions#desktop.peek&quot;</extracomment>
         <translation>podejrzyj</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="360"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="376"/>
         <source>show desktop</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of search entry &quot;animations-transitions#desktop.peek&quot;</extracomment>
         <translation>pokaż pulpit</translation>
@@ -912,473 +912,467 @@
     <message>
         <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="134"/>
         <source>shader</source>
-        <extracomment>control module metadata: a search keyword of page &quot;shaders&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;animations-shaders&quot;; a search keyword of page &quot;decorations-shaders&quot;; a search keyword of page &quot;overlays-assignments&quot;; a search keyword of page &quot;overlays-shaders&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;shaders&quot;; a search keyword of page &quot;library&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;overlays-assignments&quot;; a search keyword of search entry &quot;library#effectPacks&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;; a search keyword of search entry &quot;library#overlayPacks&quot;</extracomment>
         <translation>shader</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="390"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="406"/>
         <source>blur</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;window-appearance&quot;; a search keyword of page &quot;decorations-shaders&quot;; a search keyword of search entry &quot;window-appearance#decorationBlurQuality&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;window-appearance&quot;; a search keyword of search entry &quot;window-appearance#decorationBlurQuality&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;</extracomment>
         <translation>rozmycie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="392"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="408"/>
         <source>motion blur</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;</extracomment>
         <translation>rozmycie ruchu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="376"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="392"/>
         <source>movement</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;</extracomment>
         <translation>ruch</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="378"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="394"/>
         <source>place</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;</extracomment>
         <translation>umieszczanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="380"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="396"/>
         <source>maximize</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;workspaces#workspacesMaximizedOwnWorkspace&quot;; a search keyword of search entry &quot;animations-motion#window.movement.placeIn&quot;</extracomment>
         <translation>maksymalizuj</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="382"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="398"/>
         <source>dragging</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;animations-motion#window.movement.move&quot;</extracomment>
         <translation>przeciąganie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="384"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="400"/>
         <source>move</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;tiling-behavior#overflowBehavior&quot;; a search keyword of search entry &quot;animations-simple#window.movement.move&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;tiling-simple#overflowBehavior&quot;</extracomment>
         <translation>przenieś</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="386"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="402"/>
         <source>wobble</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;animations-motion#window.movement.move&quot;</extracomment>
         <translation>drganie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="388"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="404"/>
         <source>physics</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;</extracomment>
         <translation>fizyka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="394"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="410"/>
         <source>side panel</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;animations-motion#panel.slideIn&quot;; a search keyword of search entry &quot;animations-motion#panel.slideOut&quot;; a search keyword of search entry &quot;animations-motion#panel.fadeIn&quot;; a search keyword of search entry &quot;animations-motion#panel.fadeOut&quot;</extracomment>
         <translation>panel boczny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="364"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="380"/>
         <source>panel</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;decorations-shell&quot;</extracomment>
         <translation>panel</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="396"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="412"/>
         <source>drawer</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;animations-motion#panel.slideIn&quot;; a search keyword of search entry &quot;animations-motion#panel.slideOut&quot;; a search keyword of search entry &quot;animations-motion#panel.fadeIn&quot;; a search keyword of search entry &quot;animations-motion#panel.fadeOut&quot;</extracomment>
         <translation>szuflada</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="402"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="418"/>
         <source>widget</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;decorations-shell&quot;; a search keyword of search entry &quot;animations-motion#widget.hover&quot;; a search keyword of search entry &quot;animations-motion#widget.press&quot;; a search keyword of search entry &quot;animations-motion#widget.toggleOn&quot;; a search keyword of search entry &quot;animations-motion#widget.toggleOff&quot;; a search keyword of search entry &quot;animations-motion#widget.badgeShow&quot;; a search keyword of search entry &quot;animations-motion#widget.badgeHide&quot;; a search keyword of search entry &quot;animations-motion#widget.badgePulse&quot;; a search keyword of search entry &quot;animations-motion#widget.tint&quot;; a search keyword of search entry &quot;animations-motion#widget.dim&quot;; a search keyword of search entry &quot;animations-motion#widget.fadeIn&quot;; a search keyword of search entry &quot;animations-motion#widget.fadeOut&quot;; a search keyword of search entry &quot;animations-motion#widget.reorder&quot;; a search keyword of search entry &quot;animations-motion#widget.accordionExpand&quot;; a search keyword of search entry &quot;animations-motion#widget.accordionCollapse&quot;; a search keyword of search entry &quot;animations-motion#widget.progress&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.pop&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.border&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneOverlayFlash&quot;</extracomment>
         <translation>widżet</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="408"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="424"/>
         <source>layout editor</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;animations-motion#editor.snapIn&quot;; a search keyword of search entry &quot;animations-motion#editor.snapOut&quot;; a search keyword of search entry &quot;animations-motion#editor.snapResize&quot;</extracomment>
         <translation>edytor układów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="410"/>
-        <source>Presets</source>
-        <extracomment>control module metadata: name of page &quot;animations-presets&quot;</extracomment>
-        <translation>Nastawy</translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="412"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1330"/>
         <source>Sets</source>
-        <extracomment>control module metadata: name of page &quot;animations-motionsets&quot;; name of page &quot;decorations-sets&quot;; name of page &quot;overlays-sets&quot;</extracomment>
+        <extracomment>control module metadata: title of search entry &quot;library#sets&quot;</extracomment>
         <translation type="unfinished">Zestawy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="414"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="166"/>
         <source>set</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-motionsets&quot;; a search keyword of page &quot;decorations-sets&quot;; a search keyword of page &quot;overlays-sets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;; a search keyword of search entry &quot;library#saveSet&quot;; a search keyword of search entry &quot;library#importSet&quot;</extracomment>
         <translation>zestaw</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="416"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="168"/>
         <source>motion set</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-motionsets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;</extracomment>
         <translation>zestaw ruchu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="418"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="174"/>
         <source>bundle</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-motionsets&quot;; a search keyword of page &quot;decorations-sets&quot;; a search keyword of page &quot;overlays-sets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;; a search keyword of search entry &quot;library#sets&quot;</extracomment>
         <translation>pakiet</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="420"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="176"/>
         <source>share</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-motionsets&quot;; a search keyword of page &quot;decorations-sets&quot;; a search keyword of page &quot;overlays-sets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;; a search keyword of search entry &quot;library#sets&quot;; a search keyword of search entry &quot;library#importSet&quot;</extracomment>
         <translation>udostępnianie</translation>
     </message>
     <message>
         <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="132"/>
         <source>Shaders</source>
-        <extracomment>control module metadata: name of page &quot;shaders&quot;; name of page &quot;animations-shaders&quot;; name of page &quot;decorations-shaders&quot;; name of page &quot;overlays-shaders&quot;</extracomment>
+        <extracomment>control module metadata: name of page &quot;shaders&quot;</extracomment>
         <translation type="unfinished">Shadery</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="422"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="426"/>
         <source>border</source>
-        <extracomment>control module metadata: a search keyword of page &quot;window-appearance&quot;; a search keyword of page &quot;decorations-windows&quot;; a search keyword of page &quot;decorations-shaders&quot;; a search keyword of page &quot;overlays-appearance&quot;; a search keyword of search entry &quot;overlays-appearance#borderRadius&quot;; a search keyword of search entry &quot;window-appearance#cornerRadius&quot;; a search keyword of search entry &quot;window-appearance#borderScope&quot;; a search keyword of search entry &quot;window-appearance#excludeTransient&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderWidth&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.border&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;window-appearance&quot;; a search keyword of page &quot;decorations-windows&quot;; a search keyword of page &quot;overlays-appearance&quot;; a search keyword of search entry &quot;overlays-appearance#borderRadius&quot;; a search keyword of search entry &quot;window-appearance#cornerRadius&quot;; a search keyword of search entry &quot;window-appearance#borderScope&quot;; a search keyword of search entry &quot;window-appearance#excludeTransient&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderWidth&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.border&quot;</extracomment>
         <translation>obramowanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="424"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="428"/>
         <source>title bar</source>
         <extracomment>control module metadata: a search keyword of page &quot;window-appearance&quot;</extracomment>
         <translation>pasek tytułu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="426"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="430"/>
         <source>decoration</source>
         <extracomment>control module metadata: a search keyword of page &quot;window-appearance&quot;; a search keyword of page &quot;decorations-windows&quot;; a search keyword of page &quot;decorations-osds&quot;; a search keyword of page &quot;decorations-popups&quot;; a search keyword of page &quot;decorations-shell&quot;; a search keyword of search entry &quot;window-appearance#hideTitleBars&quot;</extracomment>
         <translation>dekoracja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="428"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="432"/>
         <source>gaps</source>
         <extracomment>control module metadata: a search keyword of page &quot;window-appearance&quot;; a search keyword of search entry &quot;window-appearance#primaryGap&quot;; a search keyword of search entry &quot;window-appearance#outerGap&quot;; a search keyword of search entry &quot;window-appearance#perSideOuterGaps&quot;; a search keyword of search entry &quot;tiling-behavior#smartGaps&quot;; a search keyword of search entry &quot;tiling-behavior#respectMinimumSize&quot;; a search keyword of search entry &quot;tiling-simple#smartGaps&quot;</extracomment>
         <translation>odstępy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="430"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="434"/>
         <source>padding</source>
         <extracomment>control module metadata: a search keyword of page &quot;window-appearance&quot;; a search keyword of search entry &quot;window-appearance#primaryGap&quot;; a search keyword of search entry &quot;window-appearance#outerGap&quot;; a search keyword of search entry &quot;window-appearance#perSideOuterGaps&quot;</extracomment>
         <translation>wypełnienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="432"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="436"/>
         <source>margin</source>
         <extracomment>control module metadata: a search keyword of page &quot;window-appearance&quot;; a search keyword of search entry &quot;window-appearance#primaryGap&quot;; a search keyword of search entry &quot;window-appearance#outerGap&quot;; a search keyword of search entry &quot;window-appearance#perSideOuterGaps&quot;</extracomment>
         <translation>margines</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="434"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="438"/>
         <source>performance</source>
         <extracomment>control module metadata: a search keyword of page &quot;window-appearance&quot;; a search keyword of search entry &quot;window-appearance#decorationAnimateFocusedOnly&quot;; a search keyword of search entry &quot;window-appearance#decorationSuppressWhileFullscreen&quot;; a search keyword of search entry &quot;window-appearance#decorationPauseWhenIdle&quot;; a search keyword of search entry &quot;window-appearance#decorationBlurQuality&quot;</extracomment>
         <translation>wydajność</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="436"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="440"/>
         <source>Surfaces</source>
         <extracomment>control module metadata: name of page &quot;decorations-surfaces&quot;</extracomment>
         <translation type="unfinished">Powierzchnie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="440"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="444"/>
         <source>surface</source>
-        <extracomment>control module metadata: a search keyword of page &quot;decorations-windows&quot;; a search keyword of page &quot;decorations-shaders&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;decorations-windows&quot;</extracomment>
         <translation>powierzchnia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="444"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="448"/>
         <source>Popups</source>
         <extracomment>control module metadata: name of page &quot;decorations-popups&quot;</extracomment>
         <translation>Okna wyskakujące</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="446"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="450"/>
         <source>tooltip</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-popups&quot;</extracomment>
         <translation>podpowiedź</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="456"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="460"/>
         <source>Pointer</source>
         <extracomment>control module metadata: name of page &quot;decorations-pointer&quot;</extracomment>
         <translation>Wskaźnik</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="406"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="422"/>
         <source>pointer</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;decorations-pointer&quot;; a search keyword of page &quot;decorations-shaders&quot;; a search keyword of search entry &quot;window-appearance#decorationSuppressWhileFullscreen&quot;; a search keyword of search entry &quot;snapping-window-behavior#focusFollowsMouse&quot;; a search keyword of search entry &quot;tiling-behavior#focusFollowsMouse&quot;; a search keyword of search entry &quot;snapping-simple#focusFollowsMouse&quot;; a search keyword of search entry &quot;tiling-simple#focusFollowsMouse&quot;; a search keyword of search entry &quot;animations-motion#cursor.hover&quot;; a search keyword of search entry &quot;animations-motion#cursor.click&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;decorations-pointer&quot;; a search keyword of search entry &quot;window-appearance#decorationSuppressWhileFullscreen&quot;; a search keyword of search entry &quot;snapping-window-behavior#focusFollowsMouse&quot;; a search keyword of search entry &quot;tiling-behavior#focusFollowsMouse&quot;; a search keyword of search entry &quot;snapping-simple#focusFollowsMouse&quot;; a search keyword of search entry &quot;tiling-simple#focusFollowsMouse&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;; a search keyword of search entry &quot;animations-motion#cursor.hover&quot;; a search keyword of search entry &quot;animations-motion#cursor.click&quot;</extracomment>
         <translation>wskaźnik</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="404"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="420"/>
         <source>cursor</source>
-        <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;decorations-pointer&quot;; a search keyword of page &quot;decorations-shaders&quot;; a search keyword of search entry &quot;animations-motion#cursor.hover&quot;; a search keyword of search entry &quot;animations-motion#cursor.click&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of page &quot;decorations-pointer&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;; a search keyword of search entry &quot;animations-motion#cursor.hover&quot;; a search keyword of search entry &quot;animations-motion#cursor.click&quot;</extracomment>
         <translation>kursor</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="458"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="462"/>
         <source>mouse</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-pointer&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouse&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusFollowsMouse&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;scrolling-simple#wheelFocusEnabled&quot;</extracomment>
         <translation>mysz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="460"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="464"/>
         <source>trail</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-pointer&quot;</extracomment>
         <translation>ślad</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="462"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="466"/>
         <source>click</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-pointer&quot;; a search keyword of search entry &quot;animations-motion#cursor.click&quot;</extracomment>
         <translation>kliknięcie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="464"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="468"/>
         <source>ripple</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-pointer&quot;</extracomment>
         <translation>fala</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="466"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="470"/>
         <source>halo</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-pointer&quot;</extracomment>
         <translation>poświata</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="468"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="472"/>
         <source>glow</source>
-        <extracomment>control module metadata: a search keyword of page &quot;decorations-pointer&quot;; a search keyword of page &quot;decorations-shaders&quot;; a search keyword of page &quot;overlays-shaders&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;decorations-pointer&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;; a search keyword of search entry &quot;library#overlayPacks&quot;</extracomment>
         <translation>poświata</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="470"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="474"/>
         <source>sparks</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-pointer&quot;</extracomment>
         <translation>iskry</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="472"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="170"/>
         <source>decoration set</source>
-        <extracomment>control module metadata: a search keyword of page &quot;decorations-sets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;</extracomment>
         <translation>zestaw dekoracji</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="474"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="154"/>
         <source>pack</source>
-        <extracomment>control module metadata: a search keyword of page &quot;decorations-sets&quot;; a search keyword of page &quot;decorations-shaders&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;</extracomment>
         <translation>paczka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="476"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="828"/>
         <source>glass</source>
-        <extracomment>control module metadata: a search keyword of page &quot;decorations-shaders&quot;; a search keyword of search entry &quot;window-appearance#decorationBlurQuality&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationBlurQuality&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;</extracomment>
         <translation>szkło</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="480"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="478"/>
         <source>colour</source>
         <extracomment>control module metadata: a search keyword of page &quot;overlays-appearance&quot;; a search keyword of search entry &quot;overlays-appearance#highlightColor&quot;; a search keyword of search entry &quot;overlays-appearance#inactiveColor&quot;; a search keyword of search entry &quot;overlays-appearance#borderColor&quot;; a search keyword of search entry &quot;overlays-appearance#labelColor&quot;; a search keyword of search entry &quot;window-appearance#activeBorderColor&quot;; a search keyword of search entry &quot;window-appearance#inactiveBorderColor&quot;; a search keyword of search entry &quot;window-appearance#tintStrength&quot;; a search keyword of search entry &quot;window-appearance#tintColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorActiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorInactiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorUrgentColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;</extracomment>
         <translation>kolor</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="482"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="480"/>
         <source>transparency</source>
         <extracomment>control module metadata: a search keyword of page &quot;overlays-appearance&quot;; a search keyword of search entry &quot;overlays-appearance#activeOpacity&quot;; a search keyword of search entry &quot;overlays-appearance#inactiveOpacity&quot;; a search keyword of search entry &quot;window-appearance#opacityTintScope&quot;; a search keyword of search entry &quot;window-appearance#windowOpacity&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorOpacity&quot;; a search keyword of search entry &quot;editor#editorBackgroundOpacity&quot;</extracomment>
         <translation>przezroczystość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="484"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="482"/>
         <source>theme</source>
         <extracomment>control module metadata: a search keyword of page &quot;overlays-appearance&quot;; a search keyword of search entry &quot;overlays-appearance#highlightColor&quot;; a search keyword of search entry &quot;overlays-appearance#inactiveColor&quot;; a search keyword of search entry &quot;overlays-appearance#borderColor&quot;; a search keyword of search entry &quot;overlays-appearance#labelColor&quot;; a search keyword of search entry &quot;window-appearance#activeBorderColor&quot;; a search keyword of search entry &quot;window-appearance#inactiveBorderColor&quot;; a search keyword of search entry &quot;window-appearance#tintColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorActiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorInactiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorUrgentColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;</extracomment>
         <translation>motyw</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="486"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="484"/>
         <source>assign</source>
         <extracomment>control module metadata: a search keyword of page &quot;overlays-assignments&quot;; a search keyword of search entry &quot;general#suppressDefaultLayoutAssignment&quot;</extracomment>
         <translation>przypisz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="488"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="486"/>
         <source>default</source>
         <extracomment>control module metadata: a search keyword of page &quot;overlays-assignments&quot;; a search keyword of search entry &quot;general#suppressDefaultLayoutAssignment&quot;</extracomment>
         <translation>domyślne</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="490"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="488"/>
         <source>override</source>
         <extracomment>control module metadata: a search keyword of page &quot;overlays-assignments&quot;; a search keyword of search entry &quot;editor#editorSnapOverrideModifier&quot;</extracomment>
         <translation>zastąpienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="492"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="172"/>
         <source>overlay set</source>
-        <extracomment>control module metadata: a search keyword of page &quot;overlays-sets&quot;</extracomment>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;</extracomment>
         <translation>zestaw nakładki</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="500"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="496"/>
         <source>Workspace hint</source>
         <extracomment>control module metadata: title of search entry &quot;workspaces#workspacesSnapBackOsdHint&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="502"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="498"/>
         <source>hint</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesSnapBackOsdHint&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="504"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="500"/>
         <source>snap back</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesSnapBackOsdHint&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="506"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="502"/>
         <source>another monitor</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesSnapBackOsdHint&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="508"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="504"/>
         <source>Fullscreen windows get their own workspace</source>
         <extracomment>control module metadata: title of search entry &quot;workspaces#workspacesFullscreenOwnWorkspace&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="510"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="506"/>
         <source>fullscreen</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesFullscreenOwnWorkspace&quot;; a search keyword of search entry &quot;window-appearance#decorationSuppressWhileFullscreen&quot;</extracomment>
         <translation>pełny ekran</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="512"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="508"/>
         <source>game</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesFullscreenOwnWorkspace&quot;; a search keyword of search entry &quot;workspaces#workspacesBorderlessOwnWorkspace&quot;; a search keyword of search entry &quot;window-appearance#decorationSuppressWhileFullscreen&quot;</extracomment>
         <translation>gra</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="514"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="510"/>
         <source>own workspace</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesFullscreenOwnWorkspace&quot;; a search keyword of search entry &quot;workspaces#workspacesBorderlessOwnWorkspace&quot;; a search keyword of search entry &quot;workspaces#workspacesMaximizedOwnWorkspace&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="516"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="512"/>
         <source>temporary workspace</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesFullscreenOwnWorkspace&quot;; a search keyword of search entry &quot;workspaces#workspacesMaximizedOwnWorkspace&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="518"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="514"/>
         <source>Borderless windows get their own workspace</source>
         <extracomment>control module metadata: title of search entry &quot;workspaces#workspacesBorderlessOwnWorkspace&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="520"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="516"/>
         <source>borderless</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesBorderlessOwnWorkspace&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="522"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="518"/>
         <source>covers the screen</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;workspaces#workspacesBorderlessOwnWorkspace&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="524"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="520"/>
         <source>Maximized windows get their own workspace</source>
         <extracomment>control module metadata: title of search entry &quot;workspaces#workspacesMaximizedOwnWorkspace&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="526"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="522"/>
         <source>Add named workspace</source>
         <extracomment>control module metadata: title of search entry &quot;workspaces#workspacesNamedAdd&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="528"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="524"/>
         <source>Named workspaces</source>
         <extracomment>control module metadata: title of search entry &quot;workspaces#workspacesNamedList&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="554"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="550"/>
         <source>User layouts</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-layouts#manageLayouts&quot;</extracomment>
         <translation>Układy użytkownika</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="556"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="552"/>
         <source>User algorithms</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-library#manageLayouts&quot;</extracomment>
         <translation>Algorytmy użytkownika</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="558"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="554"/>
         <source>User templates</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-templates#manageLayouts&quot;</extracomment>
         <translation>Szablony użytkownika</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="560"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="556"/>
         <source>On-Screen Display</source>
         <extracomment>control module metadata: title of search entry &quot;general#onScreenDisplay&quot;</extracomment>
         <translation>Komunikat na ekranie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="564"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="560"/>
         <source>Layout switch OSD</source>
         <extracomment>control module metadata: title of search entry &quot;general#osdOnLayoutSwitch&quot;</extracomment>
         <translation>OSD przełączania układu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="566"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="562"/>
         <source>Desktop switch OSD</source>
         <extracomment>control module metadata: title of search entry &quot;general#osdOnDesktopSwitch&quot;</extracomment>
         <translation>OSD przełączania pulpitu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="568"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="564"/>
         <source>Keyboard navigation OSD</source>
         <extracomment>control module metadata: title of search entry &quot;general#navigationOsd&quot;</extracomment>
         <translation>OSD nawigacji klawiaturą</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="570"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="566"/>
         <source>Overlay style</source>
         <extracomment>control module metadata: title of search entry &quot;general#overlayDisplayMode&quot;</extracomment>
         <translation>Styl nakładki</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="572"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="568"/>
         <source>preview</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#overlayDisplayMode&quot;</extracomment>
         <translation>podgląd</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="574"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="570"/>
         <source>thumbnail</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#overlayDisplayMode&quot;</extracomment>
         <translation>miniatura</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="578"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="574"/>
         <source>Frame rate</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#frameRate&quot;</extracomment>
         <translation>Liczba klatek na sekundę</translation>
@@ -1390,19 +1384,19 @@
         <translation>fps</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="580"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="576"/>
         <source>refresh</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#frameRate&quot;</extracomment>
         <translation>odświeżanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="582"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="578"/>
         <source>Audio spectrum</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioSpectrum&quot;; title of search entry &quot;shaders#audioSpectrumEnabled&quot;</extracomment>
         <translation>Widmo dźwięku</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="584"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="580"/>
         <source>music</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioSpectrumEnabled&quot;</extracomment>
         <translation>muzyka</translation>
@@ -1414,19 +1408,19 @@
         <translation>wizualizacja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="586"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="582"/>
         <source>sound</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioSpectrumEnabled&quot;</extracomment>
         <translation>dźwięk</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="588"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="584"/>
         <source>Spectrum bars</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#spectrumBars&quot;</extracomment>
         <translation>Słupki widma</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="590"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="586"/>
         <source>bands</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#spectrumBars&quot;</extracomment>
         <translation>pasma</translation>
@@ -1438,145 +1432,145 @@
         <translation>częstotliwość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="594"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="590"/>
         <source>Noise reduction</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioNoiseReduction&quot;</extracomment>
         <translation>Redukcja szumów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="596"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="592"/>
         <source>smoothing</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioNoiseReduction&quot;; a search keyword of search entry &quot;shaders#audioExtraSmoothing&quot;</extracomment>
         <translation>wygładzanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="598"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="594"/>
         <source>smooth</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioNoiseReduction&quot;; a search keyword of search entry &quot;shaders#audioExtraSmoothing&quot;; a search keyword of search entry &quot;shaders#audioMonstercat&quot;</extracomment>
         <translation>gładki</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="600"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="596"/>
         <source>Extra smoothing</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioExtraSmoothing&quot;</extracomment>
         <translation>Dodatkowe wygładzanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="602"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="598"/>
         <source>Automatic gain</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioAutosens&quot;</extracomment>
         <translation>Automatyczne wzmocnienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="604"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="600"/>
         <source>autosens</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioAutosens&quot;</extracomment>
         <translation>autoczułość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="540"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="536"/>
         <source>sensitivity</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;gestures#gesturesSwipeThreshold&quot;; a search keyword of search entry &quot;gestures#gesturesPanSensitivity&quot;; a search keyword of search entry &quot;shaders#audioAutosens&quot;</extracomment>
         <translation>czułość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="606"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="602"/>
         <source>gain</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioAutosens&quot;; a search keyword of search entry &quot;shaders#audioSensitivity&quot;</extracomment>
         <translation>wzmocnienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="608"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="604"/>
         <source>Sensitivity</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioSensitivity&quot;</extracomment>
         <translation>Czułość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="610"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="606"/>
         <source>Lowest frequency</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioLowerCutoff&quot;</extracomment>
         <translation>Najniższa częstotliwość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="612"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="608"/>
         <source>cutoff</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioLowerCutoff&quot;; a search keyword of search entry &quot;shaders#audioHigherCutoff&quot;</extracomment>
         <translation>odcięcie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="614"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="610"/>
         <source>bass</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioLowerCutoff&quot;</extracomment>
         <translation>bas</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="616"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="612"/>
         <source>Highest frequency</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioHigherCutoff&quot;</extracomment>
         <translation>Najwyższa częstotliwość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="618"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="614"/>
         <source>treble</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioHigherCutoff&quot;</extracomment>
         <translation>soprany</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="620"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="616"/>
         <source>Channels</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioChannelMode&quot;</extracomment>
         <translation>Kanały</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="622"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="618"/>
         <source>stereo</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioChannelMode&quot;</extracomment>
         <translation>stereo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="624"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="620"/>
         <source>mono</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioChannelMode&quot;</extracomment>
         <translation>mono</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="626"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="622"/>
         <source>Reverse bar order</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioReverse&quot;</extracomment>
         <translation>Odwróć kolejność słupków</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="628"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="624"/>
         <source>flip</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioReverse&quot;</extracomment>
         <translation>obróć</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="630"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="626"/>
         <source>mirror</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioReverse&quot;</extracomment>
         <translation>odbij</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="632"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="628"/>
         <source>Monstercat filter</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioMonstercat&quot;</extracomment>
         <translation>Filtr Monstercat</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="634"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="630"/>
         <source>filter</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioMonstercat&quot;; a search keyword of search entry &quot;shaders#audioWaves&quot;</extracomment>
         <translation>filtr</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="636"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="632"/>
         <source>Wave filter</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioWaves&quot;</extracomment>
         <translation>Filtr falowy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="638"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="634"/>
         <source>wave</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioWaves&quot;</extracomment>
         <translation>fala</translation>
@@ -1588,121 +1582,121 @@
         <translation>pipewire</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="644"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="640"/>
         <source>capture</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioInputSource&quot;</extracomment>
         <translation>przechwytywanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="640"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="636"/>
         <source>Audio source</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioInputSource&quot;</extracomment>
         <translation>Źródło dźwięku</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="642"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="638"/>
         <source>device</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;shaders#audioInputSource&quot;</extracomment>
         <translation>urządzenie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="646"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="642"/>
         <source>Layout assignment</source>
         <extracomment>control module metadata: title of search entry &quot;general#layoutAssignment&quot;</extracomment>
         <translation>Przypisanie układu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="648"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="644"/>
         <source>Don&apos;t assign a layout by default</source>
         <extracomment>control module metadata: title of search entry &quot;general#suppressDefaultLayoutAssignment&quot;</extracomment>
         <translation>Nie przypisuj układu domyślnie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="664"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="660"/>
         <source>Window filtering</source>
         <extracomment>control module metadata: title of search entry &quot;general#windowFiltering&quot;; title of search entry &quot;window-appearance#windowFiltering&quot;; title of search entry &quot;animations-simple#windowFiltering&quot;; title of search entry &quot;animations-general#windowFiltering&quot;</extracomment>
         <translation>Filtrowanie okien</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="666"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="662"/>
         <source>Minimum window width</source>
         <extracomment>control module metadata: title of search entry &quot;general#minimumWindowWidth&quot;; title of search entry &quot;window-appearance#minimumWindowWidth&quot;; title of search entry &quot;animations-simple#minimumWindowWidth&quot;; title of search entry &quot;animations-general#minimumWindowWidth&quot;</extracomment>
         <translation>Minimalna szerokość okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="542"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="538"/>
         <source>threshold</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;gestures#gesturesSwipeThreshold&quot;; a search keyword of search entry &quot;gestures#gesturesPinchThreshold&quot;; a search keyword of search entry &quot;general#minimumWindowWidth&quot;; a search keyword of search entry &quot;general#minimumWindowHeight&quot;; a search keyword of search entry &quot;window-appearance#minimumWindowWidth&quot;; a search keyword of search entry &quot;window-appearance#minimumWindowHeight&quot;; a search keyword of search entry &quot;animations-simple#minimumWindowWidth&quot;; a search keyword of search entry &quot;animations-simple#minimumWindowHeight&quot;; a search keyword of search entry &quot;animations-general#minimumWindowWidth&quot;; a search keyword of search entry &quot;animations-general#minimumWindowHeight&quot;</extracomment>
         <translation>próg</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="668"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="664"/>
         <source>narrow</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#minimumWindowWidth&quot;; a search keyword of search entry &quot;window-appearance#minimumWindowWidth&quot;; a search keyword of search entry &quot;animations-simple#minimumWindowWidth&quot;; a search keyword of search entry &quot;animations-general#minimumWindowWidth&quot;</extracomment>
         <translation>wąskie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="670"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="666"/>
         <source>size</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#minimumWindowWidth&quot;; a search keyword of search entry &quot;general#minimumWindowHeight&quot;; a search keyword of search entry &quot;overlays-appearance#borderWidth&quot;; a search keyword of search entry &quot;overlays-appearance#labelScale&quot;; a search keyword of search entry &quot;window-appearance#borderWidth&quot;; a search keyword of search entry &quot;window-appearance#minimumWindowWidth&quot;; a search keyword of search entry &quot;window-appearance#minimumWindowHeight&quot;; a search keyword of search entry &quot;snapping-window-behavior#restoreUnsnappedWindowsPosition&quot;; a search keyword of search entry &quot;tiling-algorithm#ratioStepSize&quot;; a search keyword of search entry &quot;scrolling-window#scrollingRespectMinimumSize&quot;; a search keyword of search entry &quot;scrolling-window#scrollingRestoreFloatedOnLogin&quot;; a search keyword of search entry &quot;tiling-behavior#restoreUntiledWindowsPosition&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRespectMinimumSize&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRestoreFloatedOnLogin&quot;; a search keyword of search entry &quot;snapping-simple#restoreSizeOnUnsnap&quot;; a search keyword of search entry &quot;snapping-simple#restoreUnsnappedWindowsPosition&quot;; a search keyword of search entry &quot;tiling-simple#restoreUntiledWindowsPosition&quot;; a search keyword of search entry &quot;animations-general#minimumWindowWidth&quot;; a search keyword of search entry &quot;animations-general#minimumWindowHeight&quot;</extracomment>
         <translation>rozmiar</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="672"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="668"/>
         <source>Minimum window height</source>
         <extracomment>control module metadata: title of search entry &quot;general#minimumWindowHeight&quot;; title of search entry &quot;window-appearance#minimumWindowHeight&quot;; title of search entry &quot;animations-simple#minimumWindowHeight&quot;; title of search entry &quot;animations-general#minimumWindowHeight&quot;</extracomment>
         <translation>Minimalna wysokość okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="674"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="670"/>
         <source>short</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#minimumWindowHeight&quot;; a search keyword of search entry &quot;window-appearance#minimumWindowHeight&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingCenterShortColumns&quot;; a search keyword of search entry &quot;animations-simple#minimumWindowHeight&quot;; a search keyword of search entry &quot;animations-general#minimumWindowHeight&quot;</extracomment>
         <translation>niskie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="676"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="672"/>
         <source>Reset</source>
         <extracomment>control module metadata: title of search entry &quot;compatibility#resetDefaults&quot;</extracomment>
         <translation>Wyzeruj</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="678"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="674"/>
         <source>reset to defaults</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;compatibility#resetDefaults&quot;</extracomment>
         <translation>przywróć domyślne</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="216"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="242"/>
         <source>defaults</source>
         <extracomment>control module metadata: a search keyword of page &quot;compatibility&quot;; a search keyword of search entry &quot;compatibility#resetDefaults&quot;; a search keyword of search entry &quot;editor#editorResetShortcuts&quot;</extracomment>
         <translation>domyślne</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="218"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="244"/>
         <source>restore</source>
         <extracomment>control module metadata: a search keyword of page &quot;compatibility&quot;; a search keyword of search entry &quot;compatibility#resetDefaults&quot;; a search keyword of search entry &quot;snapping-window-behavior#restoreWindowsToPreviousZone&quot;; a search keyword of search entry &quot;scrolling-window#scrollingRestoreStripsOnLogin&quot;; a search keyword of search entry &quot;scrolling-window#scrollingRestoreFloatedOnLogin&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRestoreStripsOnLogin&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRestoreFloatedOnLogin&quot;; a search keyword of search entry &quot;snapping-simple#restoreWindowsToPreviousZone&quot;; a search keyword of search entry &quot;snapping-simple#restoreUnsnappedWindowsPosition&quot;; a search keyword of search entry &quot;tiling-simple#restoreUntiledWindowsPosition&quot;; a search keyword of search entry &quot;editor#editorResetShortcuts&quot;</extracomment>
         <translation>przywróć</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="680"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="676"/>
         <source>Triggers</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-overlay-behavior#triggers&quot;; title of search entry &quot;tiling-behavior#triggers&quot;; title of search entry &quot;scrolling-window#scrollingTriggers&quot;</extracomment>
         <translation>Wyzwalacze</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1226"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1224"/>
         <source>Zone span</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-simple#zoneSpan&quot;</extracomment>
         <translation>Rozciąganie stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1154"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1152"/>
         <source>Snap Assist</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-simple#simpleSnapAssist&quot;</extracomment>
         <translation>Asystent przyciągania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="682"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="678"/>
         <source>Window handling</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#windowHandling&quot;; title of search entry &quot;tiling-behavior#windowHandling&quot;; title of search entry &quot;scrolling-window#scrollingWindowHandling&quot;; title of search entry &quot;scrolling-simple#scrollingWindowHandling&quot;; title of search entry &quot;snapping-simple#windowHandling&quot;; title of search entry &quot;tiling-simple#windowHandling&quot;</extracomment>
         <translation>Obsługa okien</translation>
@@ -1744,2773 +1738,2809 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="152"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="156"/>
+        <source>packs</source>
+        <extracomment>control module metadata: a search keyword of page &quot;library&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="178"/>
         <source>Shortcuts</source>
         <extracomment>control module metadata: name of page &quot;shortcuts&quot;</extracomment>
         <translation>Skróty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="164"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="190"/>
         <source>quick slot</source>
         <extracomment>control module metadata: a search keyword of page &quot;shortcuts&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="190"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="216"/>
         <source>Layout editor</source>
         <extracomment>control module metadata: name of page &quot;editor&quot;</extracomment>
         <translation>edytor układów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="208"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="234"/>
         <source>Compatibility</source>
         <extracomment>control module metadata: name of page &quot;compatibility&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="210"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="236"/>
         <source>compatibility</source>
         <extracomment>control module metadata: a search keyword of page &quot;compatibility&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="212"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="238"/>
         <source>configuration</source>
         <extracomment>control module metadata: a search keyword of page &quot;compatibility&quot;</extracomment>
         <translation>Konfiguracja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="220"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="246"/>
         <source>graphics</source>
         <extracomment>control module metadata: a search keyword of page &quot;compatibility&quot;</extracomment>
         <translation>grafika</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="222"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="248"/>
         <source>x11</source>
         <extracomment>control module metadata: a search keyword of page &quot;compatibility&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="224"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="250"/>
         <source>plugins</source>
         <extracomment>control module metadata: a search keyword of page &quot;compatibility&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="340"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="356"/>
         <source>transition</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="342"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="358"/>
         <source>transitions</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;</extracomment>
         <translation>Przejścia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="398"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="414"/>
         <source>control</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;; a search keyword of search entry &quot;animations-motion#widget.hover&quot;; a search keyword of search entry &quot;animations-motion#widget.press&quot;; a search keyword of search entry &quot;animations-motion#widget.toggleOn&quot;; a search keyword of search entry &quot;animations-motion#widget.toggleOff&quot;; a search keyword of search entry &quot;animations-motion#widget.badgeShow&quot;; a search keyword of search entry &quot;animations-motion#widget.badgeHide&quot;; a search keyword of search entry &quot;animations-motion#widget.badgePulse&quot;; a search keyword of search entry &quot;animations-motion#widget.tint&quot;; a search keyword of search entry &quot;animations-motion#widget.dim&quot;; a search keyword of search entry &quot;animations-motion#widget.fadeIn&quot;; a search keyword of search entry &quot;animations-motion#widget.fadeOut&quot;; a search keyword of search entry &quot;animations-motion#widget.reorder&quot;; a search keyword of search entry &quot;animations-motion#widget.accordionExpand&quot;; a search keyword of search entry &quot;animations-motion#widget.accordionCollapse&quot;; a search keyword of search entry &quot;animations-motion#widget.progress&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.pop&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.border&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneOverlayFlash&quot;; a search keyword of search entry &quot;animations-motion#cursor.hover&quot;; a search keyword of search entry &quot;animations-motion#cursor.click&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="400"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="416"/>
         <source>controls</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-motion&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="496"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="492"/>
         <source>Virtual screens</source>
         <extracomment>control module metadata: title of search entry &quot;screens#virtualScreens&quot;</extracomment>
         <translation>Wirtualne ekrany</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="576"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="572"/>
         <source>Shader effects</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#shaderEffects&quot;</extracomment>
         <translation>Efekty shaderów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="592"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="588"/>
         <source>Audio analysis</source>
         <extracomment>control module metadata: title of search entry &quot;shaders#audioAnalysis&quot;</extracomment>
         <translation>Analiza dźwięku</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="684"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="680"/>
         <source>Focus</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#focus&quot;; title of search entry &quot;tiling-behavior#focus&quot;; title of search entry &quot;snapping-simple#focus&quot;; title of search entry &quot;tiling-simple#focus&quot;</extracomment>
         <translation>Uaktywnienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="686"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="682"/>
         <source>Colors</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#colors&quot;; title of search entry &quot;scrolling-tabs#tabIndicatorColors&quot;</extracomment>
         <translation>Kolory</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="688"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="684"/>
         <source>Opacity</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#opacity&quot;; title of search entry &quot;window-appearance#windowOpacity&quot;</extracomment>
         <translation>Nieprzezroczystość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="690"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="686"/>
         <source>Border</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#border&quot;</extracomment>
         <translation>Obramowanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="692"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="688"/>
         <source>Zone labels</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#zoneLabels&quot;</extracomment>
         <translation>Etykiety stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="694"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="690"/>
         <source>Effects</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#effects&quot;</extracomment>
         <translation>Efekty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="696"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="692"/>
         <source>Highlight color</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#highlightColor&quot;</extracomment>
         <translation>Barwa podświetlenia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="698"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="694"/>
         <source>active</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#highlightColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorActiveColor&quot;</extracomment>
         <translation>aktywny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="700"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="696"/>
         <source>hover</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#highlightColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouse&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;animations-motion#cursor.hover&quot;</extracomment>
         <translation>najechanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="702"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="698"/>
         <source>scheme</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#highlightColor&quot;; a search keyword of search entry &quot;overlays-appearance#inactiveColor&quot;; a search keyword of search entry &quot;overlays-appearance#borderColor&quot;; a search keyword of search entry &quot;overlays-appearance#labelColor&quot;; a search keyword of search entry &quot;window-appearance#activeBorderColor&quot;; a search keyword of search entry &quot;window-appearance#inactiveBorderColor&quot;; a search keyword of search entry &quot;window-appearance#tintColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorActiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorInactiveColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorUrgentColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;</extracomment>
         <translation>zestaw kolorów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="704"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="700"/>
         <source>accent</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#highlightColor&quot;; a search keyword of search entry &quot;window-appearance#activeBorderColor&quot;; a search keyword of search entry &quot;window-appearance#inactiveBorderColor&quot;; a search keyword of search entry &quot;window-appearance#tintColor&quot;</extracomment>
         <translation>akcent</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="706"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="702"/>
         <source>Inactive color</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#inactiveColor&quot;</extracomment>
         <translation>Barwa nieaktywna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="708"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="704"/>
         <source>unfocused</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#inactiveColor&quot;; a search keyword of search entry &quot;window-appearance#inactiveBorderColor&quot;; a search keyword of search entry &quot;window-appearance#focusFadeDuration&quot;</extracomment>
         <translation>nieuaktywniony</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="710"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="706"/>
         <source>Border color</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#borderColor&quot;; title of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;</extracomment>
         <translation>Barwa obramowania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="712"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="708"/>
         <source>outline</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#borderColor&quot;; a search keyword of search entry &quot;window-appearance#activeBorderColor&quot;; a search keyword of search entry &quot;window-appearance#inactiveBorderColor&quot;</extracomment>
         <translation>kontur</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="714"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="710"/>
         <source>Active opacity</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#activeOpacity&quot;</extracomment>
         <translation>Nieprzezroczystość aktywnej</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="716"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="712"/>
         <source>alpha</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#activeOpacity&quot;; a search keyword of search entry &quot;overlays-appearance#inactiveOpacity&quot;</extracomment>
         <translation>alfa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="718"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="714"/>
         <source>Inactive opacity</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#inactiveOpacity&quot;</extracomment>
         <translation>Nieprzezroczystość nieaktywnej</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="720"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="716"/>
         <source>Border width</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#borderWidth&quot;; title of search entry &quot;window-appearance#borderWidth&quot;; title of search entry &quot;scrolling-window#scrollingDropIndicatorBorderWidth&quot;</extracomment>
         <translation>Szerokość obramowania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="722"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="718"/>
         <source>thickness</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#borderWidth&quot;; a search keyword of search entry &quot;window-appearance#borderWidth&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorWidth&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderWidth&quot;</extracomment>
         <translation>grubość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="724"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="720"/>
         <source>Corner radius</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#borderRadius&quot;; title of search entry &quot;window-appearance#cornerRadius&quot;; title of search entry &quot;scrolling-tabs#tabIndicatorCornerRadius&quot;; title of search entry &quot;scrolling-window#scrollingDropIndicatorBorderRadius&quot;</extracomment>
         <translation>Promień narożnika</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="726"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="722"/>
         <source>rounding</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#borderRadius&quot;; a search keyword of search entry &quot;window-appearance#cornerRadius&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderRadius&quot;</extracomment>
         <translation>zaokrąglanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="728"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="724"/>
         <source>Label color</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#labelColor&quot;</extracomment>
         <translation>Barwa etykiety</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="730"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="726"/>
         <source>text</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#labelColor&quot;; a search keyword of search entry &quot;overlays-appearance#labelScale&quot;</extracomment>
         <translation>tekst</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="732"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="728"/>
         <source>font</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#labelColor&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>czcionka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="734"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="730"/>
         <source>Font</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#font&quot;; title of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>Czcionka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="736"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="732"/>
         <source>typeface</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#font&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>krój pisma</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="738"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="734"/>
         <source>family</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#font&quot;</extracomment>
         <translation>rodzina</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="740"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="736"/>
         <source>style</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#font&quot;</extracomment>
         <translation>styl</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="742"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="738"/>
         <source>Label scale</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#labelScale&quot;</extracomment>
         <translation>Skala etykiety</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="744"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="740"/>
         <source>multiplier</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#labelScale&quot;</extracomment>
         <translation>mnożnik</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="746"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="742"/>
         <source>Zone numbers</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#zoneNumbers&quot;</extracomment>
         <translation>Numery stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="748"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="744"/>
         <source>index</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#zoneNumbers&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthPresetIndex&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightPresetIndex&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthPresetIndex&quot;</extracomment>
         <translation>indeks</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="750"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="746"/>
         <source>digit</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#zoneNumbers&quot;</extracomment>
         <translation>cyfra</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="752"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="748"/>
         <source>label</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#zoneNumbers&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>etykieta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="754"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="750"/>
         <source>Flash on layout switch</source>
         <extracomment>control module metadata: title of search entry &quot;overlays-appearance#flashOnLayoutSwitch&quot;</extracomment>
         <translation>Mignij przy przełączeniu układu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="756"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="752"/>
         <source>blink</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;overlays-appearance#flashOnLayoutSwitch&quot;</extracomment>
         <translation>miganie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="758"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="754"/>
         <source>Borders</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#borders&quot;</extracomment>
         <translation>Obramowania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="760"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="756"/>
         <source>Apply borders to</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#borderScope&quot;</extracomment>
         <translation>Zastosuj obramowania do</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="762"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="758"/>
         <source>scope</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#borderScope&quot;; a search keyword of search entry &quot;window-appearance#opacityTintScope&quot;; a search keyword of search entry &quot;window-appearance#hideTitleBarsScope&quot;</extracomment>
         <translation>zakres</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="764"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="760"/>
         <source>which windows</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#borderScope&quot;; a search keyword of search entry &quot;window-appearance#opacityTintScope&quot;; a search keyword of search entry &quot;window-appearance#hideTitleBarsScope&quot;</extracomment>
         <translation>które okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="766"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="762"/>
         <source>Active border color</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#activeBorderColor&quot;</extracomment>
         <translation>Barwa obramowania aktywnego okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="768"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="764"/>
         <source>focused</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#activeBorderColor&quot;</extracomment>
         <translation>aktywne</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="770"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="766"/>
         <source>Inactive border color</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#inactiveBorderColor&quot;</extracomment>
         <translation>Barwa obramowania nieaktywnego okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="772"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="768"/>
         <source>Opacity and tint</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#opacityTint&quot;</extracomment>
         <translation>Nieprzezroczystość i zabarwienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="774"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="770"/>
         <source>Apply opacity and tint to</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#opacityTintScope&quot;</extracomment>
         <translation>Zastosuj nieprzezroczystość i zabarwienie do</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="776"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="772"/>
         <source>translucent</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#windowOpacity&quot;</extracomment>
         <translation>półprzezroczysty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="778"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="774"/>
         <source>fade</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#windowOpacity&quot;; a search keyword of search entry &quot;window-appearance#focusFadeDuration&quot;</extracomment>
         <translation>zanikanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="780"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="776"/>
         <source>Tint strength</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#tintStrength&quot;</extracomment>
         <translation>Siła zabarwienia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="782"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="778"/>
         <source>wash</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#tintStrength&quot;; a search keyword of search entry &quot;window-appearance#tintColor&quot;</extracomment>
         <translation>przemycie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="784"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="780"/>
         <source>blend</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#tintStrength&quot;</extracomment>
         <translation>mieszanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="786"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="782"/>
         <source>Tint color</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#tintColor&quot;</extracomment>
         <translation>Barwa zabarwienia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="788"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="784"/>
         <source>Hide title bars</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#hideTitleBars&quot;</extracomment>
         <translation>Ukrywaj paski tytułu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="790"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="786"/>
         <source>titlebar</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#hideTitleBars&quot;; a search keyword of search entry &quot;window-appearance#hideTitleBarsScope&quot;</extracomment>
         <translation>pasek tytułu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="792"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="788"/>
         <source>header</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#hideTitleBars&quot;</extracomment>
         <translation>nagłówek</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="794"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="790"/>
         <source>Hide title bars on</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#hideTitleBarsScope&quot;</extracomment>
         <translation>Ukrywaj paski tytułu na</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="796"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="792"/>
         <source>Focus fade duration</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#focusFadeDuration&quot;</extracomment>
         <translation>Czas zanikania uaktywnienia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="798"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="794"/>
         <source>dim</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#focusFadeDuration&quot;</extracomment>
         <translation>przyciemnienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="800"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="796"/>
         <source>cross-fade</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#focusFadeDuration&quot;; a search keyword of search entry &quot;animations-motion#scrolling.tabSwitch&quot;</extracomment>
         <translation>przenikanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="802"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="798"/>
         <source>Performance</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#decorationPerformance&quot;</extracomment>
         <translation>Wydajność</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="804"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="800"/>
         <source>Animate only the active window</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#decorationAnimateFocusedOnly&quot;</extracomment>
         <translation>Animuj tylko aktywne okno</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="806"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="802"/>
         <source>power</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationAnimateFocusedOnly&quot;; a search keyword of search entry &quot;window-appearance#decorationSuppressWhileFullscreen&quot;; a search keyword of search entry &quot;window-appearance#decorationPauseWhenIdle&quot;; a search keyword of search entry &quot;window-appearance#decorationIdleTimeout&quot;</extracomment>
         <translation>moc</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="808"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="804"/>
         <source>battery</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationAnimateFocusedOnly&quot;; a search keyword of search entry &quot;window-appearance#decorationPauseWhenIdle&quot;; a search keyword of search entry &quot;window-appearance#decorationIdleTimeout&quot;</extracomment>
         <translation>bateria</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="810"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="806"/>
         <source>heat</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationAnimateFocusedOnly&quot;; a search keyword of search entry &quot;window-appearance#decorationPauseWhenIdle&quot;</extracomment>
         <translation>ciepło</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="812"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="808"/>
         <source>Stop while a window is fullscreen</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#decorationSuppressWhileFullscreen&quot;</extracomment>
         <translation>Zatrzymaj, gdy okno jest na pełnym ekranie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="814"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="810"/>
         <source>video</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationSuppressWhileFullscreen&quot;</extracomment>
         <translation>wideo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="816"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="812"/>
         <source>Pause while you are away</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#decorationPauseWhenIdle&quot;</extracomment>
         <translation>Wstrzymaj, gdy jesteś nieobecny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="818"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="814"/>
         <source>idle</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationPauseWhenIdle&quot;; a search keyword of search entry &quot;window-appearance#decorationIdleTimeout&quot;</extracomment>
         <translation>bezczynność</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="820"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="816"/>
         <source>Idle after</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#decorationIdleTimeout&quot;</extracomment>
         <translation>Bezczynność po</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="822"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="818"/>
         <source>timeout</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationIdleTimeout&quot;</extracomment>
         <translation>limit czasu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="824"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="820"/>
         <source>Blur</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#decorationBlur&quot;</extracomment>
         <translation>Rozmycie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="826"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="822"/>
         <source>Blur quality</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#decorationBlurQuality&quot;</extracomment>
         <translation>Jakość rozmycia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="828"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="824"/>
         <source>quality</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationBlurQuality&quot;</extracomment>
         <translation>jakość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="830"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="826"/>
         <source>resolution</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#decorationBlurQuality&quot;; a search keyword of search entry &quot;snapping-window-behavior#reSnapOnResolutionChange&quot;; a search keyword of search entry &quot;snapping-simple#reSnapOnResolutionChange&quot;</extracomment>
         <translation>rozdzielczość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="832"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="830"/>
         <source>Exclude transient windows</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#excludeTransient&quot;; title of search entry &quot;animations-simple#excludeTransient&quot;; title of search entry &quot;animations-general#excludeTransient&quot;</extracomment>
         <translation>Wyklucz okna tymczasowe</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="834"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="832"/>
         <source>dialogs</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#excludeTransient&quot;; a search keyword of search entry &quot;animations-simple#excludeTransient&quot;; a search keyword of search entry &quot;animations-general#excludeTransient&quot;</extracomment>
         <translation>okna dialogowe</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="836"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="834"/>
         <source>popups</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#excludeTransient&quot;; a search keyword of search entry &quot;animations-simple#excludeTransient&quot;; a search keyword of search entry &quot;animations-general#excludeTransient&quot;</extracomment>
         <translation>okna wyskakujące</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="838"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="836"/>
         <source>menus</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#excludeTransient&quot;; a search keyword of search entry &quot;animations-general#excludeTransient&quot;</extracomment>
         <translation>menu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="840"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="838"/>
         <source>Gaps</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#gaps&quot;</extracomment>
         <translation>Odstępy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="842"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="840"/>
         <source>Inner gap</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#primaryGap&quot;</extracomment>
         <translation>Odstęp wewnętrzny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="844"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="842"/>
         <source>inner</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#primaryGap&quot;</extracomment>
         <translation>wewnętrzny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="846"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="844"/>
         <source>Outer gap</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#outerGap&quot;</extracomment>
         <translation>Odstęp zewnętrzny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="848"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="846"/>
         <source>outer</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#outerGap&quot;</extracomment>
         <translation>zewnętrzny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="850"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="848"/>
         <source>Per-side outer gaps</source>
         <extracomment>control module metadata: title of search entry &quot;window-appearance#perSideOuterGaps&quot;</extracomment>
         <translation>Odstępy zewnętrzne dla każdej strony</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="852"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="850"/>
         <source>side</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;window-appearance#perSideOuterGaps&quot;</extracomment>
         <translation>bok</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="854"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="852"/>
         <source>Smart gaps</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-behavior#smartGaps&quot;; title of search entry &quot;scrolling-window#scrollingSmartGaps&quot;; title of search entry &quot;scrolling-simple#scrollingSmartGaps&quot;; title of search entry &quot;tiling-simple#smartGaps&quot;</extracomment>
         <translation>Inteligentne odstępy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="856"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="854"/>
         <source>smart</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-behavior#smartGaps&quot;; a search keyword of search entry &quot;scrolling-window#scrollingSmartGaps&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingSmartGaps&quot;</extracomment>
         <translation>inteligentny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="858"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="856"/>
         <source>single</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-behavior#smartGaps&quot;; a search keyword of search entry &quot;tiling-algorithm#singleWindowShape&quot;; a search keyword of search entry &quot;scrolling-tabs#tabIndicatorHideWhenSingleTab&quot;; a search keyword of search entry &quot;scrolling-window#scrollingSmartGaps&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingSmartGaps&quot;; a search keyword of search entry &quot;scrolling-simple#alwaysCenterSingleColumn&quot;</extracomment>
         <translation>pojedynczy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="860"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="858"/>
         <source>Activate on every drag</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-overlay-behavior#activateOnEveryDrag&quot;</extracomment>
         <translation>Aktywuj przy każdym przeciąganiu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="862"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="860"/>
         <source>Hold to activate</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-overlay-behavior#holdToActivate&quot;</extracomment>
         <translation>Przytrzymaj, aby aktywować</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="864"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="862"/>
         <source>deactivate</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-overlay-behavior#holdToActivate&quot;</extracomment>
         <translation>dezaktywuj</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="866"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="864"/>
         <source>Toggle mode</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-overlay-behavior#triggersToggleMode&quot;; title of search entry &quot;scrolling-window#scrollingTriggersToggleMode&quot;; title of search entry &quot;tiling-behavior#triggersToggleMode&quot;</extracomment>
         <translation>Tryb przełączania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="868"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="866"/>
         <source>tap</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-overlay-behavior#triggersToggleMode&quot;; a search keyword of search entry &quot;scrolling-window#scrollingTriggersToggleMode&quot;; a search keyword of search entry &quot;tiling-behavior#triggersToggleMode&quot;</extracomment>
         <translation>stuknięcie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="870"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="868"/>
         <source>activation</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-overlay-behavior#triggersToggleMode&quot;</extracomment>
         <translation>aktywacja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="872"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="870"/>
         <source>Release grace period</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-overlay-behavior#releaseGracePeriod&quot;; title of search entry &quot;snapping-window-behavior#snapAssistReleaseGracePeriod&quot;; title of search entry &quot;scrolling-window#scrollingReleaseGracePeriod&quot;; title of search entry &quot;tiling-behavior#releaseGracePeriod&quot;; title of search entry &quot;snapping-simple#simpleReleaseGracePeriod&quot;</extracomment>
         <translation>Czas tolerancji po zwolnieniu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="874"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="872"/>
         <source>mouse button</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-overlay-behavior#releaseGracePeriod&quot;; a search keyword of search entry &quot;snapping-overlay-behavior#zoneSpanReleaseGracePeriod&quot;; a search keyword of search entry &quot;snapping-window-behavior#snapAssistReleaseGracePeriod&quot;; a search keyword of search entry &quot;scrolling-window#scrollingReleaseGracePeriod&quot;; a search keyword of search entry &quot;tiling-behavior#releaseGracePeriod&quot;; a search keyword of search entry &quot;snapping-simple#simpleReleaseGracePeriod&quot;; a search keyword of search entry &quot;snapping-simple#zoneSpanReleaseGracePeriod&quot;</extracomment>
         <translation>przycisk myszy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="876"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="874"/>
         <source>drop</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-overlay-behavior#releaseGracePeriod&quot;; a search keyword of search entry &quot;snapping-overlay-behavior#zoneSpanReleaseGracePeriod&quot;; a search keyword of search entry &quot;snapping-window-behavior#snapAssistReleaseGracePeriod&quot;; a search keyword of search entry &quot;scrolling-window#scrollingReleaseGracePeriod&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorOpacity&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderColor&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderWidth&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderRadius&quot;; a search keyword of search entry &quot;tiling-behavior#releaseGracePeriod&quot;; a search keyword of search entry &quot;snapping-simple#simpleReleaseGracePeriod&quot;; a search keyword of search entry &quot;editor#editorFillOnDropModifier&quot;</extracomment>
         <translation>upuść</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="878"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="876"/>
         <source>delay</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-overlay-behavior#releaseGracePeriod&quot;; a search keyword of search entry &quot;animations-general#staggerDelay&quot;</extracomment>
         <translation>opóźnienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1228"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1226"/>
         <source>Span modifier</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-simple#spanModifier&quot;</extracomment>
         <translation>Modyfikator rozciągania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1234"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1232"/>
         <source>zone span</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-simple#zoneSpanToggleMode&quot;; a search keyword of search entry &quot;snapping-simple#zoneSpanReleaseGracePeriod&quot;</extracomment>
         <translation>rozciąganie stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1490"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1316"/>
+        <source>Effect packs</source>
+        <extracomment>control module metadata: title of search entry &quot;library#effectPacks&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1318"/>
+        <source>add</source>
+        <extracomment>control module metadata: a search keyword of search entry &quot;library#effectPacks&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;; a search keyword of search entry &quot;library#overlayPacks&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1320"/>
+        <source>install</source>
+        <extracomment>control module metadata: a search keyword of search entry &quot;library#effectPacks&quot;; a search keyword of search entry &quot;library#decorationPacks&quot;; a search keyword of search entry &quot;library#overlayPacks&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1322"/>
+        <source>Decoration packs</source>
+        <extracomment>control module metadata: title of search entry &quot;library#decorationPacks&quot;</extracomment>
+        <translation type="unfinished">Pakiety dekoracji</translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1324"/>
+        <source>Overlay packs</source>
+        <extracomment>control module metadata: title of search entry &quot;library#overlayPacks&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1326"/>
+        <source>Curves</source>
+        <extracomment>control module metadata: title of search entry &quot;library#curves&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1328"/>
+        <source>Springs</source>
+        <extracomment>control module metadata: title of search entry &quot;library#springs&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1332"/>
+        <source>saved</source>
+        <extracomment>control module metadata: a search keyword of search entry &quot;library#sets&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1334"/>
+        <source>Current settings</source>
+        <extracomment>control module metadata: title of search entry &quot;library#saveSet&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1336"/>
+        <source>Import a set</source>
+        <extracomment>control module metadata: title of search entry &quot;library#importSet&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1338"/>
+        <source>file</source>
+        <extracomment>control module metadata: a search keyword of search entry &quot;library#importSet&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1500"/>
         <source>Snap to zone edges</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorEdgeSnapping&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1494"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1504"/>
         <source>Horizontal step</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorSnapIntervalX&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1496"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1506"/>
         <source>Vertical step</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorSnapIntervalY&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1498"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1508"/>
         <source>Key to bypass snapping</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorSnapOverrideModifier&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1502"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1512"/>
         <source>Fill free space on drop</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorFillOnDrop&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1504"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1514"/>
         <source>Key to fill free space</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorFillOnDropModifier&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1232"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1230"/>
         <source>Zone span toggle mode</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-simple#zoneSpanToggleMode&quot;</extracomment>
         <translation>Tryb przełączania rozciągania stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="882"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="880"/>
         <source>span</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-overlay-behavior#zoneSpanReleaseGracePeriod&quot;</extracomment>
         <translation>rozciąganie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="880"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="878"/>
         <source>Zone span release grace period</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-overlay-behavior#zoneSpanReleaseGracePeriod&quot;; title of search entry &quot;snapping-simple#zoneSpanReleaseGracePeriod&quot;</extracomment>
         <translation>Czas tolerancji po zwolnieniu przy rozciąganiu stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1236"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1234"/>
         <source>Edge threshold</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-simple#edgeThreshold&quot;</extracomment>
         <translation>Próg krawędzi</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1238"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1236"/>
         <source>distance</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-simple#edgeThreshold&quot;; a search keyword of search entry &quot;snapping-zoneselector#triggerDistance&quot;; a search keyword of search entry &quot;scrolling-zoneselector#triggerDistance&quot;</extracomment>
         <translation>odległość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1230"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1228"/>
         <source>multi-zone</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-simple#spanModifier&quot;; a search keyword of search entry &quot;snapping-simple#edgeThreshold&quot;</extracomment>
         <translation>wiele stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="898"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="896"/>
         <source>layouts</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#autoAssignNewWindowsAllLayouts&quot;</extracomment>
         <translation>układy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1158"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1156"/>
         <source>Always show after snapping</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-simple#simpleAlwaysShowAfterSnapping&quot;</extracomment>
         <translation>Zawsze pokazuj po przyciągnięciu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="884"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="882"/>
         <source>snap assist</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#snapAssistReleaseGracePeriod&quot;; a search keyword of search entry &quot;snapping-simple#simpleAlwaysShowAfterSnapping&quot;; a search keyword of search entry &quot;animations-transitions#popup.snapAssist.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.snapAssist.hide&quot;</extracomment>
         <translation>asystent przyciągania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="886"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="884"/>
         <source>Re-snap on resolution change</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#reSnapOnResolutionChange&quot;; title of search entry &quot;snapping-simple#reSnapOnResolutionChange&quot;</extracomment>
         <translation>Przyciągnij ponownie po zmianie rozdzielczości</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="888"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="886"/>
         <source>Open new windows in the last-used zone</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#openNewWindowsInLastUsedZone&quot;; title of search entry &quot;snapping-simple#openNewWindowsInLastUsedZone&quot;</extracomment>
         <translation>Otwieraj nowe okna w ostatnio używanej strefie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="890"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="888"/>
         <source>new window</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#openNewWindowsInLastUsedZone&quot;; a search keyword of search entry &quot;snapping-window-behavior#focusNewWindows&quot;; a search keyword of search entry &quot;tiling-behavior#focusNewWindows&quot;; a search keyword of search entry &quot;snapping-simple#openNewWindowsInLastUsedZone&quot;; a search keyword of search entry &quot;snapping-simple#focusNewWindows&quot;; a search keyword of search entry &quot;tiling-simple#focusNewWindows&quot;</extracomment>
         <translation>nowe okno</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="892"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="890"/>
         <source>last zone</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#openNewWindowsInLastUsedZone&quot;</extracomment>
         <translation>ostatnia strefa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="894"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="892"/>
         <source>Auto-assign new windows for all layouts</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#autoAssignNewWindowsAllLayouts&quot;; title of search entry &quot;snapping-simple#autoAssignNewWindowsAllLayouts&quot;</extracomment>
         <translation>Automatycznie przypisuj nowe okna dla wszystkich układów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="896"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="894"/>
         <source>auto-assign</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#autoAssignNewWindowsAllLayouts&quot;; a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;snapping-simple#autoAssignNewWindowsAllLayouts&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowBehavior&quot;</extracomment>
         <translation>automatyczne przypisywanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="912"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="910"/>
         <source>Restore size on unsnap</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#restoreSizeOnUnsnap&quot;; title of search entry &quot;snapping-simple#restoreSizeOnUnsnap&quot;</extracomment>
         <translation>Przywróć rozmiar po odczepieniu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="914"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="912"/>
         <source>unsnap</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#restoreSizeOnUnsnap&quot;; a search keyword of search entry &quot;snapping-simple#restoreSizeOnUnsnap&quot;; a search keyword of search entry &quot;animations-motion#window.movement.placeOut&quot;</extracomment>
         <translation>odczep</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="916"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="914"/>
         <source>original size</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#restoreSizeOnUnsnap&quot;</extracomment>
         <translation>pierwotny rozmiar</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="918"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="916"/>
         <source>Restore windows to their previous zone</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#restoreWindowsToPreviousZone&quot;; title of search entry &quot;snapping-simple#restoreWindowsToPreviousZone&quot;</extracomment>
         <translation>Przywracaj okna do ich poprzedniej strefy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="660"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="656"/>
         <source>login</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#sessionOnlyLayoutSwitches&quot;; a search keyword of search entry &quot;snapping-window-behavior#restoreWindowsToPreviousZone&quot;; a search keyword of search entry &quot;scrolling-window#scrollingRestoreStripsOnLogin&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRestoreStripsOnLogin&quot;</extracomment>
         <translation>logowanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="920"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="918"/>
         <source>Restore unsnapped windows to their previous position and size</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#restoreUnsnappedWindowsPosition&quot;; title of search entry &quot;snapping-simple#restoreUnsnappedWindowsPosition&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="922"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="920"/>
         <source>floated</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#restoreUnsnappedWindowsPosition&quot;; a search keyword of search entry &quot;tiling-behavior#restoreUntiledWindowsPosition&quot;</extracomment>
         <translation>pływające</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="924"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="922"/>
         <source>position</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#restoreUnsnappedWindowsPosition&quot;; a search keyword of search entry &quot;scrolling-window#scrollingNewWindowPlacement&quot;; a search keyword of search entry &quot;scrolling-window#scrollingRestoreFloatedOnLogin&quot;; a search keyword of search entry &quot;tiling-behavior#newWindowPlacement&quot;; a search keyword of search entry &quot;tiling-behavior#restoreUntiledWindowsPosition&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingNewWindowPlacement&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRestoreFloatedOnLogin&quot;; a search keyword of search entry &quot;tiling-simple#newWindowPlacement&quot;</extracomment>
         <translation>położenie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="926"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="924"/>
         <source>Keep floating windows above</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#keepFloatingAbove&quot;; title of search entry &quot;scrolling-window#scrollingKeepFloatingAbove&quot;; title of search entry &quot;tiling-behavior#keepFloatingAbove&quot;; title of search entry &quot;scrolling-simple#scrollingKeepFloatingAbove&quot;; title of search entry &quot;snapping-simple#keepFloatingAbove&quot;; title of search entry &quot;tiling-simple#keepFloatingAbove&quot;</extracomment>
         <translation>Utrzymuj pływające okna na wierzchu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="928"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="926"/>
         <source>above</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#keepFloatingAbove&quot;; a search keyword of search entry &quot;scrolling-window#scrollingKeepFloatingAbove&quot;; a search keyword of search entry &quot;tiling-behavior#keepFloatingAbove&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingKeepFloatingAbove&quot;; a search keyword of search entry &quot;snapping-simple#keepFloatingAbove&quot;; a search keyword of search entry &quot;tiling-simple#keepFloatingAbove&quot;</extracomment>
         <translation>na wierzchu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="930"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="928"/>
         <source>stacking</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#keepFloatingAbove&quot;; a search keyword of search entry &quot;scrolling-window#scrollingKeepFloatingAbove&quot;; a search keyword of search entry &quot;tiling-behavior#keepFloatingAbove&quot;</extracomment>
         <translation>układanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="932"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="930"/>
         <source>layer</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#keepFloatingAbove&quot;; a search keyword of search entry &quot;scrolling-window#scrollingKeepFloatingAbove&quot;; a search keyword of search entry &quot;tiling-behavior#keepFloatingAbove&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingKeepFloatingAbove&quot;; a search keyword of search entry &quot;snapping-simple#keepFloatingAbove&quot;; a search keyword of search entry &quot;tiling-simple#keepFloatingAbove&quot;</extracomment>
         <translation>warstwa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="934"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="932"/>
         <source>Unfloat to a zone when there is no previous zone</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#unfloatToZoneFallback&quot;; title of search entry &quot;snapping-simple#unfloatToZoneFallback&quot;</extracomment>
         <translation>Przenoś do strefy, gdy nie ma poprzedniej strefy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="936"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="934"/>
         <source>unfloat</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#unfloatToZoneFallback&quot;; a search keyword of search entry &quot;snapping-simple#unfloatToZoneFallback&quot;</extracomment>
         <translation>przestań być pływającym</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="938"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="936"/>
         <source>fallback</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#unfloatToZoneFallback&quot;</extracomment>
         <translation>zapasowe</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="940"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="938"/>
         <source>Sticky windows</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#stickyWindows&quot;; title of search entry &quot;scrolling-window#scrollingStickyWindows&quot;; title of search entry &quot;tiling-behavior#stickyWindows&quot;; title of search entry &quot;scrolling-simple#scrollingStickyWindows&quot;; title of search entry &quot;snapping-simple#stickyWindows&quot;; title of search entry &quot;tiling-simple#stickyWindows&quot;</extracomment>
         <translation>Przyklejone okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="942"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="940"/>
         <source>all desktops</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#stickyWindows&quot;; a search keyword of search entry &quot;tiling-behavior#stickyWindows&quot;; a search keyword of search entry &quot;snapping-simple#stickyWindows&quot;; a search keyword of search entry &quot;tiling-simple#stickyWindows&quot;</extracomment>
         <translation>wszystkie pulpity</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="944"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="942"/>
         <source>sticky</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#stickyWindows&quot;; a search keyword of search entry &quot;scrolling-window#scrollingStickyWindows&quot;; a search keyword of search entry &quot;tiling-behavior#stickyWindows&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingStickyWindows&quot;</extracomment>
         <translation>przyklejone</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="946"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="944"/>
         <source>Focus new windows</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#focusNewWindows&quot;; title of search entry &quot;scrolling-window#scrollingFocusNewWindows&quot;; title of search entry &quot;tiling-behavior#focusNewWindows&quot;; title of search entry &quot;scrolling-simple#scrollingFocusNewWindows&quot;; title of search entry &quot;snapping-simple#focusNewWindows&quot;; title of search entry &quot;tiling-simple#focusNewWindows&quot;</extracomment>
         <translation>Uaktywniaj nowe okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="948"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="946"/>
         <source>Focus follows mouse</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#focusFollowsMouse&quot;; title of search entry &quot;scrolling-window#scrollingFocusFollowsMouse&quot;; title of search entry &quot;tiling-behavior#focusFollowsMouse&quot;; title of search entry &quot;scrolling-simple#scrollingFocusFollowsMouse&quot;; title of search entry &quot;snapping-simple#focusFollowsMouse&quot;; title of search entry &quot;tiling-simple#focusFollowsMouse&quot;</extracomment>
         <translation>Uaktywnianie podąża za myszą</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="950"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="948"/>
         <source>Max windows</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-algorithm#maxWindows&quot;; title of search entry &quot;tiling-simple#simpleMaxWindows&quot;</extracomment>
         <translation>Maksymalna liczba okien</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="952"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="950"/>
         <source>windows</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#maxWindows&quot;</extracomment>
         <translation>okna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="954"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="952"/>
         <source>maximum</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#maxWindows&quot;</extracomment>
         <translation>maksimum</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="956"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="954"/>
         <source>count</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#maxWindows&quot;; a search keyword of search entry &quot;tiling-algorithm#masterCount&quot;; a search keyword of search entry &quot;tiling-simple#simpleMaxWindows&quot;; a search keyword of search entry &quot;snapping-zoneselector#gridColumns&quot;</extracomment>
         <translation>liczba</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="958"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="956"/>
         <source>limit</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#maxWindows&quot;; a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;tiling-simple#simpleMaxWindows&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusFollowsMouseMaxScroll&quot;</extracomment>
         <translation>limit</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="960"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="958"/>
         <source>Single window shape</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-algorithm#singleWindowShape&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="962"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="960"/>
         <source>lone</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#singleWindowShape&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="964"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="962"/>
         <source>ultrawide</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#singleWindowShape&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="966"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="964"/>
         <source>aspect</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#singleWindowShape&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="968"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="966"/>
         <source>centered</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#singleWindowShape&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="970"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="968"/>
         <source>Master ratio</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-algorithm#masterRatio&quot;; title of search entry &quot;tiling-simple#simpleMasterRatio&quot;</extracomment>
         <translation>Proporcja głównego obszaru</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="972"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="970"/>
         <source>ratio</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#masterRatio&quot;; a search keyword of search entry &quot;tiling-algorithm#ratioStepSize&quot;</extracomment>
         <translation>proporcja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="974"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="972"/>
         <source>proportion</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#masterRatio&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthKind&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthProportion&quot;; a search keyword of search entry &quot;tiling-simple#simpleMasterRatio&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthKind&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthProportion&quot;</extracomment>
         <translation>udział</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="976"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="974"/>
         <source>Ratio step size</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-algorithm#ratioStepSize&quot;</extracomment>
         <translation>Wielkość kroku proporcji</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="978"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="976"/>
         <source>step</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#ratioStepSize&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingColumnWidthStep&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingWindowHeightStep&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingViewScrollStep&quot;</extracomment>
         <translation>krok</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="980"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="978"/>
         <source>increment</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#ratioStepSize&quot;</extracomment>
         <translation>przyrost</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="982"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="980"/>
         <source>Master count</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-algorithm#masterCount&quot;</extracomment>
         <translation>Liczba okien głównych</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="984"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="982"/>
         <source>number</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-algorithm#masterCount&quot;</extracomment>
         <translation>liczba</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="986"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="984"/>
         <source>New columns</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#newColumns&quot;</extracomment>
         <translation>Nowe kolumny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="988"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="986"/>
         <source>Default width</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#defaultColumnWidthKind&quot;; title of search entry &quot;scrolling-simple#simpleDefaultColumnWidthKind&quot;</extracomment>
         <translation>Domyślna szerokość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="990"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="988"/>
         <source>pixels</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthKind&quot;; a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthFixed&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightFixed&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthFixed&quot;</extracomment>
         <translation>piksele</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="992"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="990"/>
         <source>client</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthKind&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightKind&quot;</extracomment>
         <translation>klient</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="994"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="992"/>
         <source>Proportion of the screen</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#defaultColumnWidthProportion&quot;; title of search entry &quot;scrolling-simple#simpleDefaultColumnWidthProportion&quot;</extracomment>
         <translation>Część ekranu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="996"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="994"/>
         <source>percent</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-columns#defaultColumnWidthProportion&quot;; a search keyword of search entry &quot;scrolling-simple#simpleDefaultColumnWidthProportion&quot;</extracomment>
         <translation>procent</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="998"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="996"/>
         <source>Fixed width</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#defaultColumnWidthFixed&quot;; title of search entry &quot;scrolling-simple#simpleDefaultColumnWidthFixed&quot;</extracomment>
         <translation>Stała szerokość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1000"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="998"/>
         <source>Preset width</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#defaultColumnWidthPresetIndex&quot;; title of search entry &quot;scrolling-simple#simpleDefaultColumnWidthPresetIndex&quot;</extracomment>
         <translation>Nastawa szerokości</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1002"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1000"/>
         <source>Open new columns as</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#defaultColumnDisplay&quot;</extracomment>
         <translation>Otwieraj nowe kolumny jako</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1004"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1002"/>
         <source>tabbed</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-columns#defaultColumnDisplay&quot;</extracomment>
         <translation>z kartami</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1006"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1004"/>
         <source>tabs</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-columns#defaultColumnDisplay&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingGroupSameAppAsTabs&quot;</extracomment>
         <translation>karty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1008"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1006"/>
         <source>Default height</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#defaultWindowHeightKind&quot;</extracomment>
         <translation>Domyślna wysokość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1010"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1008"/>
         <source>height</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightKind&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightFixed&quot;; a search keyword of search entry &quot;scrolling-columns#defaultWindowHeightPresetIndex&quot;; a search keyword of search entry &quot;scrolling-columns#presetWindowHeights&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingWindowHeightStep&quot;</extracomment>
         <translation>wysokość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1012"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1010"/>
         <source>Fixed height</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#defaultWindowHeightFixed&quot;</extracomment>
         <translation>Stała wysokość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1014"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1012"/>
         <source>Preset height</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#defaultWindowHeightPresetIndex&quot;</extracomment>
         <translation>Nastawa wysokości</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1016"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1014"/>
         <source>Width and height presets</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#scrollingPresets&quot;</extracomment>
         <translation>Nastawy szerokości i wysokości</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1018"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1016"/>
         <source>Column widths</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#presetColumnWidths&quot;</extracomment>
         <translation>Szerokości kolumn</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="658"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="654"/>
         <source>cycle</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#sessionOnlyLayoutSwitches&quot;; a search keyword of search entry &quot;scrolling-columns#presetColumnWidths&quot;; a search keyword of search entry &quot;scrolling-columns#presetWindowHeights&quot;</extracomment>
         <translation>przełączaj</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1020"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1018"/>
         <source>Window heights</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-columns#presetWindowHeights&quot;</extracomment>
         <translation>Wysokości okien</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1022"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1020"/>
         <source>Tab indicator</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicator&quot;</extracomment>
         <translation>Wskaźnik kart</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1024"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1022"/>
         <source>Show the tab indicator</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorEnabled&quot;; title of search entry &quot;scrolling-simple#simpleTabIndicatorEnabled&quot;</extracomment>
         <translation>Pokazuj wskaźnik kart</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1026"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1024"/>
         <source>Hide it for a single window</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorHideWhenSingleTab&quot;</extracomment>
         <translation>Ukrywaj przy jednym oknie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1028"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1026"/>
         <source>hide</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorHideWhenSingleTab&quot;</extracomment>
         <translation>ukryj</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1030"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1028"/>
         <source>Style</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorStyle&quot;; title of search entry &quot;scrolling-simple#simpleTabIndicatorStyle&quot;</extracomment>
         <translation>Styl</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1032"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1030"/>
         <source>chips</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorStyle&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorStyle&quot;</extracomment>
         <translation>etykiety</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1034"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1032"/>
         <source>bar</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorStyle&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorStyle&quot;</extracomment>
         <translation>pasek</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1036"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1034"/>
         <source>Position</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorPosition&quot;; title of search entry &quot;scrolling-simple#simpleTabIndicatorPosition&quot;</extracomment>
         <translation>Położenie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1038"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1036"/>
         <source>left</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorPosition&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorPosition&quot;</extracomment>
         <translation>lewo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1040"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1038"/>
         <source>right</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorPosition&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorPosition&quot;</extracomment>
         <translation>prawo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1042"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1040"/>
         <source>top</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorPosition&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorPosition&quot;</extracomment>
         <translation>góra</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1044"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1042"/>
         <source>bottom</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorPosition&quot;; a search keyword of search entry &quot;scrolling-simple#simpleTabIndicatorPosition&quot;</extracomment>
         <translation>dół</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1046"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1044"/>
         <source>title</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>tytuł</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1048"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1046"/>
         <source>bold</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>pogrubienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1050"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1048"/>
         <source>italic</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>kursywa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1052"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1050"/>
         <source>weight</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>grubość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1054"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1052"/>
         <source>underline</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>podkreślenie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1056"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1054"/>
         <source>strikeout</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFont&quot;</extracomment>
         <translation>przekreślenie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1058"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1056"/>
         <source>Size and spacing</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorSizing&quot;</extracomment>
         <translation>Rozmiar i odstępy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1060"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1058"/>
         <source>Make room inside the column</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorPlaceWithinColumn&quot;</extracomment>
         <translation>Zrób miejsce w kolumnie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1062"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1060"/>
         <source>inside</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorPlaceWithinColumn&quot;</extracomment>
         <translation>wewnątrz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1064"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1062"/>
         <source>Gap</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorGap&quot;</extracomment>
         <translation>Odstęp</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1066"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1064"/>
         <source>Thickness</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorWidth&quot;</extracomment>
         <translation>Grubość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1068"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1066"/>
         <source>Length</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorLength&quot;</extracomment>
         <translation>Długość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1070"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1068"/>
         <source>length</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorLength&quot;</extracomment>
         <translation>długość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1072"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1070"/>
         <source>Gap between tabs</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorGapsBetweenTabs&quot;</extracomment>
         <translation>Odstęp między kartami</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1074"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1072"/>
         <source>Fully rounded tabs</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorFullyRounded&quot;</extracomment>
         <translation>W pełni zaokrąglone karty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1076"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1074"/>
         <source>rounded</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFullyRounded&quot;</extracomment>
         <translation>zaokrąglony</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1078"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1076"/>
         <source>pill</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorFullyRounded&quot;</extracomment>
         <translation>pigułka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1080"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1078"/>
         <source>corner</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorCornerRadius&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderRadius&quot;</extracomment>
         <translation>narożnik</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1082"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1080"/>
         <source>radius</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorCornerRadius&quot;; a search keyword of search entry &quot;scrolling-window#scrollingDropIndicatorBorderRadius&quot;</extracomment>
         <translation>promień</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1084"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1082"/>
         <source>Active tab</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorActiveColor&quot;</extracomment>
         <translation>Aktywna karta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1086"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1084"/>
         <source>Inactive tabs</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorInactiveColor&quot;</extracomment>
         <translation>Nieaktywne karty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1088"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1086"/>
         <source>inactive</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorInactiveColor&quot;</extracomment>
         <translation>nieaktywny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1090"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1088"/>
         <source>Urgent tab</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-tabs#tabIndicatorUrgentColor&quot;</extracomment>
         <translation>Pilna karta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1092"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1090"/>
         <source>attention</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-tabs#tabIndicatorUrgentColor&quot;</extracomment>
         <translation>uwaga</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1094"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1092"/>
         <source>Always re-insert on drag</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingAlwaysReinsertOnDrag&quot;; title of search entry &quot;tiling-behavior#alwaysReinsertOnDrag&quot;</extracomment>
         <translation>Zawsze wstawiaj ponownie przy przeciąganiu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1096"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1094"/>
         <source>Hold to re-insert into strip</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingHoldToReinsert&quot;</extracomment>
         <translation>Przytrzymaj, aby wstawić z powrotem do pasa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1098"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1096"/>
         <source>float instead</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingHoldToReinsert&quot;; a search keyword of search entry &quot;tiling-behavior#holdToReinsert&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1100"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1098"/>
         <source>floating</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingHoldToReinsert&quot;; a search keyword of search entry &quot;tiling-behavior#holdToReinsert&quot;</extracomment>
         <translation>Pływające</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1102"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1100"/>
         <source>strip preview</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingTriggersToggleMode&quot;; a search keyword of search entry &quot;scrolling-window#scrollingReleaseGracePeriod&quot;</extracomment>
         <translation>podgląd pasa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1104"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1102"/>
         <source>Drop indicator</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingDropIndicator&quot;</extracomment>
         <translation>Wskaźnik upuszczania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1106"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1104"/>
         <source>Fill color</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingDropIndicatorColor&quot;</extracomment>
         <translation>Barwa wypełnienia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1108"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1106"/>
         <source>Fill opacity</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingDropIndicatorOpacity&quot;</extracomment>
         <translation>Nieprzezroczystość wypełnienia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1110"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1108"/>
         <source>New window placement</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingNewWindowPlacement&quot;; title of search entry &quot;tiling-behavior#newWindowPlacement&quot;; title of search entry &quot;scrolling-simple#scrollingNewWindowPlacement&quot;; title of search entry &quot;tiling-simple#newWindowPlacement&quot;</extracomment>
         <translation>Rozmieszczenie nowych okien</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1162"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1160"/>
         <source>Group windows of the same application as tabs</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#scrollingGroupSameAppAsTabs&quot;</extracomment>
         <translation>Grupuj okna tego samego programu jako karty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1164"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1162"/>
         <source>group</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#scrollingGroupSameAppAsTabs&quot;</extracomment>
         <translation>grupa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1166"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1164"/>
         <source>application</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#scrollingGroupSameAppAsTabs&quot;</extracomment>
         <translation>aplikacja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1112"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1110"/>
         <source>Respect minimum size</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingRespectMinimumSize&quot;; title of search entry &quot;tiling-behavior#respectMinimumSize&quot;; title of search entry &quot;scrolling-simple#scrollingRespectMinimumSize&quot;; title of search entry &quot;tiling-simple#respectMinimumSize&quot;</extracomment>
         <translation>Uwzględniaj minimalny rozmiar</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1114"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1112"/>
         <source>minimum</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingRespectMinimumSize&quot;; a search keyword of search entry &quot;tiling-behavior#respectMinimumSize&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRespectMinimumSize&quot;; a search keyword of search entry &quot;tiling-simple#respectMinimumSize&quot;</extracomment>
         <translation>minimum</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1116"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1114"/>
         <source>resize</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingRespectMinimumSize&quot;</extracomment>
         <translation>zmiana rozmiaru</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1118"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1116"/>
         <source>wider</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingRespectMinimumSize&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRespectMinimumSize&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1120"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1118"/>
         <source>overlap</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingRespectMinimumSize&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingRespectMinimumSize&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1168"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1166"/>
         <source>Center short columns</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#scrollingCenterShortColumns&quot;</extracomment>
         <translation>Wyśrodkuj krótkie kolumny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1122"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1120"/>
         <source>Restore columns on login</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingRestoreStripsOnLogin&quot;; title of search entry &quot;scrolling-simple#scrollingRestoreStripsOnLogin&quot;</extracomment>
         <translation>Przywracaj kolumny przy logowaniu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="654"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="650"/>
         <source>session</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#sessionOnlyLayoutSwitches&quot;; a search keyword of search entry &quot;scrolling-window#scrollingRestoreStripsOnLogin&quot;</extracomment>
         <translation>sesja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1124"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1122"/>
         <source>Restore floated windows to their previous position and size</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingRestoreFloatedOnLogin&quot;; title of search entry &quot;scrolling-simple#scrollingRestoreFloatedOnLogin&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1126"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1124"/>
         <source>all</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingStickyWindows&quot;</extracomment>
         <translation>wszystkie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1128"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1126"/>
         <source>desktops</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingStickyWindows&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingStickyWindows&quot;</extracomment>
         <translation>pulpity</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1170"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1168"/>
         <source>Width adjustment step</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#scrollingColumnWidthStep&quot;</extracomment>
         <translation>Krok zmiany szerokości</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1172"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1170"/>
         <source>Height adjustment step</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#scrollingWindowHeightStep&quot;</extracomment>
         <translation>Krok zmiany wysokości</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1174"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1172"/>
         <source>View scroll step</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#scrollingViewScrollStep&quot;</extracomment>
         <translation>Krok przewijania widoku</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1176"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1174"/>
         <source>view</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#scrollingViewScrollStep&quot;</extracomment>
         <translation>widok</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1178"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1176"/>
         <source>Strip direction</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#stripDirection&quot;</extracomment>
         <translation>Kierunek pasa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1180"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1178"/>
         <source>Direction</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#stripAxis&quot;</extracomment>
         <translation>Kierunek</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1182"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1180"/>
         <source>axis</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#stripAxis&quot;</extracomment>
         <translation>oś</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1184"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1182"/>
         <source>vertical</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#stripAxis&quot;; a search keyword of search entry &quot;snapping-zoneselector#arrangement&quot;; a search keyword of search entry &quot;editor#editorSnapIntervalY&quot;</extracomment>
         <translation>pionowo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1186"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1184"/>
         <source>horizontal</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#stripAxis&quot;; a search keyword of search entry &quot;snapping-zoneselector#arrangement&quot;; a search keyword of search entry &quot;editor#editorSnapIntervalX&quot;</extracomment>
         <translation>poziomo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1188"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1186"/>
         <source>portrait</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#stripAxis&quot;</extracomment>
         <translation>pionowa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1190"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1188"/>
         <source>Focus and view</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#scrollingFocus&quot;</extracomment>
         <translation>Aktywacja i widok</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1192"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1190"/>
         <source>Center the focused column</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#centerFocusedColumn&quot;</extracomment>
         <translation>Wyśrodkuj aktywną kolumnę</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1194"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1192"/>
         <source>Center a lone column</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#alwaysCenterSingleColumn&quot;</extracomment>
         <translation>Wyśrodkuj pojedynczą kolumnę</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1196"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1194"/>
         <source>Crop columns at the screen edge</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#cropStraddlers&quot;</extracomment>
         <translation>Przycinaj kolumny przy krawędzi ekranu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1198"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1196"/>
         <source>crop</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#cropStraddlers&quot;</extracomment>
         <translation>przytnij</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1200"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1198"/>
         <source>clip</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#cropStraddlers&quot;</extracomment>
         <translation>utnij</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1202"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1200"/>
         <source>cut off</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#cropStraddlers&quot;</extracomment>
         <translation>odetnij</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1130"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1128"/>
         <source>new</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingFocusNewWindows&quot;</extracomment>
         <translation>nowy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1132"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1130"/>
         <source>Limit how far the strip scrolls</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-window#scrollingFocusFollowsMouseMaxScroll&quot;; title of search entry &quot;scrolling-simple#scrollingFocusFollowsMouseMaxScroll&quot;</extracomment>
         <translation>Ogranicz, jak daleko przewija się pas</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1134"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1132"/>
         <source>cap</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-window#scrollingFocusFollowsMouseMaxScroll&quot;; a search keyword of search entry &quot;scrolling-simple#scrollingFocusFollowsMouseMaxScroll&quot;</extracomment>
         <translation>ograniczenie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1204"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1202"/>
         <source>Scroll the strip with the mouse wheel</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#wheelFocusEnabled&quot;</extracomment>
         <translation>Przewijaj pas kółkiem myszy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1206"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1204"/>
         <source>Scroll key for column focus</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#wheelFocusTriggers&quot;</extracomment>
         <translation>Klawisz przewijania dla uaktywniania kolumny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1208"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1206"/>
         <source>scroll key</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#wheelFocusTriggers&quot;; a search keyword of search entry &quot;scrolling-simple#wheelViewTriggers&quot;</extracomment>
         <translation>klawisz przewijania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1210"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1208"/>
         <source>Scroll key for the view</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#wheelViewTriggers&quot;</extracomment>
         <translation>Klawisz przewijania dla widoku</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="186"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="212"/>
         <source>pan</source>
         <extracomment>control module metadata: a search keyword of page &quot;gestures&quot;; a search keyword of search entry &quot;gestures#gesturesNaturalScroll&quot;; a search keyword of search entry &quot;gestures#gesturesPanSensitivity&quot;</extracomment>
         <translation>przesuwanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1212"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1210"/>
         <source>Invert wheel direction</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-simple#wheelFocusInverted&quot;</extracomment>
         <translation>Odwróć kierunek kółka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1214"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1212"/>
         <source>invert</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;scrolling-simple#wheelFocusInverted&quot;</extracomment>
         <translation>odwróć</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="536"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="532"/>
         <source>direction</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;gestures#gesturesNaturalScroll&quot;</extracomment>
         <translation>kierunek</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1136"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1134"/>
         <source>Hold to re-insert into stack</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-behavior#holdToReinsert&quot;</extracomment>
         <translation>Przytrzymaj, aby ponownie wstawić do stosu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1138"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1136"/>
         <source>stack preview</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-behavior#triggersToggleMode&quot;; a search keyword of search entry &quot;tiling-behavior#releaseGracePeriod&quot;</extracomment>
         <translation>podgląd stosu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1140"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1138"/>
         <source>Restore untiled windows to their previous position and size</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-behavior#restoreUntiledWindowsPosition&quot;; title of search entry &quot;tiling-simple#restoreUntiledWindowsPosition&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1142"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1140"/>
         <source>Drag behavior</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-behavior#dragBehavior&quot;; title of search entry &quot;tiling-simple#dragBehavior&quot;</extracomment>
         <translation>Zachowanie przeciągania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1144"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1142"/>
         <source>reorder</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-behavior#dragBehavior&quot;; a search keyword of search entry &quot;tiling-simple#dragBehavior&quot;; a search keyword of search entry &quot;animations-motion#widget.reorder&quot;</extracomment>
         <translation>zmień kolejność</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="900"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="898"/>
         <source>Overflow behavior</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#snappingOverflowBehavior&quot;; title of search entry &quot;tiling-behavior#overflowBehavior&quot;; title of search entry &quot;snapping-simple#snappingOverflowBehavior&quot;; title of search entry &quot;tiling-simple#overflowBehavior&quot;</extracomment>
         <translation>Zachowanie przy przepełnieniu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1146"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1144"/>
         <source>max windows</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-behavior#overflowBehavior&quot;</extracomment>
         <translation>maksymalna liczba okien</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1148"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1146"/>
         <source>unlimited</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-behavior#overflowBehavior&quot;; a search keyword of search entry &quot;tiling-simple#overflowBehavior&quot;</extracomment>
         <translation>bez ograniczeń</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1150"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1148"/>
         <source>Show zones on every drag</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-simple#simpleActivateOnEveryDrag&quot;</extracomment>
         <translation>Pokazuj strefy przy każdym przeciąganiu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1152"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1150"/>
         <source>Hold to show zones</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-simple#simpleHoldToActivate&quot;</extracomment>
         <translation>Przytrzymaj, aby pokazać strefy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1156"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1154"/>
         <source>fill zones</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-simple#simpleSnapAssist&quot;</extracomment>
         <translation>wypełnij strefy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1160"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1158"/>
         <source>Tiling algorithm</source>
         <extracomment>control module metadata: title of search entry &quot;tiling-simple#simpleAlgorithm&quot;</extracomment>
         <translation>Algorytm kafelkowania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1216"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1214"/>
         <source>Global animation defaults</source>
         <extracomment>control module metadata: title of search entry &quot;animations-simple#globalAnimationDefaults&quot;; title of search entry &quot;animations-general#globalAnimationDefaults&quot;</extracomment>
         <translation>Globalne domyślne ustawienia animacji</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1218"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1216"/>
         <source>Window opened &amp; closed</source>
         <extracomment>control module metadata: title of search entry &quot;animations-simple#window.appearance.open&quot;</extracomment>
         <translation>Okno otwarte i zamknięte</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1220"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1218"/>
         <source>Window minimized</source>
         <extracomment>control module metadata: title of search entry &quot;animations-simple#window.appearance.minimize&quot;</extracomment>
         <translation>Okno zminimalizowane</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1222"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1220"/>
         <source>Window moved</source>
         <extracomment>control module metadata: title of search entry &quot;animations-simple#window.movement.move&quot;</extracomment>
         <translation>Okno przeniesione</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1224"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1222"/>
         <source>Desktop switched</source>
         <extracomment>control module metadata: title of search entry &quot;animations-simple#desktop.switch&quot;</extracomment>
         <translation>Przełączono pulpit</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1240"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1238"/>
         <source>single window</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;tiling-simple#smartGaps&quot;</extracomment>
         <translation>pojedyncze okno</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="902"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="900"/>
         <source>overflow</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowFollowWindow&quot;; a search keyword of search entry &quot;tiling-behavior#overflowFollowWindow&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowFollowWindow&quot;; a search keyword of search entry &quot;tiling-simple#overflowBehavior&quot;; a search keyword of search entry &quot;tiling-simple#overflowFollowWindow&quot;</extracomment>
         <translation>nadmiar</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1242"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1240"/>
         <source>tooltips</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-simple#excludeTransient&quot;; a search keyword of search entry &quot;animations-general#excludeTransient&quot;</extracomment>
         <translation>podpowiedzi</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1244"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1242"/>
         <source>Exclude notifications and OSDs</source>
         <extracomment>control module metadata: title of search entry &quot;animations-simple#excludeNotificationsAndOsds&quot;; title of search entry &quot;animations-general#excludeNotificationsAndOsds&quot;</extracomment>
         <translation>Wyklucz powiadomienia i komunikaty OSD</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1246"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1244"/>
         <source>volume</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-simple#excludeNotificationsAndOsds&quot;; a search keyword of search entry &quot;animations-general#excludeNotificationsAndOsds&quot;</extracomment>
         <translation>głośność</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1248"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1246"/>
         <source>brightness</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-simple#excludeNotificationsAndOsds&quot;; a search keyword of search entry &quot;animations-general#excludeNotificationsAndOsds&quot;</extracomment>
         <translation>jasność</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1250"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1248"/>
         <source>Multiple windows</source>
         <extracomment>control module metadata: title of search entry &quot;animations-general#multipleWindows&quot;</extracomment>
         <translation>Wiele okien</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1252"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1250"/>
         <source>sequence</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-general#multipleWindows&quot;</extracomment>
         <translation>sekwencja</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1254"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1252"/>
         <source>simultaneous</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-general#multipleWindows&quot;</extracomment>
         <translation>jednocześnie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1256"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1254"/>
         <source>one by one</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-general#multipleWindows&quot;</extracomment>
         <translation>kolejno</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1258"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1256"/>
         <source>Stagger delay</source>
         <extracomment>control module metadata: title of search entry &quot;animations-general#staggerDelay&quot;</extracomment>
         <translation>Opóźnienie kaskady</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1260"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1258"/>
         <source>pause</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-general#staggerDelay&quot;</extracomment>
         <translation>pauza</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1262"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1260"/>
         <source>interval</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-general#staggerDelay&quot;; a search keyword of search entry &quot;editor#editorSnapIntervalX&quot;; a search keyword of search entry &quot;editor#editorSnapIntervalY&quot;</extracomment>
         <translation>odstęp czasu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1266"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1264"/>
         <source>Backup</source>
         <extracomment>control module metadata: title of search entry &quot;general#backup&quot;</extracomment>
         <translation>Kopia zapasowa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1268"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1266"/>
         <source>data</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#backup&quot;; a search keyword of search entry &quot;general#restore&quot;</extracomment>
         <translation>dane</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1270"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1268"/>
         <source>Restore</source>
         <extracomment>control module metadata: title of search entry &quot;general#restore&quot;</extracomment>
         <translation>Przywróć</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1272"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1270"/>
         <source>load</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#restore&quot;</extracomment>
         <translation>wczytaj</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1274"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1272"/>
         <source>Zone selector popup</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-zoneselector#zoneSelectorEnabled&quot;</extracomment>
         <translation>Okno selektora stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1276"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1274"/>
         <source>enable</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-zoneselector#zoneSelectorEnabled&quot;; a search keyword of search entry &quot;scrolling-zoneselector#scrollingZoneSelectorEnabled&quot;</extracomment>
         <translation>włącz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1278"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1276"/>
         <source>toggle</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-zoneselector#zoneSelectorEnabled&quot;; a search keyword of search entry &quot;scrolling-zoneselector#scrollingZoneSelectorEnabled&quot;; a search keyword of search entry &quot;animations-motion#widget.toggleOn&quot;; a search keyword of search entry &quot;animations-motion#widget.toggleOff&quot;</extracomment>
         <translation>przełącz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1280"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1278"/>
         <source>Position and trigger</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-zoneselector#positionTrigger&quot;; title of search entry &quot;scrolling-zoneselector#positionTrigger&quot;</extracomment>
         <translation>Położenie i wyzwalacz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1282"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1280"/>
         <source>Trigger distance</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-zoneselector#triggerDistance&quot;; title of search entry &quot;scrolling-zoneselector#triggerDistance&quot;</extracomment>
         <translation>Odległość wyzwalania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1284"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1282"/>
         <source>proximity</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-zoneselector#triggerDistance&quot;; a search keyword of search entry &quot;scrolling-zoneselector#triggerDistance&quot;</extracomment>
         <translation>bliskość</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1286"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1284"/>
         <source>Layout arrangement</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-zoneselector#layoutArrangement&quot;</extracomment>
         <translation>Rozmieszczenie układu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1288"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1286"/>
         <source>Arrangement</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-zoneselector#arrangement&quot;</extracomment>
         <translation>Rozmieszczenie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1290"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1288"/>
         <source>Grid columns</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-zoneselector#gridColumns&quot;</extracomment>
         <translation>Kolumny siatki</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1292"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1290"/>
         <source>columns</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-zoneselector#gridColumns&quot;</extracomment>
         <translation>kolumny</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1294"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1292"/>
         <source>per row</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-zoneselector#gridColumns&quot;</extracomment>
         <translation>na wiersz</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1296"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1294"/>
         <source>Max visible rows</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-zoneselector#maxVisibleRows&quot;</extracomment>
         <translation>Maksymalna liczba widocznych wierszy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1298"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1296"/>
         <source>rows</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-zoneselector#maxVisibleRows&quot;</extracomment>
         <translation>wiersze</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1300"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1298"/>
         <source>visible</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-zoneselector#maxVisibleRows&quot;</extracomment>
         <translation>widoczne</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1302"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1300"/>
         <source>Preview size</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-zoneselector#previewSize&quot;; title of search entry &quot;scrolling-zoneselector#previewSize&quot;</extracomment>
         <translation>Rozmiar podglądu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1304"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1302"/>
         <source>Strip selector popup</source>
         <extracomment>control module metadata: title of search entry &quot;scrolling-zoneselector#scrollingZoneSelectorEnabled&quot;</extracomment>
         <translation>Wyskakujące okno wyboru pasa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1306"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1304"/>
         <source>Snapping layout priority</source>
         <extracomment>control module metadata: title of search entry &quot;priority#snappingOrdering&quot;</extracomment>
         <translation>Priorytet układów przyciągania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1308"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1306"/>
         <source>Tiling algorithm priority</source>
         <extracomment>control module metadata: title of search entry &quot;priority#tilingOrdering&quot;</extracomment>
         <translation>Priorytet algorytmów kafelkowania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1310"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1308"/>
         <source>Scrolling template priority</source>
         <extracomment>control module metadata: title of search entry &quot;priority#scrollingOrdering&quot;</extracomment>
         <translation>Priorytet szablonów przewijania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1318"/>
-        <source>User shaders</source>
-        <extracomment>control module metadata: title of search entry &quot;overlays-shaders#userShaders&quot;; title of search entry &quot;animations-shaders#userShaders&quot;; title of search entry &quot;decorations-shaders#userShaders&quot;</extracomment>
-        <translation>Shadery użytkownika</translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1320"/>
-        <source>Easing presets</source>
-        <extracomment>control module metadata: title of search entry &quot;animations-presets#easingPresets&quot;</extracomment>
-        <translation>Nastawy wygładzania</translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1322"/>
-        <source>Spring presets</source>
-        <extracomment>control module metadata: title of search entry &quot;animations-presets#springPresets&quot;</extracomment>
-        <translation>Nastawy sprężyn</translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1324"/>
-        <source>Save current state</source>
-        <extracomment>control module metadata: title of search entry &quot;animations-motionsets#saveMotionSet&quot;; title of search entry &quot;decorations-sets#saveDecorationSet&quot;; title of search entry &quot;overlays-sets#saveOverlaySet&quot;</extracomment>
-        <translation>Zapisz bieżący stan</translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1326"/>
-        <source>User sets</source>
-        <extracomment>control module metadata: title of search entry &quot;animations-motionsets#importMotionSets&quot;; title of search entry &quot;decorations-sets#importDecorationSets&quot;; title of search entry &quot;overlays-sets#importOverlaySets&quot;</extracomment>
-        <translation>Zestawy użytkownika</translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1328"/>
-        <source>Saved sets</source>
-        <extracomment>control module metadata: title of search entry &quot;animations-motionsets#savedMotionSets&quot;; title of search entry &quot;decorations-sets#savedDecorationSets&quot;; title of search entry &quot;overlays-sets#savedOverlaySets&quot;</extracomment>
-        <translation>Zapisane zestawy</translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1330"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1340"/>
         <source>Opened</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#window.appearance.open&quot;</extracomment>
         <translation>Otwarte</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1332"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1342"/>
         <source>Closed</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#window.appearance.close&quot;</extracomment>
         <translation>Zamknięte</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1334"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1344"/>
         <source>Minimized</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#window.appearance.minimize&quot;</extracomment>
         <translation>Zminimalizowane</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1336"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1346"/>
         <source>Focused</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#window.appearance.focus&quot;</extracomment>
         <translation>Uaktywnione</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1376"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1386"/>
         <source>Placed</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#window.movement.placeIn&quot;</extracomment>
         <translation>Umieszczone</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1378"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1388"/>
         <source>Released</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#window.movement.placeOut&quot;</extracomment>
         <translation>Zwolnione</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1338"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1348"/>
         <source>Shown</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#osd.show&quot;</extracomment>
         <translation>Pokazane</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1346"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1356"/>
         <source>Hidden</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#osd.hide&quot;</extracomment>
         <translation>Ukryte</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1398"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1408"/>
         <source>Hover</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.hover&quot;</extracomment>
         <translation>Najechanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1400"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1410"/>
         <source>Press</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.press&quot;</extracomment>
         <translation>Naciśnięcie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1414"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1424"/>
         <source>Tint</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.tint&quot;</extracomment>
         <translation>Zabarwienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1416"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1426"/>
         <source>Dim</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.dim&quot;</extracomment>
         <translation>Przyciemnienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1430"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1440"/>
         <source>Progress</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.progress&quot;</extracomment>
         <translation>Postęp</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1466"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1476"/>
         <source>Save current settings</source>
         <extracomment>control module metadata: title of search entry &quot;profiles#saveCurrent&quot;</extracomment>
         <translation>Zapisz bieżące ustawienia</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1468"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1478"/>
         <source>Import a profile</source>
         <extracomment>control module metadata: title of search entry &quot;profiles#importProfile&quot;</extracomment>
         <translation>Zaimportuj profil</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1470"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1480"/>
         <source>Keyboard Shortcuts</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorShortcuts&quot;</extracomment>
         <translation>Skróty klawiszowe</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1472"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1482"/>
         <source>Duplicate zone</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorDuplicateShortcut&quot;</extracomment>
         <translation>Powiel strefę</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1474"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1484"/>
         <source>clone</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;editor#editorDuplicateShortcut&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1476"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1486"/>
         <source>copy</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;editor#editorDuplicateShortcut&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1478"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1488"/>
         <source>Split horizontally</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorSplitHorizontalShortcut&quot;</extracomment>
         <translation>Podziel poziomo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1480"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1490"/>
         <source>divide</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;editor#editorSplitHorizontalShortcut&quot;; a search keyword of search entry &quot;editor#editorSplitVerticalShortcut&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1482"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1492"/>
         <source>Split vertically</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorSplitVerticalShortcut&quot;</extracomment>
         <translation>Podziel pionowo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1484"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1494"/>
         <source>Fill space</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorFillShortcut&quot;</extracomment>
         <translation>Wypełnij miejsce</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1424"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1434"/>
         <source>expand</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#widget.accordionExpand&quot;; a search keyword of search entry &quot;editor#editorFillShortcut&quot;; a search keyword of search entry &quot;editor#editorFillOnDropModifier&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1312"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1310"/>
         <source>Snapping quick shortcuts</source>
         <extracomment>control module metadata: title of search entry &quot;shortcuts#snappingQuickShortcuts&quot;</extracomment>
         <translation>Szybkie skróty przyciągania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1314"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1312"/>
         <source>Tiling quick shortcuts</source>
         <extracomment>control module metadata: title of search entry &quot;shortcuts#tilingQuickShortcuts&quot;</extracomment>
         <translation>Szybkie skróty kafelkowania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1316"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1314"/>
         <source>Scrolling quick shortcuts</source>
         <extracomment>control module metadata: title of search entry &quot;shortcuts#scrollingQuickShortcuts&quot;</extracomment>
         <translation>Szybkie skróty przewijania</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1340"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1350"/>
         <source>Shown again</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#osd.pop&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1342"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1352"/>
         <source>emphasized</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-transitions#osd.pop&quot;</extracomment>
         <translation>Wyróżnione</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1344"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1354"/>
         <source>pop</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-transitions#osd.pop&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.pop&quot;</extracomment>
         <translation>Wyskok</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1348"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1358"/>
         <source>Drag selector shown</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#popup.zoneSelector.show&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1350"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1360"/>
         <source>Drag selector hidden</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#popup.zoneSelector.hide&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1352"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1362"/>
         <source>Layout picker shown</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#popup.layoutPicker.show&quot;</extracomment>
         <translation>Pokazano wybierak układów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1354"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1364"/>
         <source>Layout picker hidden</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#popup.layoutPicker.hide&quot;</extracomment>
         <translation>Ukryto wybierak układów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1356"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1366"/>
         <source>Window picker shown</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#popup.snapAssist.show&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1358"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1368"/>
         <source>Window picker hidden</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#popup.snapAssist.hide&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1360"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1370"/>
         <source>Shortcut list shown</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#popup.cheatsheet.show&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1362"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1372"/>
         <source>cheatsheet</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-transitions#popup.cheatsheet.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.cheatsheet.hide&quot;</extracomment>
         <translation>Ściąga skrótów</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1364"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1374"/>
         <source>shortcuts</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-transitions#popup.cheatsheet.show&quot;; a search keyword of search entry &quot;animations-transitions#popup.cheatsheet.hide&quot;</extracomment>
         <translation>skróty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1366"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1376"/>
         <source>Shortcut list hidden</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#popup.cheatsheet.hide&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1368"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1378"/>
         <source>Workspace changes</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#desktop.switch&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1370"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1380"/>
         <source>Desktop shows</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#desktop.peek&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1372"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1382"/>
         <source>Bar popup shown</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#shell.appletPopup.show&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1374"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1384"/>
         <source>Bar popup hidden</source>
         <extracomment>control module metadata: title of search entry &quot;animations-transitions#shell.appletPopup.hide&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1380"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1390"/>
         <source>New layout</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#window.movement.layoutSwitch&quot;</extracomment>
         <translation>Nowy układ</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1382"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1392"/>
         <source>layout switch</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#window.movement.layoutSwitch&quot;</extracomment>
         <translation>Zmiana układu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1384"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1394"/>
         <source>Dragged windows</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#window.movement.move&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1386"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1396"/>
         <source>Strip moves</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#scrolling.view&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1388"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1398"/>
         <source>Tab changes</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#scrolling.tabSwitch&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1390"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1400"/>
         <source>Slide in</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#panel.slideIn&quot;</extracomment>
         <translation>Wsunięcie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1392"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1402"/>
         <source>Slide out</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#panel.slideOut&quot;</extracomment>
         <translation>Wysunięcie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1394"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1404"/>
         <source>Fade in</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#panel.fadeIn&quot;; title of search entry &quot;animations-motion#widget.fadeIn&quot;</extracomment>
         <translation>Pojawienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1396"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1406"/>
         <source>Fade out</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#panel.fadeOut&quot;; title of search entry &quot;animations-motion#widget.fadeOut&quot;</extracomment>
         <translation>Zanikanie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1402"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1412"/>
         <source>Switch on</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.toggleOn&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1404"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1414"/>
         <source>Switch off</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.toggleOff&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1406"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1416"/>
         <source>Badge shows</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.badgeShow&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1408"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1418"/>
         <source>badge</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#widget.badgeShow&quot;; a search keyword of search entry &quot;animations-motion#widget.badgeHide&quot;; a search keyword of search entry &quot;animations-motion#widget.badgePulse&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1410"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1420"/>
         <source>Badge hides</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.badgeHide&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1412"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1422"/>
         <source>Badge pulses</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.badgePulse&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1418"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1428"/>
         <source>New order</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.reorder&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1420"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1430"/>
         <source>Row opens</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.accordionExpand&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1422"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1432"/>
         <source>accordion</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#widget.accordionExpand&quot;; a search keyword of search entry &quot;animations-motion#widget.accordionCollapse&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1426"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1436"/>
         <source>Row closes</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.accordionCollapse&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1428"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1438"/>
         <source>collapse</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#widget.accordionCollapse&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1432"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1442"/>
         <source>Color under pointer</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.zoneHighlight&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1434"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1444"/>
         <source>zone highlight</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#widget.zoneHighlight&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.pop&quot;; a search keyword of search entry &quot;animations-motion#widget.zoneHighlight.border&quot;</extracomment>
         <translation>Podświetlenie strefy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1436"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1446"/>
         <source>Size under pointer</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.zoneHighlight.pop&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1438"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1448"/>
         <source>Border under pointer</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.zoneHighlight.border&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1440"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1450"/>
         <source>Flash on layout change</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#widget.zoneOverlayFlash&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1442"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1452"/>
         <source>zone overlay</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#widget.zoneOverlayFlash&quot;</extracomment>
         <translation>Nakładka stref</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1444"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1454"/>
         <source>flash</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#widget.zoneOverlayFlash&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1446"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1456"/>
         <source>Pointer over a control</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#cursor.hover&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1448"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1458"/>
         <source>Pointer click</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#cursor.click&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1450"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1460"/>
         <source>Fill into a zone</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#editor.snapIn&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1452"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1462"/>
         <source>snap in</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#editor.snapIn&quot;</extracomment>
         <translation>Przyciągnięcie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1454"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1464"/>
         <source>fill preview</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#editor.snapIn&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1456"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1466"/>
         <source>Fill out of a zone</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#editor.snapOut&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1458"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1468"/>
         <source>snap out</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#editor.snapOut&quot;</extracomment>
         <translation>Odczepienie</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1460"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1470"/>
         <source>Drag to a new size</source>
         <extracomment>control module metadata: title of search entry &quot;animations-motion#editor.snapResize&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1462"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1472"/>
         <source>snap resize</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#editor.snapResize&quot;</extracomment>
         <translation>Zmiana rozmiaru przy przyciąganiu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1464"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1474"/>
         <source>drag preview</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;animations-motion#editor.snapResize&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1486"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1496"/>
         <source>Reset shortcuts</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorResetShortcuts&quot;</extracomment>
         <translation>Wyzeruj skróty</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1488"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1498"/>
         <source>Grid snapping</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorGridSnapping&quot;</extracomment>
         <translation>Przyciąganie do siatki</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1492"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1502"/>
         <source>neighbor</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;editor#editorEdgeSnapping&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1500"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1510"/>
         <source>bypass</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;editor#editorSnapOverrideModifier&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1506"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1516"/>
         <source>Background opacity</source>
         <extracomment>control module metadata: title of search entry &quot;editor#editorBackgroundOpacity&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1508"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1518"/>
         <source>transparent</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;editor#editorBackgroundOpacity&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1510"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="1520"/>
         <source>canvas</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;editor#editorBackgroundOpacity&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="650"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="646"/>
         <source>Layout switches</source>
         <extracomment>control module metadata: title of search entry &quot;general#sessionOnlyLayoutSwitches&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="652"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="648"/>
         <source>remember</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#sessionOnlyLayoutSwitches&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="656"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="652"/>
         <source>quick layout</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#sessionOnlyLayoutSwitches&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="662"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="658"/>
         <source>temporary</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;general#sessionOnlyLayoutSwitches&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="448"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="452"/>
         <source>Shell</source>
         <extracomment>control module metadata: name of page &quot;decorations-shell&quot;</extracomment>
         <translation>Powłoka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="362"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="378"/>
         <source>shell</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;decorations-shell&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.show&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.hide&quot;</extracomment>
         <translation>powłoka</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="366"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="382"/>
         <source>launcher</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;decorations-shell&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.show&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.hide&quot;</extracomment>
         <translation>program uruchamiający</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="368"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="384"/>
         <source>system tray</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;decorations-shell&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.show&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.hide&quot;</extracomment>
         <translation>zasobnik systemowy</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="370"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="386"/>
         <source>tray</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;decorations-shell&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.show&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.hide&quot;</extracomment>
         <translation>zasobnik</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="372"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="388"/>
         <source>applet</source>
         <extracomment>control module metadata: a search keyword of page &quot;animations-transitions&quot;; a search keyword of page &quot;decorations-shell&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.show&quot;; a search keyword of search entry &quot;animations-transitions#shell.appletPopup.hide&quot;</extracomment>
         <translation>aplet</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="450"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="454"/>
         <source>taskbar</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-shell&quot;</extracomment>
         <translation>pasek zadań</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="452"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="456"/>
         <source>applet popup</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-shell&quot;</extracomment>
         <translation>okno wyskakujące apletu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="454"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="458"/>
         <source>dock</source>
         <extracomment>control module metadata: a search keyword of page &quot;decorations-shell&quot;</extracomment>
         <translation>dok</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="172"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="198"/>
         <source>Gestures</source>
         <extracomment>control module metadata: name of page &quot;gestures&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="174"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="200"/>
         <source>gesture</source>
         <extracomment>control module metadata: a search keyword of page &quot;gestures&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="176"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="202"/>
         <source>gestures</source>
         <extracomment>control module metadata: a search keyword of page &quot;gestures&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="178"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="204"/>
         <source>touchpad</source>
         <extracomment>control module metadata: a search keyword of page &quot;gestures&quot;; a search keyword of search entry &quot;gestures#gesturesEnabled&quot;; a search keyword of search entry &quot;gestures#gesturesNaturalScroll&quot;; a search keyword of search entry &quot;gestures#gesturesSwipeThreshold&quot;; a search keyword of search entry &quot;gestures#gesturesPinchThreshold&quot;; a search keyword of search entry &quot;gestures#gesturesPanSensitivity&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="180"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="206"/>
         <source>trackpad</source>
         <extracomment>control module metadata: a search keyword of page &quot;gestures&quot;; a search keyword of search entry &quot;gestures#gesturesEnabled&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="182"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="208"/>
         <source>swipe</source>
         <extracomment>control module metadata: a search keyword of page &quot;gestures&quot;; a search keyword of search entry &quot;gestures#gesturesEnabled&quot;; a search keyword of search entry &quot;gestures#gesturesSwipeThreshold&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="184"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="210"/>
         <source>pinch</source>
         <extracomment>control module metadata: a search keyword of page &quot;gestures&quot;; a search keyword of search entry &quot;gestures#gesturesEnabled&quot;; a search keyword of search entry &quot;gestures#gesturesPinchThreshold&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="188"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="214"/>
         <source>natural scroll</source>
         <extracomment>control module metadata: a search keyword of page &quot;gestures&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="530"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="526"/>
         <source>Touchpad gestures</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesGeneral&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="532"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="528"/>
         <source>Enable touchpad gestures</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesEnabled&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="534"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="530"/>
         <source>Natural scroll panning</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesNaturalScroll&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="538"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="534"/>
         <source>Swipe distance threshold</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesSwipeThreshold&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="544"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="540"/>
         <source>Pinch scale threshold</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesPinchThreshold&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="546"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="542"/>
         <source>Pan sensitivity</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesPanSensitivity&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="548"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="544"/>
         <source>Scrolling mode gestures</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesScrolling&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="550"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="546"/>
         <source>Tiling mode gestures</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesAutotiling&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="552"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="548"/>
         <source>Snapping mode gestures</source>
         <extracomment>control module metadata: title of search entry &quot;gestures#gesturesSnapping&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="904"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="902"/>
         <source>next screen</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;tiling-behavior#overflowBehavior&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;tiling-simple#overflowBehavior&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="906"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="904"/>
         <source>next desktop</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;tiling-behavior#overflowBehavior&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowBehavior&quot;; a search keyword of search entry &quot;tiling-simple#overflowBehavior&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="908"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="906"/>
         <source>Show the moved window</source>
         <extracomment>control module metadata: title of search entry &quot;snapping-window-behavior#snappingOverflowFollowWindow&quot;; title of search entry &quot;tiling-behavior#overflowFollowWindow&quot;; title of search entry &quot;snapping-simple#snappingOverflowFollowWindow&quot;; title of search entry &quot;tiling-simple#overflowFollowWindow&quot;</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="910"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="908"/>
         <source>follow</source>
         <extracomment>control module metadata: a search keyword of search entry &quot;snapping-window-behavior#snappingOverflowFollowWindow&quot;; a search keyword of search entry &quot;tiling-behavior#overflowFollowWindow&quot;; a search keyword of search entry &quot;snapping-simple#snappingOverflowFollowWindow&quot;; a search keyword of search entry &quot;tiling-simple#overflowFollowWindow&quot;</extracomment>
         <translation type="unfinished"></translation>
@@ -4522,7 +4552,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="562"/>
+        <location filename="../../build/_deps/phosphor-engine-libs-build/libs/phosphor-placement-settings/module/PhosphorPlacementSettingsModule_module/module_strings.cpp" line="558"/>
         <source>Displays</source>
         <extracomment>control module metadata: title of search entry &quot;general#showOsd&quot;</extracomment>
         <translation type="unfinished"></translation>
@@ -4792,8 +4822,8 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/config/settingsvaluelabels.cpp" line="56"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="115"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="119"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="113"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="107"/>
         <source>All windows</source>
         <translation>Wszystkie okna</translation>
     </message>
@@ -4925,11 +4955,11 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/config/settingsvaluelabels.cpp" line="95"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="100"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="103"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="79"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="84"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="89"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="54"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="57"/>
         <source>Grid</source>
         <translation>Siatka</translation>
     </message>
@@ -5199,8 +5229,7 @@
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationpreviewcontroller.cpp" line="560"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationpreviewcontroller.cpp" line="595"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="193"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/DecorationPreviewPane.qml.cpp" line="66"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="199"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackPreview.qml.cpp" line="29"/>
         <source>Sample Window</source>
         <comment>@title sample window in a shader preview</comment>
@@ -5219,427 +5248,421 @@
         <translation>Poprzednia karta</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_groupwrites.cpp" line="337"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_groupwrites.cpp" line="340"/>
         <source>Some animation settings could not be saved.</source>
         <translation>Nie udało się zapisać niektórych ustawień animacji.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="62"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="60"/>
         <source>Accordion Collapse</source>
         <comment>animation event or section</comment>
         <translation>Zwinięcie akordeonu</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="65"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="63"/>
         <source>Accordion Expand</source>
         <comment>animation event or section</comment>
         <translation>Rozwinięcie akordeonu</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="68"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="66"/>
         <source>Appearance</source>
         <comment>animation event or section</comment>
         <translation>Wygląd</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="71"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="69"/>
         <source>Applet Popup</source>
         <comment>animation event or section</comment>
         <translation>Okno wyskakujące apletu</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="74"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="72"/>
         <source>Badge Hide</source>
         <comment>animation event or section</comment>
         <translation>Ukrycie plakietki</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="77"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="75"/>
         <source>Badge Pulse</source>
         <comment>animation event or section</comment>
         <translation>Pulsowanie plakietki</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="80"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="78"/>
         <source>Badge Show</source>
         <comment>animation event or section</comment>
         <translation>Pokazanie plakietki</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="83"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="81"/>
         <source>Border</source>
         <comment>animation event or section</comment>
         <translation>Obramowanie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="86"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="84"/>
         <source>Cheatsheet</source>
         <comment>animation event or section</comment>
         <translation>Ściąga skrótów</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="89"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="87"/>
         <source>Click</source>
         <comment>animation event or section</comment>
         <translation>Kliknięcie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="92"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="90"/>
         <source>Close</source>
         <comment>animation event or section</comment>
         <translation>Zamknięcie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="95"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="93"/>
         <source>Cursor</source>
         <comment>animation event or section</comment>
         <translation>Kursor</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="98"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="96"/>
         <source>Desktop</source>
         <comment>animation event or section</comment>
         <translation>Pulpit</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="101"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="99"/>
         <source>Dim</source>
         <comment>animation event or section</comment>
         <translation>Przyciemnienie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="104"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="102"/>
         <source>Editor</source>
         <comment>animation event or section</comment>
         <translation>Edytor</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="107"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="105"/>
         <source>Fade In</source>
         <comment>animation event or section</comment>
         <translation>Pojawienie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="110"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="108"/>
         <source>Fade Out</source>
         <comment>animation event or section</comment>
         <translation>Zanikanie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="113"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="111"/>
         <source>Fast</source>
         <comment>animation event or section</comment>
         <translation>Szybko</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="116"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="114"/>
         <source>Focus</source>
         <comment>animation event or section</comment>
         <translation>Uaktywnienie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="119"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="117"/>
         <source>Global</source>
         <comment>animation event or section</comment>
         <translation>Globalne</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="122"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="120"/>
         <source>Hide</source>
         <comment>animation event or section</comment>
         <translation>Ukrycie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="125"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="123"/>
         <source>Hover</source>
         <comment>animation event or section</comment>
         <translation>Najechanie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="128"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="126"/>
         <source>Layout Picker</source>
         <comment>animation event or section</comment>
         <translation>Wybór układu</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="131"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="129"/>
         <source>Layout Switch</source>
         <comment>animation event or section</comment>
         <translation>Zmiana układu</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="134"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="132"/>
         <source>Maximize</source>
         <comment>animation event or section</comment>
         <translation>Maksymalizacja</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="137"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="135"/>
         <source>Minimize</source>
         <comment>animation event or section</comment>
         <translation>Minimalizacja</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="140"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="138"/>
         <source>Move</source>
         <comment>animation event or section</comment>
         <translation>Przenoszenie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="143"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="141"/>
         <source>Movement</source>
         <comment>animation event or section</comment>
         <translation>Ruch</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="146"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="144"/>
         <source>Open</source>
         <comment>animation event or section</comment>
         <translation>Otwarcie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="149"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="147"/>
         <source>OSD</source>
         <comment>animation event or section</comment>
         <translation>Komunikat ekranowy</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="152"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="150"/>
         <source>Overlays</source>
         <comment>animation event or section</comment>
         <translation>Nakładki</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="155"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="153"/>
         <source>Panel</source>
         <comment>animation event or section</comment>
         <translation>Panel</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="158"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="156"/>
         <source>Peek</source>
         <comment>animation event or section</comment>
         <translation>Zerknięcie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="161"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="159"/>
         <source>Pop</source>
         <comment>animation event or section</comment>
         <translation>Wyskok</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="164"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="162"/>
         <source>Popup</source>
         <comment>animation event or section</comment>
         <translation>Okno wyskakujące</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="167"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="165"/>
         <source>Press</source>
         <comment>animation event or section</comment>
         <translation>Naciśnięcie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="170"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="168"/>
         <source>Progress</source>
         <comment>animation event or section</comment>
         <translation>Postęp</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="173"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="171"/>
         <source>Pulse</source>
         <comment>animation event or section</comment>
         <translation>Pulsowanie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="176"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="174"/>
         <source>Reorder</source>
         <comment>animation event or section</comment>
         <translation>Zmiana kolejności</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="179"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="177"/>
         <source>Scrolling</source>
         <comment>animation event or section</comment>
         <translation>Przewijanie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="182"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="180"/>
         <source>Shell</source>
         <comment>animation event or section</comment>
         <translation>Powłoka</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="185"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="183"/>
         <source>Show</source>
         <comment>animation event or section</comment>
         <translation>Pokazanie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="188"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="186"/>
         <source>Slide In</source>
         <comment>animation event or section</comment>
         <translation>Wsunięcie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="191"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="189"/>
         <source>Slide Out</source>
         <comment>animation event or section</comment>
         <translation>Wysunięcie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="194"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="192"/>
         <source>Slow</source>
         <comment>animation event or section</comment>
         <translation>Wolno</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="197"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="195"/>
         <source>Placed</source>
         <comment>animation event or section</comment>
         <translation>Umieszczone</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="200"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="198"/>
         <source>Released</source>
         <comment>animation event or section</comment>
         <translation>Zwolnione</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="203"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="201"/>
         <source>Snap Assist</source>
         <comment>animation event or section</comment>
         <translation>Asystent przyciągania</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="206"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="204"/>
         <source>Snap In</source>
         <comment>animation event or section</comment>
         <translation>Przyciągnięcie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="209"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="207"/>
         <source>Snap Out</source>
         <comment>animation event or section</comment>
         <translation>Odczepienie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="212"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="210"/>
         <source>Snap Resize</source>
         <comment>animation event or section</comment>
         <translation>Zmiana rozmiaru przy przyciąganiu</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="215"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="213"/>
         <source>Switch</source>
         <comment>animation event or section</comment>
         <translation>Przełączenie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="218"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="216"/>
         <source>Tab Switch</source>
         <comment>animation event or section</comment>
         <translation>Przełączenie karty</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="221"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="219"/>
         <source>Tint</source>
         <comment>animation event or section</comment>
         <translation>Zabarwienie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="224"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="222"/>
         <source>Toggle Off</source>
         <comment>animation event or section</comment>
         <translation>Wyłączenie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="227"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="225"/>
         <source>Toggle On</source>
         <comment>animation event or section</comment>
         <translation>Włączenie</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="230"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="228"/>
         <source>View</source>
         <comment>animation event or section</comment>
         <translation>Widok</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="233"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="231"/>
         <source>Widget</source>
         <comment>animation event or section</comment>
         <translation>Element interfejsu</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="236"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="234"/>
         <source>Window</source>
         <comment>animation event or section</comment>
         <translation>Okno</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="239"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="237"/>
         <source>Zone Highlight</source>
         <comment>animation event or section</comment>
         <translation>Podświetlenie strefy</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="242"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="240"/>
         <source>Zone Overlay Flash</source>
         <comment>animation event or section</comment>
         <translation>Błysk nakładki stref</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="245"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_paths.cpp" line="243"/>
         <source>Zone Selector</source>
         <comment>animation event or section</comment>
         <translation>Wybór strefy</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/animationspagecontroller_shaders.cpp" line="131"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="167"/>
-        <source>Could not create the user shader directory.</source>
-        <translation>Nie udało się utworzyć katalogu shaderów użytkownika.</translation>
-    </message>
-    <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="46"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="45"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="56"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="56"/>
         <source>Windows</source>
         <translation>Okna</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="48"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="47"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/rulemodel_fieldtables.cpp" line="57"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationWindowsPage.qml.cpp" line="28"/>
         <source>Tiled</source>
         <translation>Kafelkowane</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="50"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="49"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationWindowsPage.qml.cpp" line="34"/>
         <source>Snapped</source>
         <translation>Przyciągnięte</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="52"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="51"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/rulemodel_fieldtables.cpp" line="51"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationWindowsPage.qml.cpp" line="40"/>
         <source>Floating</source>
         <translation>Pływające</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="54"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="53"/>
         <source>OSDs</source>
         <translation>OSD</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="56"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="55"/>
         <source>Popups</source>
         <translation>Okna wyskakujące</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="58"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="57"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/search/searchproviders.cpp" line="211"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationPopupsPage.qml.cpp" line="27"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/snapping/SnappingSimplePage.qml.cpp" line="245"/>
@@ -5650,70 +5673,68 @@
         <translation>Asystent przyciągania</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="60"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="59"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationPopupsPage.qml.cpp" line="33"/>
         <source>Zone Selector</source>
         <translation>Wybór strefy</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="62"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="61"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationPopupsPage.qml.cpp" line="39"/>
         <source>Layout Picker</source>
         <translation>Wybór układu</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="64"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="63"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationPopupsPage.qml.cpp" line="45"/>
         <source>Shortcut Cheatsheet</source>
         <translation>Ściąga skrótów</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="66"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="65"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="80"/>
         <source>Shell</source>
         <translation>Powłoka</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="68"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="67"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShellPage.qml.cpp" line="29"/>
         <source>Panels</source>
         <translation>Panele</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="70"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="69"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShellPage.qml.cpp" line="35"/>
         <source>Applet Popups</source>
         <translation>Okna wyskakujące apletów</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="72"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="71"/>
         <source>Pointer</source>
         <translation>Wskaźnik</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="141"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="162"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="140"/>
         <source>This program has no folder for surface packs.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="188"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/overlayspagecontroller.cpp" line="403"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/overlayspagecontroller_sets.cpp" line="114"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/decorationpagecontroller_browser.cpp" line="171"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/overlayspagecontroller.cpp" line="392"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actionparams.cpp" line="487"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaysAssignmentsPage.qml.cpp" line="99"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1314"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1344"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1315"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1345"/>
         <source>Global default</source>
         <translation>Globalne domyślne</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/overlayspagecontroller_sets.cpp" line="130"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/overlayspagecontroller_sets.cpp" line="121"/>
         <source>Layout %1 (not on this computer)</source>
         <translation>Układ %1 (nie ma go na tym komputerze)</translation>
     </message>
     <message numerus="yes">
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/overlayspagecontroller_sets.cpp" line="295"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/pages/overlayspagecontroller_sets.cpp" line="288"/>
         <source>%n layouts in this set are not on this computer, so they were skipped. Everything else was applied.</source>
         <translation>
             <numerusform>%n układu z tego zestawu nie ma na tym komputerze, więc został pominięty. Cała reszta została zastosowana.</numerusform>
@@ -5732,8 +5753,8 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="52"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actionparams.cpp" line="118"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="52"/>
         <source>Placement</source>
         <translation>Rozmieszczenie</translation>
     </message>
@@ -5774,8 +5795,8 @@
         <translation>Rozmiar</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="108"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actions.cpp" line="134"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="108"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="218"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RuleVocabularyPicker.qml.cpp" line="59"/>
         <source>Other</source>
@@ -6136,9 +6157,9 @@
         <translation>Przyciąganie</translation>
     </message>
     <message>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actions.cpp" line="79"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="337"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="438"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actions.cpp" line="79"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/rulemodel_labels.cpp" line="61"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/priority/PriorityPage.qml.cpp" line="25"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/TilingSimplePage.qml.cpp" line="242"/>
@@ -6146,9 +6167,9 @@
         <translation>Kafelkowanie</translation>
     </message>
     <message>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actions.cpp" line="90"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="338"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="441"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actions.cpp" line="90"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/rulemodel_labels.cpp" line="63"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/MonitorModePreviews.qml.cpp" line="87"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/MonitorModePreviews.qml.cpp" line="95"/>
@@ -6164,7 +6185,7 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring.cpp" line="343"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="239"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="242"/>
         <source>Portrait</source>
         <translation>Pionowo</translation>
     </message>
@@ -6875,7 +6896,7 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actionparams.cpp" line="64"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="599"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="603"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/TilingAlgorithmPage.qml.cpp" line="626"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/TilingAlgorithmPage.qml.cpp" line="647"/>
         <source>Master count</source>
@@ -6945,7 +6966,6 @@
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actionparams.cpp" line="106"/>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/search/searchproviders.cpp" line="258"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="354"/>
         <source>Direction</source>
         <translation>Kierunek</translation>
     </message>
@@ -7402,8 +7422,8 @@
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actionparams.cpp" line="490"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlayShaderAssignmentCard.qml.cpp" line="79"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlayShaderAssignmentCard.qml.cpp" line="179"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1412"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1448"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1413"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1449"/>
         <source>None</source>
         <comment>@item no overlay shader assigned</comment>
         <translation>Brak</translation>
@@ -7757,7 +7777,7 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actions.cpp" line="404"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="349"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="315"/>
         <source>Color under pointer</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8522,13 +8542,13 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/rulemodel_fieldtables.cpp" line="93"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="134"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="121"/>
         <source>Minimized</source>
         <translation>Zminimalizowane</translation>
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/rulemodel_fieldtables.cpp" line="95"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="139"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="125"/>
         <source>Focused</source>
         <translation>Uaktywnione</translation>
     </message>
@@ -8768,7 +8788,7 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/rulemodel_labels.cpp" line="528"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="479"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="483"/>
         <source>Animation duration</source>
         <translation>Czas trwania animacji</translation>
     </message>
@@ -8962,7 +8982,7 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/rulemodel_labels.cpp" line="688"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="621"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="625"/>
         <source>Split ratio</source>
         <translation>Współczynnik podziału</translation>
     </message>
@@ -10105,7 +10125,7 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/profilestore.cpp" line="1269"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="591"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="614"/>
         <source>Could not write to that location.</source>
         <translation>Nie udało się zapisać w tym miejscu.</translation>
     </message>
@@ -10116,7 +10136,7 @@
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/profilestore.cpp" line="1292"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="617"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="640"/>
         <source>Could not write to %1.</source>
         <translation>Nie udało się zapisać do %1.</translation>
     </message>
@@ -10227,115 +10247,109 @@
         <translation>Nie udało się usunąć nastawy.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="209"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="213"/>
         <source>Could not write the set to disk.</source>
         <translation>Nie udało się zapisać zestawu na dysku.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="325"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="540"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="551"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="603"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="608"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="353"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="563"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="574"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="626"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="631"/>
         <source>Could not read the set “%1”.</source>
         <translation>Nie udało się odczytać zestawu „%1”.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="329"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="357"/>
         <source>“%1” was written by a newer version of the program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="347"/>
-        <source>“%1” could not be used here. It may be for another page, or it may need packs or entries this version does not have.</source>
-        <translation>Nie można tutaj użyć „%1”. Może dotyczyć innej strony lub wymagać paczek albo wpisów, których ta wersja nie ma.</translation>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="371"/>
+        <source>“%1” could not be used. It may need packs or entries this version does not have.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="360"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="383"/>
         <source>Could not finish applying “%1”. Some of it may have been applied, and Discard undoes the whole thing.</source>
         <translation>Nie udało się dokończyć stosowania „%1”. Część mogła zostać zastosowana, a Odrzuć cofa całość.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="372"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="395"/>
         <source>“%1” was saved by an older version, so it does not cover everything a set covers now. Anything it leaves out is unchanged.</source>
         <translation>„%1” zapisano w starszej wersji, więc nie obejmuje wszystkiego, co zestaw obejmuje teraz. Wszystko, co pomija, pozostaje bez zmian.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="430"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="526"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="453"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="549"/>
         <source>A set needs a name.</source>
         <translation>Zestaw wymaga nazwy.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="437"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="533"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="460"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="556"/>
         <source>That name cannot be used. Try one with letters or numbers in it.</source>
         <translation>Tej nazwy nie można użyć. Spróbuj nazwy zawierającej litery lub cyfry.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="447"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="545"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="470"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="568"/>
         <source>A set named “%1” already exists.</source>
         <translation>Zestaw o nazwie „%1” już istnieje.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="457"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="480"/>
         <source>There is nothing to capture yet.</source>
         <translation>Nie ma jeszcze niczego do przechwycenia.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="470"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="493"/>
         <source>Could not capture the current settings.</source>
         <translation>Nie udało się przechwycić bieżących ustawień.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="477"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="681"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="699"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="500"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="715"/>
         <source>Could not create the sets folder.</source>
         <translation>Nie udało się utworzyć katalogu zestawów.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="507"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="512"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="530"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="535"/>
         <source>Could not delete “%1”.</source>
         <translation>Nie udało się usunąć „%1”.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="573"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="596"/>
         <source>Renamed the set, but the old file could not be removed. Delete it by hand from the sets folder.</source>
         <translation>Zmieniono nazwę zestawu, ale nie udało się usunąć starego pliku. Usuń go ręcznie z katalogu zestawów.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="637"/>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="643"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="671"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="677"/>
         <source>That file is not a readable set.</source>
         <translation>Ten plik nie jest zestawem możliwym do odczytu.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="647"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="681"/>
         <source>That set was written by a newer version of the program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="654"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="688"/>
         <source>That set is empty.</source>
         <translation>Ten zestaw jest pusty.</translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="662"/>
-        <source>That set could not be imported here. It may be for another page, or it may need packs or entries this version does not have.</source>
-        <translation>Nie można tutaj zaimportować tego zestawu. Może dotyczyć innej strony lub wymagać paczek albo wpisów, których ta wersja nie ma.</translation>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="696"/>
+        <source>That set could not be imported. It may need packs or entries this version does not have.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="674"/>
+        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="708"/>
         <source>That set has no usable name.</source>
         <translation>Ten zestaw nie ma użytecznej nazwy.</translation>
-    </message>
-    <message>
-        <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/stores/shadersetstore.cpp" line="704"/>
-        <source>Could not open the sets folder.</source>
-        <translation>Nie udało się otworzyć katalogu zestawów.</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/EditorPage.qml.cpp" line="29"/>
@@ -10592,10 +10606,9 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/CompatibilityPage.qml.cpp" line="181"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/dialogs/QuestionDialog.qml.cpp" line="55"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/dialogs/WindowPickerDialog.qml.cpp" line="359"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="151"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="177"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="792"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="377"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="380"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryQuestion.qml.cpp" line="105"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaysAppearancePage.qml.cpp" line="760"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfileSwitcherHeader.qml.cpp" line="264"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="858"/>
@@ -10603,14 +10616,10 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="1062"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="1143"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="1201"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="176"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="193"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="178"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="195"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/scrolling/ScrollingTabsPage.qml.cpp" line="952"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="296"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="355"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="424"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="382"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="251"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="254"/>
         <source>Cancel</source>
         <translation>Anuluj</translation>
     </message>
@@ -10674,10 +10683,10 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="660"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="681"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="705"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="343"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="354"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="1225"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="1241"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="494"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="393"/>
         <source>All files (*)</source>
         <translation>Wszystkie pliki (*)</translation>
     </message>
@@ -10753,7 +10762,6 @@
         <translation>Przywróć domyślną kolejność</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="419"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionListView.qml.cpp" line="249"/>
         <source>%1%</source>
         <comment>a whole-number percentage</comment>
@@ -10768,7 +10776,6 @@
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/FilterMenuButton.qml.cpp" line="158"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="457"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="510"/>
         <source>Filter (%1)</source>
         <comment>@action:button</comment>
         <translation type="unfinished"></translation>
@@ -10776,7 +10783,6 @@
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/FilterMenuButton.qml.cpp" line="160"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="458"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="511"/>
         <source>Filter (active)</source>
         <comment>@action:button</comment>
         <translation>Filtr (aktywny)</translation>
@@ -10786,111 +10792,88 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/FilterMenuButton.qml.cpp" line="160"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="457"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="458"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="510"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="511"/>
         <source>Filter</source>
         <comment>@action:button</comment>
         <translation>Filtr</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/FilterMenuButton.qml.cpp" line="216"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="604"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="633"/>
         <source>%1 (%2)</source>
         <comment>@option:check filter item with item count</comment>
         <translation>%1 (%2)</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/FilterMenuButton.qml.cpp" line="241"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="656"/>
         <source>Reset Filters</source>
         <comment>@action reset all filter checkboxes</comment>
         <translation>Zresetuj filtry</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="130"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="213"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="131"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="218"/>
         <source>Global animation defaults</source>
         <translation>Globalne domyślne ustawienia animacji</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="173"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="174"/>
         <source>Enable global animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="193"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="193"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="428"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="194"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/GapsSettingsCard.qml.cpp" line="277"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="608"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutManageCard.qml.cpp" line="41"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/QuickLayoutSlotsCard.qml.cpp" line="71"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ImportDropCard.qml.cpp" line="86"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="888"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="131"/>
         <source>Collapse</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="193"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="193"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="428"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/components/GlobalTimingDefaultsCard.qml.cpp" line="194"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/GapsSettingsCard.qml.cpp" line="277"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="608"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutManageCard.qml.cpp" line="41"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/QuickLayoutSlotsCard.qml.cpp" line="71"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ImportDropCard.qml.cpp" line="86"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="888"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="131"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="383"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="679"/>
         <source>Group:</source>
         <translation>Grupuj:</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="397"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="693"/>
         <source>Group by</source>
         <translation>Grupuj według</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="438"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="734"/>
         <source>Sort:</source>
         <translation>Sortuj:</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="452"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="748"/>
         <source>Sort by</source>
         <translation>Sortuj według</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="519"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="789"/>
         <source>Sort ascending</source>
         <translation>Sortuj rosnąco</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="519"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="789"/>
         <source>Sort descending</source>
         <translation>Sortuj malejąco</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="527"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="797"/>
         <source>Ascending</source>
         <translation>Rosnąco</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="527"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="797"/>
         <source>Descending</source>
         <translation>Malejąco</translation>
     </message>
@@ -11063,16 +11046,16 @@
         <translation>Środkowy</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="378"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="381"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="325"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="177"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="194"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="179"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="196"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/scrolling/ScrollingDragInsertCard.qml.cpp" line="137"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/scrolling/ScrollingFocusCard.qml.cpp" line="121"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/snapping/SnappingDragTriggerRow.qml.cpp" line="100"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/snapping/SnappingWindowBehaviorPage.qml.cpp" line="158"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/snapping/SnappingZoneSpanCard.qml.cpp" line="181"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="252"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="255"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/TilingBehaviorPage.qml.cpp" line="163"/>
         <source>Back</source>
         <translation>Wstecz</translation>
@@ -11253,45 +11236,38 @@
         <translation type="unfinished">%1, %2</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimatedBoxTrack.qml.cpp" line="23"/>
-        <source>Animation preview track</source>
-        <translation>Ścieżka podglądu animacji</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="395"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventState.qml.cpp" line="325"/>
         <source>Spring · ω=%1 · ζ=%2</source>
         <translation>Sprężyna · ω=%1 · ζ=%2</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="397"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="265"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="367"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventState.qml.cpp" line="327"/>
         <source>%1 · %2 ms</source>
         <comment>curve, then duration in milliseconds</comment>
         <translation>%1 · %2 ms</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="777"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="126"/>
         <source>Reset %1 to inherited</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="789"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="138"/>
         <source>Collapse %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="789"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="138"/>
         <source>Expand %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="790"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="139"/>
         <source>Expanded. Activate to collapse.</source>
         <translation>Rozwinięte. Uaktywnij, aby zwinąć.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="790"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventCard.qml.cpp" line="139"/>
         <source>Collapsed. Activate to expand.</source>
         <translation>Zwinięte. Uaktywnij, aby rozwinąć.</translation>
     </message>
@@ -11361,13 +11337,15 @@
         <translation>Bieżące: %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="145"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="184"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRow.qml.cpp" line="96"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="36"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="148"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="187"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSurfaceCard.qml.cpp" line="114"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="793"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1201"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1344"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1447"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1202"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1345"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1448"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionRow.qml.cpp" line="312"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/MatchLeafEditor.qml.cpp" line="274"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/ChainEditor.qml.cpp" line="71"/>
@@ -11376,132 +11354,140 @@
         <translation>(brak: %1)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="155"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRow.qml.cpp" line="94"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="41"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="158"/>
         <source>None</source>
         <comment>@item:inlistbox no shader pack</comment>
         <translation type="unfinished">Brak</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="200"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="349"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="511"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="203"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="353"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="515"/>
         <source>Overridden for this event</source>
         <translation>Zastąpione dla tego zdarzenia</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="204"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="207"/>
         <source>Following the inherited pack, with saved settings that no longer apply</source>
         <translation>Podąża za odziedziczoną paczką, z zapisanymi ustawieniami, które już nie obowiązują</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="207"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="210"/>
         <source>Following the inherited pack, with a preset and settings of its own</source>
         <translation>Podąża za odziedziczoną paczką, z własną nastawą i ustawieniami</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="209"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="212"/>
         <source>Following the inherited pack, with settings of its own</source>
         <translation>Podąża za odziedziczoną paczką, z własnymi ustawieniami</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="213"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="216"/>
         <source>Following the inherited pack, with a preset of its own</source>
         <translation>Podąża za odziedziczoną paczką, z własną nastawą</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="215"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="349"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="511"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="218"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="353"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="515"/>
         <source>Following the inherited value</source>
         <translation>Podąża za dziedziczoną wartością</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="244"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="248"/>
         <source>Spring · %1</source>
         <translation>Sprężyna · %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="245"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="249"/>
         <source>Spring · Custom</source>
         <translation>Sprężyna · własna</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="249"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="253"/>
         <source>%1 · %2</source>
         <comment>easing style, then direction</comment>
         <translation>%1 · %2</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="250"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="254"/>
         <source>Easing · Custom</source>
         <translation>Wygładzanie · własne</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="255"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="500"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="604"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="259"/>
         <source>ω=%1 · ζ=%2</source>
         <translation>ω=%1 · ζ=%2</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="256"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRow.qml.cpp" line="38"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="260"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="260"/>
         <source>%1 ms</source>
         <translation>%1 ms</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="365"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="369"/>
         <source>Revert curve to inherited</source>
         <translation>Przywróć dziedziczoną krzywą</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="301"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="192"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="305"/>
         <source>Customize…</source>
         <translation>Dostosuj…</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="302"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="306"/>
         <source>Customize curve for %1</source>
         <translation>Dostosuj krzywą dla %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="302"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="306"/>
         <source>Customize curve</source>
         <translation>Dostosuj krzywą</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="376"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="383"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="380"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="387"/>
         <source>Timing mode</source>
         <translation>Tryb czasowania</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="384"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="151"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="388"/>
         <source>Easing</source>
         <translation>Wygładzanie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="384"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="151"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="388"/>
         <source>Spring</source>
         <translation>Sprężyna</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="438"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="442"/>
         <source>A spring curve is set, so the duration has no effect. Change the curve in Global animation defaults, or switch to Advanced in the sidebar to change it for this event.</source>
         <translation>Ustawiono krzywą sprężyny, więc czas trwania nie ma znaczenia. Zmień krzywą w Globalnych domyślnych ustawieniach animacji lub przełącz się na Zaawansowane na pasku bocznym, aby zmienić ją dla tego zdarzenia.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="438"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="442"/>
         <source>A spring curve derives its own settle time from its parameters, so there is no duration to set. Switch the timing mode to Easing to use a duration.</source>
         <translation>Krzywa sprężyny wyznacza własny czas ustalenia na podstawie swoich parametrów, więc nie ma czasu trwania do ustawienia. Przełącz tryb czasowania na Wygładzanie, aby użyć czasu trwania.</translation>
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actions.cpp" line="389"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="469"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="206"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="220"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="473"/>
         <source>Duration</source>
         <translation>Czas trwania</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="478"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="219"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="482"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsGeneralPage.qml.cpp" line="142"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/WindowAppearancePage.qml.cpp" line="790"/>
         <source>ms</source>
@@ -11509,62 +11495,62 @@
         <translation>ms</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="527"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="531"/>
         <source>Revert duration to inherited</source>
         <translation>Przywróć dziedziczony czas trwania</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="556"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="560"/>
         <source>No shader for this event, and no inherited one either.</source>
         <translation>Brak shadera dla tego zdarzenia i brak odziedziczonego.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="557"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="561"/>
         <source>No shader pack. Set one below.</source>
         <translation>Brak paczki shaderów. Ustaw jedną poniżej.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="557"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="561"/>
         <source>No shader pack.</source>
         <translation>Brak paczki shaderów.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="574"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="677"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="578"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="681"/>
         <source>Revert shader to inherited</source>
         <translation>Przywróć shader do odziedziczonego</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="686"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="690"/>
         <source>Use no shader for this event</source>
         <translation>Nie używaj shadera dla tego zdarzenia</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="688"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="692"/>
         <source>Remove the shader pack</source>
         <translation>Usuń paczkę shaderów</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="689"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="693"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/ChainEditor.qml.cpp" line="236"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/workspaces/NamedWorkspacesPage.qml.cpp" line="557"/>
         <source>Remove %1</source>
         <translation>Usuń %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="807"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="816"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="811"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="820"/>
         <source>Set shader pack</source>
         <translation>Ustaw paczkę shaderów</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="815"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="819"/>
         <source>Select a pack…</source>
         <comment>@action:button</comment>
         <translation>Wybierz paczkę…</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="817"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationProfileEditor.qml.cpp" line="821"/>
         <source>Set the shader pack this event uses</source>
         <translation>Ustaw paczkę shaderów używaną przez to zdarzenie</translation>
     </message>
@@ -11599,6 +11585,7 @@
         <translation>Minimalna wysokość okna dla animacji</translation>
     </message>
     <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="241"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsGeneralPage.qml.cpp" line="73"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsGeneralPage.qml.cpp" line="85"/>
         <source>Multiple windows</source>
@@ -11610,225 +11597,207 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="95"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="302"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="43"/>
+        <source>%1, %2</source>
+        <comment>@label %1 is a setting, %2 is an animation event</comment>
+        <translation>%1, %2</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="145"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="153"/>
+        <source>Curve type</source>
+        <comment>@label:listbox easing or spring</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="165"/>
+        <source>Curve</source>
+        <comment>@label the curve of an animation</comment>
+        <translation type="unfinished">Krzywa</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="193"/>
+        <source>Customize the curve, %1</source>
+        <comment>@action:button %1 is an animation event</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="247"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsGeneralPage.qml.cpp" line="87"/>
         <source>All at once</source>
         <translation>Wszystkie naraz</translation>
     </message>
     <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="247"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsGeneralPage.qml.cpp" line="87"/>
         <source>One by one</source>
         <translation>Kolejno</translation>
     </message>
     <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="254"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsGeneralPage.qml.cpp" line="128"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsGeneralPage.qml.cpp" line="137"/>
         <source>Stagger delay</source>
         <translation>Opóźnienie kaskady</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="36"/>
-        <source>A set bundles your per-event animation packs and timing into one shareable JSON file. Applying a set merges into your current overrides. Events it doesn&apos;t cover are left unchanged.</source>
-        <translation>Zestaw łączy paczki animacji i czasowanie dla poszczególnych zdarzeń w jeden plik JSON do udostępniania. Zastosowanie zestawu scala go z bieżącymi zastąpieniami. Zdarzenia, których nie obejmuje, pozostają bez zmian.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="37"/>
-        <source>Capture every per-event animation pack and its timing as a named set.</source>
-        <translation>Przechwyć każdą paczkę animacji dla poszczególnych zdarzeń wraz z jej czasowaniem jako nazwany zestaw.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="44"/>
-        <source>Global</source>
-        <comment>@label motion event group</comment>
-        <translation>Globalne</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="46"/>
-        <source>Windows</source>
-        <comment>@label motion event group</comment>
-        <translation>Okna</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="48"/>
-        <source>Desktop</source>
-        <comment>@label motion event group</comment>
-        <translation>Pulpit</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="50"/>
-        <source>Editor</source>
-        <comment>@label motion event group</comment>
-        <translation>Edytor</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="52"/>
-        <source>OSDs</source>
-        <comment>@label motion event group</comment>
-        <translation>OSD</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="54"/>
-        <source>Popups</source>
-        <comment>@label motion event group</comment>
-        <translation>Okna wyskakujące</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="56"/>
-        <source>Panels</source>
-        <comment>@label motion event group</comment>
-        <translation>Panele</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="58"/>
-        <source>Scrolling strip</source>
-        <comment>@label motion event group</comment>
-        <translation>Pas przewijania</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="60"/>
-        <source>Desktop shell</source>
-        <comment>@label motion event group</comment>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="267"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventRows.qml.cpp" line="278"/>
+        <source>Shader pack</source>
+        <comment>@label:listbox</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="62"/>
-        <source>Widgets</source>
-        <comment>@label motion event group</comment>
-        <translation>Widżety</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="64"/>
-        <source>Cursor</source>
-        <comment>@label motion event group</comment>
-        <translation>Kursor</translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="71"/>
-        <source>%n Override</source>
-        <translation>
-            <numerusform>%n zastąpienie</numerusform>
-            <numerusform>%n zastąpienia</numerusform>
-            <numerusform>%n zastąpień</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionSetsPage.qml.cpp" line="74"/>
-        <source>“%1” will replace every per-event override it covers. The change is not saved yet, so Discard still undoes it.</source>
-        <translation>„%1” zastąpi każde zastąpienie dla poszczególnych zdarzeń, które obejmuje. Zmiana nie jest jeszcze zapisana, więc Odrzuć nadal ją cofa.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="173"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="163"/>
         <source>Shown</source>
         <translation>Pokazane</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="183"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="171"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="222"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="234"/>
         <source>Hidden</source>
         <translation>Ukryte</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="148"/>
-        <source>Delete preset?</source>
-        <translation>Usunąć nastawę?</translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="28"/>
+        <source>Spring, %1</source>
+        <comment>@info %1 is the numbers of the curve</comment>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="149"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="353"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="30"/>
+        <source>Elastic, %1</source>
+        <comment>@info %1 is the numbers of the curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="32"/>
+        <source>Bounce, %1</source>
+        <comment>@info %1 is the numbers of the curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="61"/>
+        <source>Included</source>
+        <comment>@title:group the curves of the app</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="69"/>
+        <source>Linear</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished">Liniowa</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="73"/>
+        <source>Sine</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="77"/>
+        <source>Quad</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="81"/>
+        <source>Cubic</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="85"/>
+        <source>Quart</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="89"/>
+        <source>Quint</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="93"/>
+        <source>Expo</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="97"/>
+        <source>Circular</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="101"/>
+        <source>Back</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished">Wstecz</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="105"/>
+        <source>Elastic</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished">Elastyczna</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="109"/>
+        <source>Bounce</source>
+        <comment>@item easing curve</comment>
+        <translation type="unfinished">Odbicie</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="123"/>
+        <source>Springs</source>
+        <comment>@title:group the spring curves of the app</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="151"/>
+        <source>Mine</source>
+        <comment>@title:group the curves of the user</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="173"/>
+        <source>Delete curve?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="174"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="318"/>
         <source>“%1” will be permanently removed.</source>
         <translation>„%1” zostanie trwale usunięty.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="183"/>
-        <source>Easing presets</source>
-        <translation>Nastawy wygładzania</translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="193"/>
+        <source>In</source>
+        <comment>@label the slow part of a curve is at the start</comment>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="230"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="315"/>
-        <source>Curve preview for %1</source>
-        <translation>Podgląd krzywej dla %1</translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="193"/>
+        <source>Out</source>
+        <comment>@label the slow part of a curve is at the end</comment>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="239"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="328"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="474"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="565"/>
-        <source>Use %1 as default</source>
-        <translation>Użyj %1 jako domyślnej</translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="193"/>
+        <source>In and out</source>
+        <comment>@label a curve is slow at the start and at the end</comment>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="240"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="329"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="475"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="566"/>
-        <source>Use as default</source>
-        <translation>Użyj jako domyślne</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="355"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="592"/>
-        <source>★ %1</source>
-        <comment>marks a user-created preset</comment>
-        <translation>★ %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="358"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="595"/>
-        <source>User preset %1</source>
-        <translation>Własna nastawa %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="339"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="576"/>
-        <source>Delete preset %1</source>
-        <translation>Usuń nastawę %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="396"/>
-        <source>No custom easing presets yet. Use “Save as preset…” in the curve editor to create one.</source>
-        <translation>Nie ma jeszcze żadnych własnych nastaw wygładzania. Użyj „Zapisz jako nastawę…” w edytorze krzywej, aby ją utworzyć.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="418"/>
-        <source>Spring presets</source>
-        <translation>Nastawy sprężyn</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="465"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="552"/>
-        <source>Spring preview for %1</source>
-        <translation>Podgląd sprężyny dla %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="633"/>
-        <source>No custom spring presets yet. Use “Save as preset…” in the curve editor to create one.</source>
-        <translation>Nie ma jeszcze żadnych własnych nastaw sprężystości. Użyj „Zapisz jako nastawę…” w edytorze krzywej, aby ją utworzyć.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsShadersPage.qml.cpp" line="34"/>
-        <source>Browse installed animation shaders. Assign shaders to specific events using the shader picker on any per-event sub-page (Window, Zone, OSD, etc.).</source>
-        <translation>Przeglądaj zainstalowane shadery animacji. Przypisuj shadery do konkretnych zdarzeń za pomocą wybieraka shaderów na dowolnej podstronie zdarzeń (Okno, Strefa, OSD itd.).</translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsShadersPage.qml.cpp" line="40"/>
-        <source>Used in %n event</source>
-        <comment>@info shader usage section header (animations)</comment>
-        <translation>
-            <numerusform>Używany w %n zdarzeniu</numerusform>
-            <numerusform>Używany w %n zdarzeniach</numerusform>
-            <numerusform>Używany w %n zdarzeniach</numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsShadersPage.qml.cpp" line="43"/>
-        <source>%n event</source>
-        <comment>@info shader usage chip (animations)</comment>
-        <translation>
-            <numerusform>%n zdarzenie</numerusform>
-            <numerusform>%n zdarzenia</numerusform>
-            <numerusform>%n zdarzeń</numerusform>
-        </translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="256"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="285"/>
+        <source>Delete %1</source>
+        <comment>@action:button %1 is the name of a curve or a set</comment>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShellPage.qml.cpp" line="23"/>
@@ -11907,199 +11876,221 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="130"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="115"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="109"/>
+        <source>Same as all windows</source>
+        <comment>@info an animation event has the values of its group</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="127"/>
         <source>New layout</source>
         <translation>Nowy układ</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="142"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="138"/>
         <source>Window dragging animation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="155"/>
-        <source>Drag shaders are physics driven and follow the pointer until you release the window.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="159"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="152"/>
         <source>Dragged windows</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="171"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="162"/>
         <source>Scrolling motion animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="184"/>
-        <source>Strip moves animates the whole strip, and Tab changes animates a tab replacing another in its column.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="188"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="177"/>
         <source>Strip moves</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="193"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="181"/>
         <source>Tab changes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="205"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="192"/>
         <source>Side panel motion animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="221"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="206"/>
         <source>All side panels</source>
         <translation>Wszystkie panele boczne</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="226"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="208"/>
+        <source>Same as all side panels</source>
+        <comment>@info an animation event has the values of its group</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="212"/>
         <source>Slide in</source>
         <translation>Wsunięcie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="231"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="216"/>
         <source>Slide out</source>
         <translation>Wysunięcie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="236"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="319"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="220"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="291"/>
         <source>Fade in</source>
         <translation>Pojawienie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="241"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="324"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="224"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="295"/>
         <source>Fade out</source>
         <translation>Zanikanie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="253"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="235"/>
         <source>Control motion animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="269"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="249"/>
         <source>All controls</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="274"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="251"/>
+        <source>Same as all controls</source>
+        <comment>@info an animation event has the values of its group</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="255"/>
         <source>Hover</source>
         <translation>Najechanie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="279"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="259"/>
         <source>Press</source>
         <translation>Naciśnięcie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="284"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="263"/>
         <source>Switch on</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="289"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="267"/>
         <source>Switch off</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="294"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="271"/>
         <source>Badge shows</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="299"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="275"/>
         <source>Badge hides</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="304"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="279"/>
         <source>Badge pulses</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="329"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="299"/>
         <source>New order</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="334"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="303"/>
         <source>Row opens</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="339"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="307"/>
         <source>Row closes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="354"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="319"/>
         <source>Size under pointer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="359"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="320"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="326"/>
+        <source>Same as color under pointer</source>
+        <comment>@info an animation event has the values of another event</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="325"/>
         <source>Border under pointer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="364"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="331"/>
         <source>Flash on layout change</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="369"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="335"/>
         <source>Pointer over a control</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="374"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="341"/>
         <source>Pointer click</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="386"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="354"/>
         <source>Layout editor motion animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="402"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="368"/>
         <source>All layout editor events</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="407"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="370"/>
+        <source>Same as all layout editor events</source>
+        <comment>@info an animation event has the values of its group</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="374"/>
         <source>Fill into a zone</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="412"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="378"/>
         <source>Fill out of a zone</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="417"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="382"/>
         <source>Drag to a new size</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="309"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="283"/>
         <source>Tint</source>
         <translation>Zabarwienie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="314"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="287"/>
         <source>Dim</source>
         <translation>Przyciemnienie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="344"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="311"/>
         <source>Progress</source>
         <translation>Postęp</translation>
     </message>
@@ -12109,12 +12100,12 @@
         <translation>Wszystkie okna</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="120"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="119"/>
         <source>Placed</source>
         <translation>Umieszczone</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="125"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="123"/>
         <source>Released</source>
         <translation>Zwolnione</translation>
     </message>
@@ -12141,159 +12132,153 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="103"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="93"/>
         <source>Window transition animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="124"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="113"/>
         <source>Opened</source>
         <translation>Otwarte</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="129"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="117"/>
         <source>Closed</source>
         <translation>Zamknięte</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="152"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="143"/>
         <source>On-screen display transition animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="168"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="157"/>
         <source>All on-screen displays</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="178"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="159"/>
+        <source>Same as all on-screen displays</source>
+        <comment>@info an animation event has the values of its group</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="167"/>
         <source>Shown again</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="195"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="182"/>
         <source>Overlay transition animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="211"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="196"/>
         <source>All overlays</source>
         <translation>Wszystkie nakładki</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="216"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="198"/>
+        <source>Same as all overlays</source>
+        <comment>@info an animation event has the values of its group</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="202"/>
         <source>Drag selector shown</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="221"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="206"/>
         <source>Drag selector hidden</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="226"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="210"/>
         <source>Layout picker shown</source>
         <translation>Pokazano wybierak układów</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="231"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="214"/>
         <source>Layout picker hidden</source>
         <translation>Ukryto wybierak układów</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="236"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="218"/>
         <source>Window picker shown</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="241"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="222"/>
         <source>Window picker hidden</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="246"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="226"/>
         <source>Shortcut list shown</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="251"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="230"/>
         <source>Shortcut list hidden</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="263"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="241"/>
         <source>Workspace transition animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="279"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="255"/>
         <source>All workspaces</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="284"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="257"/>
+        <source>Same as all workspaces</source>
+        <comment>@info an animation event has the values of its group</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="261"/>
         <source>Workspace changes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="289"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="265"/>
         <source>Desktop shows</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="301"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="276"/>
         <source>Shell transition animations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="314"/>
-        <source>Window shaders do not apply to shell surfaces. The desktop shell animates them until you pick a shader.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="318"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="290"/>
         <source>All shell surfaces</source>
         <comment>@item the category root card that every shell surface inherits from</comment>
         <translation>Wszystkie powierzchnie powłoki</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="323"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="292"/>
+        <source>Same as all shell surfaces</source>
+        <comment>@info an animation event has the values of its group</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="296"/>
         <source>Bar popup shown</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="328"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsTransitionsPage.qml.cpp" line="300"/>
         <source>Bar popup hidden</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="53"/>
-        <source>Customize curve for %1</source>
-        <comment>@title:window</comment>
-        <translation>Dostosuj krzywą dla %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="53"/>
-        <source>Customize curve</source>
-        <comment>@title:window</comment>
-        <translation>Dostosuj krzywą</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="291"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="523"/>
-        <source>Preset</source>
-        <translation>Nastawa</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="298"/>
-        <source>Easing preset</source>
-        <translation>Nastawa wygładzania</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="299"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="531"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="297"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="303"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="233"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="239"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RuleStartPicker.qml.cpp" line="61"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/scrolling/ScrollingZoneSelectorPage.qml.cpp" line="688"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/snapping/SnappingZoneSelectorPage.qml.cpp" line="870"/>
@@ -12301,193 +12286,100 @@
         <translation>Własne</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="363"/>
-        <source>Easing direction</source>
-        <translation>Kierunek wygładzania</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="407"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="415"/>
-        <source>Overshoot</source>
-        <translation>Przeskok</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="407"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="415"/>
-        <source>Amplitude</source>
-        <translation>Amplituda</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="445"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="451"/>
-        <source>Period</source>
-        <translation>Okres</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="476"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="482"/>
-        <source>Bounces</source>
-        <translation>Odbicia</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="530"/>
-        <source>Spring preset</source>
-        <translation>Nastawa sprężyny</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="572"/>
-        <source>Speed (ω)</source>
-        <translation>Prędkość (ω)</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="578"/>
-        <source>Speed</source>
-        <translation>Prędkość</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="600"/>
-        <source>Damping ratio (ζ)</source>
-        <translation>Współczynnik tłumienia (ζ)</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="606"/>
-        <source>Damping ratio</source>
-        <translation>Współczynnik tłumienia</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="191"/>
-        <source>Save as preset…</source>
-        <translation>Zapisz jako nastawę…</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="192"/>
-        <source>Save current curve as preset</source>
-        <translation>Zapisz bieżącą krzywą jako nastawę</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="208"/>
-        <source>Preset name</source>
-        <translation>Nazwa nastawy</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="209"/>
-        <source>Preset name…</source>
-        <translation>Nazwa nastawy…</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="232"/>
-        <source>Save preset</source>
-        <translation>Zapisz nastawę</translation>
-    </message>
-    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="130"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="332"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="856"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="1061"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="423"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="234"/>
         <source>Save</source>
         <translation>Zapisz</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="242"/>
-        <source>Cancel saving preset</source>
-        <translation>Anuluj zapisywanie nastawy</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="55"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="54"/>
         <source>Linear</source>
         <translation>Liniowa</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="59"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="180"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="58"/>
         <source>Gentle (Sine)</source>
         <translation>Łagodna (sinusoidalna)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="63"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="184"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="62"/>
         <source>Smooth (Quad)</source>
         <translation>Gładka (kwadratowa)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="67"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="176"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="66"/>
         <source>Standard (Cubic)</source>
         <translation>Standardowa (sześcienna)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="71"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="188"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="70"/>
         <source>Snappy (Quart)</source>
         <translation>Dynamiczna (czwartego stopnia)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="75"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="192"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="74"/>
         <source>Sharp (Quint)</source>
         <translation>Ostra (piątego stopnia)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="79"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="196"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="78"/>
         <source>Aggressive (Expo)</source>
         <translation>Agresywna (wykładnicza)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="83"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="82"/>
         <source>Circular (Circ)</source>
         <translation>Kołowa</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="87"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="200"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="86"/>
         <source>Overshoot (Back)</source>
         <translation>Przeskok (wsteczna)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="91"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="204"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="90"/>
         <source>Elastic</source>
         <translation>Elastyczna</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="95"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="208"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="94"/>
         <source>Bounce</source>
         <translation>Odbicie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="101"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="100"/>
         <source>Ease In</source>
         <translation>Przyspieszenie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="105"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="104"/>
         <source>Ease Out</source>
         <translation>Zwolnienie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="109"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="108"/>
         <source>Ease In-Out</source>
         <translation>Przyspieszenie i zwolnienie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="216"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="174"/>
         <source>Snappy</source>
         <translation>Dynamiczna</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="221"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="179"/>
         <source>Smooth</source>
         <translation>Gładka</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="226"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="184"/>
         <source>Bouncy</source>
         <translation>Sprężysta</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="355"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurvePresets.qml.cpp" line="291"/>
         <source>Spring (%1, %2)</source>
         <translation>Sprężyna (%1, %2)</translation>
     </message>
@@ -12495,31 +12387,6 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveThumbnail.qml.cpp" line="41"/>
         <source>Curve preview</source>
         <translation>Podgląd krzywej</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/EasingPreview.qml.cpp" line="246"/>
-        <source>Animation easing curve editor</source>
-        <translation>Edytor krzywej wygładzania animacji</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/EasingPreview.qml.cpp" line="248"/>
-        <source>Drag the control points to customize the animation curve. Click to replay the preview.</source>
-        <translation>Przeciągaj punkty kontrolne, aby dostosować krzywą animacji. Kliknij, aby odtworzyć podgląd ponownie.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/EasingPreview.qml.cpp" line="583"/>
-        <source>Drag control points to customize the animation curve. Click to replay.</source>
-        <translation>Przeciągaj punkty kontrolne, aby dostosować krzywą animacji. Kliknij, aby odtworzyć ponownie.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/EasingPreview.qml.cpp" line="583"/>
-        <source>Click to replay the animation preview.</source>
-        <translation>Kliknij, aby odtworzyć podgląd animacji ponownie.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/EasingPreview.qml.cpp" line="519"/>
-        <source>Drag to adjust easing curve control points</source>
-        <translation>Przeciągnij, aby dostosować punkty kontrolne krzywej wygładzania</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/InertAnimationEventChip.qml.cpp" line="113"/>
@@ -12535,41 +12402,6 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/InertAnimationEventChip.qml.cpp" line="96"/>
         <source>Rules match windows, and this event does not belong to a window, so this action never runs. Set the animation for this event on the Animations pages instead, where it applies everywhere.</source>
         <translation>Reguły dopasowują się do okien, a to zdarzenie nie należy do okna, więc to działanie nigdy nie zadziała. Ustaw animację tego zdarzenia na stronach animacji, gdzie obowiązuje wszędzie.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/SpringPreview.qml.cpp" line="63"/>
-        <source>bouncy</source>
-        <translation>sprężysta</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/SpringPreview.qml.cpp" line="65"/>
-        <source>snappy</source>
-        <translation>dynamiczna</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/SpringPreview.qml.cpp" line="67"/>
-        <source>critical</source>
-        <translation>krytyczna</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/SpringPreview.qml.cpp" line="69"/>
-        <source>overdamped</source>
-        <translation>nadmiernie tłumiona</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/SpringPreview.qml.cpp" line="71"/>
-        <source>spring(%1, ~%2ms)</source>
-        <translation>sprężyna(%1, ~%2ms)</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/SpringPreview.qml.cpp" line="90"/>
-        <source>Spring animation preview</source>
-        <translation>Podgląd animacji sprężyny</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/SpringPreview.qml.cpp" line="259"/>
-        <source>Click to replay spring animation</source>
-        <translation>Kliknij, aby odtworzyć animację sprężyny ponownie</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/StockAnimationConflictChip.qml.cpp" line="67"/>
@@ -12630,97 +12462,6 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationPopupsPage.qml.cpp" line="21"/>
         <source>All Popups</source>
         <translation>Wszystkie okna wyskakujące</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="23"/>
-        <source>A set bundles your per-surface pack chains into one shareable JSON file. Applying a set merges into your current decoration. Surfaces it doesn&apos;t cover are left unchanged.</source>
-        <translation>Zestaw łączy łańcuchy paczek dla poszczególnych powierzchni w jeden plik JSON do udostępniania. Zastosowanie zestawu scala go z bieżącą dekoracją. Powierzchnie, których nie obejmuje, pozostają bez zmian.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="24"/>
-        <source>Capture every per-surface override as a named set.</source>
-        <translation>Przechwyć każde zastąpienie dla poszczególnych powierzchni jako nazwany zestaw.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="33"/>
-        <source>Windows</source>
-        <comment>@label decoration surface group</comment>
-        <translation>Okna</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="35"/>
-        <source>OSDs</source>
-        <comment>@label decoration surface group</comment>
-        <translation>OSD</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="37"/>
-        <source>Popups</source>
-        <comment>@label decoration surface group</comment>
-        <translation>Okna wyskakujące</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="39"/>
-        <source>Desktop shell</source>
-        <comment>@label decoration surface group</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="41"/>
-        <source>Pointer</source>
-        <comment>@label decoration surface group</comment>
-        <translation>Wskaźnik</translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="48"/>
-        <source>%n Surface</source>
-        <translation>
-            <numerusform>%n powierzchnia</numerusform>
-            <numerusform>%n powierzchnie</numerusform>
-            <numerusform>%n powierzchni</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationSetsPage.qml.cpp" line="51"/>
-        <source>“%1” will replace the decoration on every surface it covers. The change is not saved yet, so Discard still undoes it.</source>
-        <translation>„%1” zastąpi dekorację na każdej powierzchni, którą obejmuje. Zmiana nie jest jeszcze zapisana, więc Odrzuć nadal ją cofa.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShadersPage.qml.cpp" line="38"/>
-        <source>Browse installed decoration packs. Stack packs onto a surface&apos;s chain from the Windows, OSDs, Popups, Shell, and Pointer pages.</source>
-        <translation>Przeglądaj zainstalowane paczki dekoracji. Dodawaj paczki do łańcucha powierzchni na stronach Okna, OSD, Okna wyskakujące, Powłoka i Wskaźnik.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShadersPage.qml.cpp" line="46"/>
-        <source>Surface</source>
-        <comment>@item decoration pack family (windows, OSDs, popups, shell)</comment>
-        <translation>Powierzchnia</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShadersPage.qml.cpp" line="51"/>
-        <source>Pointer</source>
-        <comment>@item decoration pack family (the mouse pointer)</comment>
-        <translation>Wskaźnik</translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShadersPage.qml.cpp" line="58"/>
-        <source>Used in %n place</source>
-        <comment>@info shader usage section header (decoration)</comment>
-        <translation>
-            <numerusform>Używany w %n miejscu</numerusform>
-            <numerusform>Używany w %n miejscach</numerusform>
-            <numerusform>Używany w %n miejscach</numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShadersPage.qml.cpp" line="61"/>
-        <source>%n place</source>
-        <comment>@info shader usage chip (decoration)</comment>
-        <translation>
-            <numerusform>%n miejsce</numerusform>
-            <numerusform>%n miejsca</numerusform>
-            <numerusform>%n miejsc</numerusform>
-        </translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/decoration/DecorationShellPage.qml.cpp" line="18"/>
@@ -13495,14 +13236,14 @@
         <translation>Czy na pewno chcesz usunąć „%1”?</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsPresetsPage.qml.cpp" line="150"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutBrowserPage.qml.cpp" line="791"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutContextMenu.qml.cpp" line="337"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutContextMenu.qml.cpp" line="386"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryCurvesTab.qml.cpp" line="175"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="319"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="597"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="1200"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="477"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="354"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="479"/>
         <source>Delete</source>
         <translation>Usuń</translation>
     </message>
@@ -13605,7 +13346,7 @@
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutContextMenu.qml.cpp" line="70"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="77"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="717"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="720"/>
         <source>Aspect Ratio</source>
         <translation>Proporcje</translation>
     </message>
@@ -13727,7 +13468,7 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="81"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="82"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutFilterBar.qml.cpp" line="83"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="143"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="146"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RuleEditorBody.qml.cpp" line="304"/>
         <source>Priority</source>
         <translation>Priorytet</translation>
@@ -13780,7 +13521,7 @@
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutGridDelegate.qml.cpp" line="75"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaysAssignmentsPage.qml.cpp" line="115"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1326"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1327"/>
         <source>Unnamed Layout</source>
         <translation>Nienazwany układ</translation>
     </message>
@@ -13942,7 +13683,6 @@
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutManageCard.qml.cpp" line="187"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ImportDropCard.qml.cpp" line="143"/>
         <source>Open Folder</source>
         <translation>Otwórz folder</translation>
     </message>
@@ -14009,50 +13749,50 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="34"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="37"/>
         <source>Blank Canvas</source>
         <translation>Puste płótno</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="36"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="39"/>
         <source>Start from scratch in the editor</source>
         <translation>Zacznij od zera w edytorze</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="50"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="53"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="900"/>
         <source>Columns</source>
         <translation>Kolumny</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="52"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="55"/>
         <source>Two equal vertical columns</source>
         <translation>Dwie równe kolumny pionowe</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="75"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="78"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/screens/VirtualScreensPage.qml.cpp" line="936"/>
         <source>Rows</source>
         <translation>Wiersze</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="77"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="80"/>
         <source>Two equal horizontal rows</source>
         <translation>Dwa równe wiersze poziome</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="102"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="105"/>
         <source>2×2 equal quadrants</source>
         <translation>2×2 równe ćwiartki</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="145"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="148"/>
         <source>Large main + secondary stack</source>
         <translation>Duże okno główne + stos pomocniczy</translation>
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/search/searchproviders.cpp" line="220"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="177"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="180"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/scrolling/ScrollingFocusCard.qml.cpp" line="33"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/snapping/SnappingFocusCard.qml.cpp" line="22"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/TilingFocusCard.qml.cpp" line="22"/>
@@ -14060,83 +13800,83 @@
         <translation>Uaktywnienie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="179"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="182"/>
         <source>Center panel + side panels</source>
         <translation>Panel środkowy + panele boczne</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="288"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="291"/>
         <source>My %1 Layout</source>
         <translation>Mój układ %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="374"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="377"/>
         <source>New Layout</source>
         <comment>@title:window</comment>
         <translation>Nowy układ</translation>
     </message>
     <message>
         <location filename="phosphor-engine-libs/libs/phosphor-placement-settings/src/rules/ruleauthoring_actions.cpp" line="149"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="406"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="270"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="409"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="274"/>
         <source>Template</source>
         <translation>Szablon</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="406"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="270"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="409"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="274"/>
         <source>Configure</source>
         <translation>Konfiguruj</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="452"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="302"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="455"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="306"/>
         <source>Choose a starting point</source>
         <translation>Wybierz punkt startowy</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="600"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="433"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="603"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="437"/>
         <source>Double-click a template to skip ahead</source>
         <translation>Kliknij dwukrotnie szablon, aby przejść dalej</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="673"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="676"/>
         <source>Layout Name</source>
         <translation>Nazwa układu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="686"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="689"/>
         <source>My Layout</source>
         <translation>Mój układ</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="688"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="691"/>
         <source>Layout name</source>
         <translation>Nazwa układu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="729"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="732"/>
         <source>Aspect ratio</source>
         <translation>Proporcje</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="223"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="226"/>
         <source>Any</source>
         <translation>Dowolne</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="744"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="747"/>
         <source>This layout is offered on every monitor</source>
         <translation>Ten układ jest dostępny na każdym ekranie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="765"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="768"/>
         <source>Open in editor after creation</source>
         <translation>Otwórz w edytorze po utworzeniu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="375"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="378"/>
         <source>Create Layout</source>
         <translation>Utwórz układ</translation>
     </message>
@@ -14220,30 +13960,6 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/QuickLayoutSlotsCard.qml.cpp" line="159"/>
         <source>Clear layout for quick shortcut %1</source>
         <translation>Wyczyść układ dla szybkiego skrótu %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaySetsPage.qml.cpp" line="37"/>
-        <source>A set bundles your zone overlay shader assignments into one shareable JSON file. Applying a set merges into your current assignments. Layouts it doesn&apos;t cover are left unchanged.</source>
-        <translation>Zestaw łączy przypisania shaderów nakładki stref w jeden plik JSON do udostępniania. Zastosowanie zestawu scala go z bieżącymi przypisaniami. Układy, których nie obejmuje, pozostają bez zmian.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaySetsPage.qml.cpp" line="38"/>
-        <source>Capture the global default and every per-layout override as a named set.</source>
-        <translation>Przechwyć globalne domyślne i każde zastąpienie dla poszczególnych układów jako nazwany zestaw.</translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaySetsPage.qml.cpp" line="49"/>
-        <source>%n Assignment</source>
-        <translation>
-            <numerusform>%n przypisanie</numerusform>
-            <numerusform>%n przypisania</numerusform>
-            <numerusform>%n przypisań</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaySetsPage.qml.cpp" line="52"/>
-        <source>“%1” will replace the overlay shader on everything it covers. The change is not saved yet, so Discard still undoes it.</source>
-        <translation>„%1” zastąpi shader nakładki we wszystkim, co obejmuje. Zmiana nie jest jeszcze zapisana, więc Odrzuć nadal ją cofa.</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlayShaderAssignmentCard.qml.cpp" line="184"/>
@@ -14366,32 +14082,6 @@
         <translation>Globalne domyślne dotyczy każdego układu. Każda karta układu może je zastąpić. Aby zainstalować więcej paczek, przejdź na stronę Shadery w Bibliotece.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaysLibraryPage.qml.cpp" line="41"/>
-        <source>Browse the zone overlay shaders you have installed. To assign one, either as the global default or for a single layout, go to Overlays → Layouts.</source>
-        <comment>@info banner on the overlay shader browser</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaysLibraryPage.qml.cpp" line="47"/>
-        <source>Used by %n layout</source>
-        <comment>@info shader usage section header (snapping overlay)</comment>
-        <translation>
-            <numerusform>Używany przez %n układ</numerusform>
-            <numerusform>Używany przez %n układy</numerusform>
-            <numerusform>Używany przez %n układów</numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaysLibraryPage.qml.cpp" line="50"/>
-        <source>%n layout</source>
-        <comment>@info shader usage chip (snapping overlay)</comment>
-        <translation>
-            <numerusform>%n układ</numerusform>
-            <numerusform>%n układy</numerusform>
-            <numerusform>%n układów</numerusform>
-        </translation>
-    </message>
-    <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="53"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="65"/>
         <source>Defaults</source>
@@ -14404,12 +14094,6 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="1004"/>
         <source>Profile name</source>
         <translation>Nazwa profilu</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="463"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="203"/>
-        <source>Description (optional)…</source>
-        <translation>Opis (opcjonalny)…</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/profiles/ProfilesPage.qml.cpp" line="893"/>
@@ -14889,14 +14573,14 @@
         <translation>Wybierz zdarzenie…</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="995"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="996"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/ChainEditor.qml.cpp" line="335"/>
         <source>Add a pack…</source>
         <comment>@action:button</comment>
         <translation>Dodaj paczkę…</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1202"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionParamEditors.qml.cpp" line="1203"/>
         <source>Choose a shader…</source>
         <translation>Wybierz shader…</translation>
     </message>
@@ -14979,21 +14663,21 @@
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionPresetEditor.qml.cpp" line="74"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="83"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="89"/>
         <source>None</source>
         <comment>@item:inlistbox no shader preset</comment>
         <translation>Brak</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionPresetEditor.qml.cpp" line="83"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="92"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="98"/>
         <source>Missing preset</source>
         <comment>@item:inlistbox preset that no longer exists</comment>
         <translation>Brakująca nastawa</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/ActionPresetEditor.qml.cpp" line="96"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="217"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="227"/>
         <source>Shader preset</source>
         <comment>@label:listbox</comment>
         <translation>Nastawa shadera</translation>
@@ -15036,42 +14720,42 @@
         <translation>Usuń to działanie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="174"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="190"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="176"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="192"/>
         <source>New Rule</source>
         <comment>@title:window</comment>
         <translation>Nowa reguła</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="41"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="42"/>
         <source>Starting point</source>
         <translation>Punkt startowy</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="41"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="42"/>
         <source>Conditions and actions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="175"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="191"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="177"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="193"/>
         <source>Add rule</source>
         <translation>Dodaj regułę</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="282"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="284"/>
         <source>Discard the changes?</source>
         <comment>@title:window</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="283"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="285"/>
         <source>The new rule and your edits go away.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="284"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="488"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="286"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="490"/>
         <source>Discard</source>
         <translation>Odrzuć</translation>
     </message>
@@ -15526,58 +15210,58 @@
         <translation>Nie udało się zapisać reguł.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="464"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="466"/>
         <source>Replace the rules in the file?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="465"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="467"/>
         <source>The file changed while you edited. Your rules replace the changes in the file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="466"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="381"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="304"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="468"/>
         <source>Replace</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="475"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="477"/>
         <source>Delete the rule %1?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="476"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="478"/>
         <source>You cannot get it back.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="486"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="488"/>
         <source>Discard incomplete edits?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="487"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="489"/>
         <source>This rule keeps its last valid values.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="535"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="537"/>
         <source>The file of the rules changed while you edited. Apply replaces the changes in the file.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="543"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="545"/>
         <source>Reload file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="527"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="529"/>
         <source>The daemon is not running. Rules cannot be loaded or saved until it starts.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="538"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="540"/>
         <source>Save anyway</source>
         <translation>Zapisz mimo to</translation>
     </message>
@@ -15651,7 +15335,7 @@
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RuleListPane.qml.cpp" line="248"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="577"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="579"/>
         <source>New rule</source>
         <translation>Nowa reguła</translation>
     </message>
@@ -15662,7 +15346,7 @@
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RuleDetailPane.qml.cpp" line="213"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="573"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/RulesPage.qml.cpp" line="575"/>
         <source>No rules yet</source>
         <translation>Brak reguł</translation>
     </message>
@@ -16969,104 +16653,161 @@
         <translation>Krok przewijania widoku</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="193"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="199"/>
         <source>New Tab</source>
         <comment>@title arriving tab in the animation preview</comment>
         <translation>Nowa karta</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="462"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/DecorationPreviewPane.qml.cpp" line="74"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackPreview.qml.cpp" line="221"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PointerPreviewPane.qml.cpp" line="64"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="468"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackPreview.qml.cpp" line="222"/>
         <source>This pack&apos;s shader did not compile.</source>
         <comment>@info:placeholder shader preview</comment>
         <translation>Nie udało się skompilować shadera tej paczki.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="462"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/DecorationPreviewPane.qml.cpp" line="74"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackPreview.qml.cpp" line="224"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="468"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackPreview.qml.cpp" line="225"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementPreviewPlaceholder.qml.cpp" line="15"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PointerPreviewPane.qml.cpp" line="64"/>
         <source>Preview unavailable</source>
         <comment>@info:placeholder shader preview</comment>
         <translation>Podgląd niedostępny</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="483"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="490"/>
         <source>Previewing a desktop switch, there and back, on stand-in desktops.</source>
         <comment>@info animation preview caption</comment>
         <translation>Podgląd przełączenia pulpitu tam i z powrotem na zastępczych pulpitach.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="485"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="492"/>
         <source>Previewing a window move on a sample window.</source>
         <comment>@info animation preview caption</comment>
         <translation>Podgląd przeniesienia okna na przykładowym oknie.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="487"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="494"/>
         <source>Previewing a window being dragged back and forth.</source>
         <comment>@info animation preview caption</comment>
         <translation>Podgląd okna przeciąganego w tę i z powrotem.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="489"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="496"/>
         <source>Previewing a tab switch between two sample windows.</source>
         <comment>@info animation preview caption</comment>
         <translation>Podgląd przełączenia karty między dwoma przykładowymi oknami.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="491"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="498"/>
         <source>Previewing a scroll settling on a stand-in strip.</source>
         <comment>@info animation preview caption</comment>
         <translation>Podgląd przewijania zatrzymującego się na zastępczym pasie.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="493"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="500"/>
         <source>Previewing open, minimize, restore and close on a sample window.</source>
         <comment>@info animation preview caption</comment>
         <translation>Podgląd otwarcia, minimalizacji, przywrócenia i zamknięcia na przykładowym oknie.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="508"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/DecorationPreviewPane.qml.cpp" line="112"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="561"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/AnimationPreviewPane.qml.cpp" line="515"/>
         <source>This pack reacts to audio. Turn on Audio spectrum in General settings to see it move.</source>
         <comment>@info shader preview limitation</comment>
         <translation>Ta paczka reaguje na dźwięk. Włącz Widmo dźwięku w ustawieniach ogólnych, aby zobaczyć tę paczkę w ruchu.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/DecorationPreviewPane.qml.cpp" line="97"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="529"/>
         <source>Focused</source>
         <comment>@option:check decoration preview</comment>
         <translation>Uaktywnione</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/DecorationPreviewPane.qml.cpp" line="105"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="286"/>
+        <source>No preset</source>
+        <comment>@item:inlistbox</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="383"/>
+        <source>%1, version %2.</source>
+        <comment>@info the author and the version of a pack</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="385"/>
+        <source>%1.</source>
+        <comment>@info the author of a pack</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="387"/>
+        <source>Version %1.</source>
+        <comment>@info the version of a pack</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="389"/>
+        <source>Used by %1.</source>
+        <comment>@info %1 is a list of places</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="459"/>
+        <source>The shader of this pack did not compile</source>
+        <comment>@info shader preview</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="504"/>
+        <source>The desktop changes to the next one and back</source>
+        <comment>@info animation preview caption</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="506"/>
+        <source>A window moves to a new place</source>
+        <comment>@info animation preview caption</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="508"/>
+        <source>The user drags a window</source>
+        <comment>@info animation preview caption</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="510"/>
+        <source>A tab takes the place of another tab</source>
+        <comment>@info animation preview caption</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="512"/>
+        <source>A row of windows scrolls and stops</source>
+        <comment>@info animation preview caption</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="514"/>
+        <source>A window opens, goes down, comes back and closes</source>
+        <comment>@info animation preview caption</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="554"/>
         <source>This pack samples whatever sits behind the window. The preview stands your wallpaper in for the real windows.</source>
         <comment>@info decoration preview limitation</comment>
         <translation>Ta paczka próbkuje to, co znajduje się za oknem. W podglądzie tapeta zastępuje prawdziwe okna.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ImportDropCard.qml.cpp" line="49"/>
-        <source>Import…</source>
-        <translation>Importuj…</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ImportDropCard.qml.cpp" line="72"/>
-        <source>the file</source>
-        <comment>@item fallback name for a file with no usable name</comment>
-        <translation>plik</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackEditorBody.qml.cpp" line="74"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackEditorBody.qml.cpp" line="78"/>
         <source>Changed on %1, on top of the selected preset.</source>
         <comment>@info:whatsthis %1 is the name of an animation event</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackPreview.qml.cpp" line="223"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PackPreview.qml.cpp" line="224"/>
         <source>Loading preview…</source>
         <comment>@info:placeholder shader preview</comment>
         <translation>Wczytywanie podglądu…</translation>
@@ -17084,184 +16825,170 @@
         <translation>Ta paczka próbkuje obraz kursora. W podglądzie zwykła strzałka zastępuje Twój motyw kursora.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PointerPreviewPane.qml.cpp" line="86"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="539"/>
         <source>Pause</source>
         <comment>@option:check pointer preview</comment>
         <translation>Wstrzymaj</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PointerPreviewPane.qml.cpp" line="94"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="546"/>
         <source>Show cursor</source>
         <comment>@option:check pointer preview</comment>
         <translation>Pokaż kursor</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="191"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="287"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="200"/>
         <source>Preset</source>
         <comment>@label:listbox</comment>
         <translation>Nastawa</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="217"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="227"/>
         <source>Shader preset for %1</source>
         <comment>@label:listbox preset picker for one pack</comment>
         <translation>Nastawa shadera dla %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="220"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="230"/>
         <source>Named parameter preset for this shader pack. This assignment has edits on top of it.</source>
         <comment>@info:whatsthis</comment>
         <translation>Nazwana nastawa parametrów dla tej paczki shaderów. To przypisanie ma własne zmiany względem niej.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="222"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="232"/>
         <source>Named parameter preset for this shader pack. %1 has edits on top of it, which apply here too.</source>
         <comment>@info:whatsthis %1 is the name of an animation event</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="223"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="233"/>
         <source>Named parameter preset for this shader pack.</source>
         <comment>@info:whatsthis</comment>
         <translation>Nazwana nastawa parametrów dla tej paczki shaderów.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="200"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="210"/>
         <source>Modified</source>
         <comment>@info shader preset has local edits</comment>
         <translation>Zmodyfikowano</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="279"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="289"/>
         <source>Revert to preset</source>
         <comment>@action:button</comment>
         <translation>Przywróć nastawę</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="207"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="217"/>
         <source>Modified on %1</source>
         <comment>@info shader preset has edits on an ancestor event, %1 is its name</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="288"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="299"/>
         <source>Revert the edits on %1</source>
         <comment>@action:button %1 is the name of an animation event</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="289"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="301"/>
         <source>Remove the edits on %1. Then %1 and every event that inherits from it use the values of the preset.</source>
         <comment>@info:tooltip %1 is the name of an animation event</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="300"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="312"/>
         <source>Duplicate into an editable preset</source>
         <comment>@action:button</comment>
         <translation>Powiel jako edytowalną nastawę</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="304"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="317"/>
         <source>%1 copy</source>
         <comment>@info default name for a duplicated preset, %1 is the original</comment>
         <translation>Kopia %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="314"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="327"/>
         <source>Update preset</source>
         <comment>@action:button</comment>
         <translation>Zaktualizuj nastawę</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="315"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="329"/>
         <source>Save these values into the preset, for everything using it</source>
         <comment>@info:tooltip</comment>
         <translation>Zapisz te wartości w nastawie dla wszystkiego, co jej używa</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="328"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="305"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="342"/>
         <source>Save as new preset</source>
         <comment>@action:button</comment>
         <translation>Zapisz jako nową nastawę</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="339"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="354"/>
         <source>Rename preset</source>
         <comment>@action:button</comment>
         <translation>Zmień nazwę nastawy</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="351"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="367"/>
         <source>Delete preset</source>
         <comment>@action:button</comment>
         <translation>Usuń nastawę</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="417"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="434"/>
         <source>Rename Preset</source>
         <comment>@title:window</comment>
         <translation>Zmień nazwę nastawy</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="419"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="436"/>
         <source>Duplicate Preset</source>
         <comment>@title:window</comment>
         <translation>Powiel nastawę</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="420"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="605"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="437"/>
         <source>Save Preset</source>
         <comment>@title:window</comment>
         <translation>Zapisz nastawę</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="423"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="606"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="440"/>
         <source>Save</source>
         <comment>@action:button</comment>
         <translation>Zapisz</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="424"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="441"/>
         <source>Cancel</source>
         <comment>@action:button</comment>
         <translation>Anuluj</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="422"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="434"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="435"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="608"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="439"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="451"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PresetRow.qml.cpp" line="452"/>
         <source>Preset name</source>
         <comment>@info:placeholder</comment>
         <translation>Nazwa nastawy</translation>
     </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserCard.qml.cpp" line="26"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="45"/>
-        <source>%n use</source>
-        <comment>@info shader usage count</comment>
-        <translation>
-            <numerusform>%n użycie</numerusform>
-            <numerusform>%n użycia</numerusform>
-            <numerusform>%n użyć</numerusform>
-        </translation>
-    </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserCard.qml.cpp" line="54"/>
-        <source>Shader effect details</source>
-        <comment>@info:tooltip generic shader card</comment>
-        <translation>Szczegóły efektu shadera</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserCard.qml.cpp" line="158"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="406"/>
-        <source>User</source>
-        <comment>@info shader source badge</comment>
-        <translation>Użytkownik</translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackCard.qml.cpp" line="93"/>
+        <source>Mine</source>
+        <comment>@info the user installed this pack</comment>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserCard.qml.cpp" line="191"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="421"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackCard.qml.cpp" line="103"/>
         <source>%n parameter</source>
         <translation>
             <numerusform>%n parametr</numerusform>
@@ -17269,479 +16996,223 @@
             <numerusform>%n parametrów</numerusform>
         </translation>
     </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="31"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="42"/>
-        <source>Used in %n event</source>
-        <comment>@info shader usage section header</comment>
-        <translation>
-            <numerusform>Używany w %n zdarzeniu</numerusform>
-            <numerusform>Używany w %n zdarzeniach</numerusform>
-            <numerusform>Używany w %n zdarzeniach</numerusform>
-        </translation>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackCard.qml.cpp" line="119"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="353"/>
+        <source>In use</source>
+        <comment>@info the app uses this pack</comment>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="276"/>
-        <source>Yes</source>
-        <comment>@info bool true</comment>
-        <translation>Tak</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="276"/>
-        <source>No</source>
-        <comment>@info bool false</comment>
-        <translation>Nie</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="352"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="270"/>
         <source>Close</source>
         <translation type="unfinished">Zamknięcie</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="456"/>
-        <source>by %1</source>
-        <comment>@info shader author</comment>
-        <translation>autor: %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="458"/>
-        <source>v%1</source>
-        <comment>@info shader version</comment>
-        <translation>w%1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="606"/>
-        <source>Parameters</source>
-        <comment>@title:group shader parameters section</comment>
-        <translation>Parametry</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="639"/>
-        <source>[%1 .. %2]</source>
-        <comment>@info parameter range</comment>
-        <translation>[%1 .. %2]</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="641"/>
-        <source>default %1</source>
-        <comment>@info parameter default value</comment>
-        <translation>domyślnie %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="819"/>
-        <source>No error details available.</source>
-        <comment>@info shader preview</comment>
-        <translation>Brak dostępnych szczegółów błędu.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="881"/>
-        <source>Shader compile error</source>
-        <comment>@info shader preview</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="915"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="618"/>
         <source>Select Image</source>
         <comment>@title:window</comment>
         <translation>Wybierz obraz</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserDetailDialog.qml.cpp" line="917"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackDialog.qml.cpp" line="620"/>
         <source>Images (*.png *.jpg *.jpeg *.bmp *.webp)</source>
         <comment>@item:inlistbox image file filter</comment>
         <translation>Obrazy (*.png *.jpg *.jpeg *.bmp *.webp)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="37"/>
-        <source>User-installed shader packs live under your data directory. Drop a shader pack folder here to make it available.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="38"/>
-        <source>Drop a shader pack folder here</source>
-        <comment>@info drop-zone idle label</comment>
-        <translation>Upuść tutaj folder paczki shaderów</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="39"/>
-        <source>Release to install shader pack</source>
-        <comment>@info drop-zone hover label</comment>
-        <translation>Zwolnij, aby zainstalować paczkę shaderów</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="40"/>
-        <source>No shader effects installed.</source>
-        <translation>Nie zainstalowano żadnych efektów shaderów.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="65"/>
-        <source>Geometry</source>
-        <comment>@item shader capability</comment>
-        <translation>Geometria</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="70"/>
-        <source>Drag motion</source>
-        <comment>@item shader capability (held interactive window drag)</comment>
-        <translation>Ruch przeciągania</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="75"/>
-        <source>Appearance</source>
-        <comment>@item shader capability</comment>
-        <translation>Wygląd</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="80"/>
-        <source>Desktop</source>
-        <comment>@item shader capability</comment>
-        <translation>Pulpit</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="85"/>
-        <source>Scrolling strip</source>
-        <comment>@item shader capability (the scrolling strip&apos;s view motion)</comment>
-        <translation>Pas przewijania</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="90"/>
-        <source>Tab switch</source>
-        <comment>@item shader capability (switching tabs in a scrolling column)</comment>
-        <translation>Przełączenie karty</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="122"/>
-        <source>Category</source>
-        <comment>@item:inlistbox group shaders by</comment>
-        <translation>Kategoria</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="128"/>
-        <source>Type</source>
-        <comment>@item:inlistbox group shaders by</comment>
-        <translation>Typ</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="133"/>
-        <source>Source</source>
-        <comment>@item:inlistbox group shaders by</comment>
-        <translation>Źródło</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="137"/>
-        <source>None</source>
-        <comment>@item:inlistbox group shaders by</comment>
-        <translation>Brak</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="146"/>
-        <source>Name</source>
-        <comment>@item:inlistbox sort shaders by</comment>
-        <translation>Nazwa</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="150"/>
-        <source>Category</source>
-        <comment>@item:inlistbox sort shaders by</comment>
-        <translation>Kategoria</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="156"/>
-        <source>Type</source>
-        <comment>@item:inlistbox sort shaders by</comment>
-        <translation>Typ</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="294"/>
-        <source>Universal</source>
-        <comment>@item shader capability (applies to every event)</comment>
-        <translation>Uniwersalny</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="325"/>
-        <source>Built-in</source>
-        <comment>@title:group built-in shaders</comment>
-        <translation>Wbudowane</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="325"/>
-        <source>User</source>
-        <comment>@title:group user-installed shaders</comment>
-        <translation>Użytkownik</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="339"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="45"/>
         <source>Uncategorized</source>
         <comment>@title:group fallback for shaders without a category</comment>
         <translation>Bez kategorii</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="459"/>
-        <source>User shaders</source>
-        <translation>Shadery użytkownika</translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="131"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="132"/>
+        <source>Search</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="468"/>
-        <source>Open user shader directory</source>
-        <translation>Otwórz katalog shaderów użytkownika</translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="142"/>
+        <source>Source</source>
+        <comment>@label where a pack comes from</comment>
+        <translation>Źródło</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="469"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="147"/>
+        <source>All</source>
+        <comment>@option show all packs</comment>
+        <translation type="unfinished">wszystkie</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="151"/>
+        <source>Included</source>
+        <comment>@option show the packs of the app</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="155"/>
+        <source>Mine</source>
+        <comment>@option show the packs of the user</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="167"/>
+        <source>Add pack</source>
+        <comment>@action:button</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="215"/>
+        <source>No pack has this name</source>
+        <comment>@info the search found nothing</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="232"/>
+        <source>Add pack</source>
+        <comment>@title:window</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPackTab.qml.cpp" line="76"/>
         <source>Installed shader pack “%1”.</source>
         <comment>@info shader install success</comment>
         <translation>Zainstalowano paczkę shaderów „%1”.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="470"/>
-        <source>Could not install “%1”. The folder must contain a metadata.json and not collide with an existing pack.</source>
-        <comment>@info shader install failure</comment>
-        <translation>Nie udało się zainstalować „%1”. Folder musi zawierać plik metadata.json i nie może kolidować z istniejącą paczką.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="497"/>
-        <source>Search shaders…</source>
-        <comment>@info:placeholder shader search</comment>
-        <translation>Szukaj shaderów…</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="498"/>
-        <source>Search shaders</source>
-        <translation>Szukaj shaderów</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="557"/>
-        <source>Filter Shaders</source>
-        <comment>@title:menu</comment>
-        <translation>Filtruj shadery</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="193"/>
-        <source>Built-in</source>
-        <comment>@option:check</comment>
-        <translation>Wbudowane</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="197"/>
-        <source>User-installed</source>
-        <comment>@option:check</comment>
-        <translation>Zainstalowane przez użytkownika</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="819"/>
-        <source>No shaders match the current filter</source>
-        <translation>Żaden shader nie pasuje do bieżącego filtra</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="825"/>
-        <source>Clear filters</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderBrowserPage.qml.cpp" line="877"/>
-        <source>%n shader</source>
-        <translation>
-            <numerusform>%n shader</numerusform>
-            <numerusform>%n shadery</numerusform>
-            <numerusform>%n shaderów</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="65"/>
-        <source>%1, active, %2</source>
-        <comment>@item accessible name of the currently applied set, with its coverage summary</comment>
-        <translation>%1, aktywny, %2</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="65"/>
-        <source>%1, %2</source>
-        <comment>@item accessible name of a saved set, with its coverage summary</comment>
-        <translation>%1, %2</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="233"/>
-        <source>Updated %1</source>
-        <translation>Zaktualizowano %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="137"/>
-        <source>Active</source>
-        <comment>@label badge on the saved set matching the current state</comment>
-        <translation>Aktywny</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/CurveEditorDialog.qml.cpp" line="176"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/overlays/OverlaysAppearancePage.qml.cpp" line="759"/>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/scrolling/ScrollingTabsPage.qml.cpp" line="951"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="147"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="295"/>
         <source>Apply</source>
         <translation>Zastosuj</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="148"/>
-        <source>Apply set %1</source>
-        <translation>Zastosuj zestaw %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="165"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="422"/>
-        <source>Edit set</source>
-        <translation>Edytuj zestaw</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="158"/>
-        <source>Edit set %1</source>
-        <translation>Edytuj zestaw %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="181"/>
-        <source>Export set</source>
-        <translation>Eksportuj zestaw</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="176"/>
-        <source>Export set %1</source>
-        <translation>Eksportuj zestaw %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="197"/>
-        <source>Delete set</source>
-        <translation>Usuń zestaw</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="192"/>
-        <source>Delete set %1</source>
-        <translation>Usuń zestaw %1</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="293"/>
-        <source>Apply set?</source>
-        <translation>Zastosować zestaw?</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="352"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="317"/>
         <source>Delete set?</source>
         <translation>Usunąć zestaw?</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="438"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="178"/>
-        <source>Set name…</source>
-        <translation>Nazwa zestawu…</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="439"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="37"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="113"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="334"/>
         <source>Set name</source>
         <translation>Nazwa zestawu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="464"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="38"/>
-        <source>Set description</source>
-        <translation>Opis zestawu</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="493"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="353"/>
         <source>Export Set</source>
         <translation>Eksportuj zestaw</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetCard.qml.cpp" line="494"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="393"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="343"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="354"/>
         <source>Set files (*.json)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="35"/>
-        <source>Sets are single JSON files under your data directory. Drop a set file here to import it, or use the buttons below.</source>
-        <translation>Zestawy to pojedyncze pliki JSON w Twoim katalogu danych. Upuść tutaj plik zestawu, aby go zaimportować, lub użyj przycisków poniżej.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="36"/>
-        <source>No sets saved yet.</source>
-        <translation>Nie zapisano jeszcze żadnych zestawów.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="116"/>
-        <source>Save current state</source>
-        <translation>Zapisz bieżący stan</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="170"/>
-        <source>This captures your current values, including the changes you have not saved yet.</source>
-        <translation>Przechwytuje bieżące wartości, łącznie ze zmianami, których jeszcze nie zapisano.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="235"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="131"/>
         <source>Save set</source>
         <translation>Zapisz zestaw</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="251"/>
-        <source>User sets</source>
-        <translation>Zestawy użytkownika</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="254"/>
-        <source>Drop a set file here to import it</source>
-        <comment>@info drop-zone idle label</comment>
-        <translation>Upuść tutaj plik zestawu, aby go zaimportować</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="255"/>
-        <source>Release to import the set</source>
-        <comment>@info drop-zone hover label</comment>
-        <translation>Zwolnij, aby zaimportować zestaw</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="261"/>
-        <source>Import a set from a file</source>
-        <translation>Importuj zestaw z pliku</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="262"/>
-        <source>Open the sets folder</source>
-        <translation>Otwórz folder zestawów</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="263"/>
-        <source>Imported set “%1”.</source>
-        <comment>@info set import success</comment>
-        <translation>Zaimportowano zestaw „%1”.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="264"/>
-        <source>Could not import “%1”. The file must be a set saved from this page.</source>
-        <comment>@info set import failure</comment>
-        <translation>Nie udało się zaimportować „%1”. Plik musi być zestawem zapisanym z tej strony.</translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="282"/>
-        <source>Saved sets</source>
-        <translation>Zapisane zestawy</translation>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="28"/>
+        <source>animations</source>
+        <comment>@info a part of a set, inside a list</comment>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="295"/>
-        <source>%n set</source>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="30"/>
+        <source>%n surface</source>
+        <comment>@info the decorated surfaces in a set, inside a list</comment>
         <translation>
-            <numerusform>%n zestaw</numerusform>
-            <numerusform>%n zestawy</numerusform>
-            <numerusform>%n zestawów</numerusform>
+            <numerusform>%n powierzchnia</numerusform>
+            <numerusform>%n powierzchnie</numerusform>
+            <numerusform>%n powierzchni</numerusform>
         </translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="379"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="32"/>
+        <source>overlay</source>
+        <comment>@info a part of a set, inside a list</comment>
+        <translation type="unfinished">nakładka</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="101"/>
+        <source>Current settings</source>
+        <comment>@label the values that the app has now</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="112"/>
+        <source>Name</source>
+        <comment>@info:placeholder</comment>
+        <translation>Nazwa</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="157"/>
+        <source>Drop set file here</source>
+        <comment>@info</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="165"/>
+        <source>Select file</source>
+        <comment>@action:button</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="203"/>
+        <source>Active</source>
+        <comment>@info the app has the values of this set</comment>
+        <translation>Aktywny</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="214"/>
+        <source>Use</source>
+        <comment>@action:button take the values of this set</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="215"/>
+        <source>Use %1</source>
+        <comment>@action:button %1 is the name of a set</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="225"/>
+        <source>More actions for %1</source>
+        <comment>@action:button %1 is the name of a set</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="258"/>
+        <source>Rename</source>
+        <comment>@action:inmenu</comment>
+        <translation type="unfinished">Zmień nazwę</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="269"/>
+        <source>Export</source>
+        <comment>@action:inmenu</comment>
+        <translation type="unfinished">Eksportuj</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="302"/>
         <source>Replace set?</source>
         <translation>Zastąpić zestaw?</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="380"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="303"/>
         <source>“%1” already exists. Saving replaces what it currently holds.</source>
         <translation>„%1” już istnieje. Zapisanie zastąpi jego bieżącą zawartość.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/ShaderSetsPage.qml.cpp" line="392"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="331"/>
+        <source>Rename set</source>
+        <comment>@title:window</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibrarySetsTab.qml.cpp" line="342"/>
         <source>Import Set</source>
         <translation>Importuj zestaw</translation>
     </message>
@@ -17994,211 +17465,211 @@
         <translation>Wszystkie zainstalowane paczki są już w łańcuchu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="44"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="47"/>
         <source>Blank</source>
         <translation>Pusty</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="46"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="49"/>
         <source>Minimal skeleton to implement yourself</source>
         <translation>Minimalny szkielet do samodzielnej implementacji</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="49"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="52"/>
         <source>Master + Stack</source>
         <translation>Główne okno + stos</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="51"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="54"/>
         <source>Large master area with stacked windows</source>
         <translation>Duży obszar głównego okna z ułożonymi w stos oknami</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="56"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="59"/>
         <source>Equal-sized NxM grid layout</source>
         <translation>Układ siatki NxM o równych rozmiarach</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="59"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="62"/>
         <source>Binary Split</source>
         <translation>Podział binarny</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="61"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="64"/>
         <source>Balanced recursive BSP splitting</source>
         <translation>Zbalansowany rekurencyjny podział BSP</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="64"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="67"/>
         <source>Aligned Grid</source>
         <translation>Wyrównana siatka</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="66"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="69"/>
         <source>Resize-aware grid that moves whole rows and columns</source>
         <translation>Siatka uwzględniająca zmianę rozmiaru, przesuwająca całe wiersze i kolumny</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="69"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="72"/>
         <source>Dwindle (Memory)</source>
         <translation>Dwindle (pamięć)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="71"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="74"/>
         <source>Remembers split positions when you resize a split</source>
         <translation>Zapamiętuje pozycje podziału podczas zmiany jego rozmiaru</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="74"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="77"/>
         <source>Cluster</source>
         <translation>Klaster</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="76"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="79"/>
         <source>Groups windows by application, with custom parameters</source>
         <translation>Grupuje okna według aplikacji, z własnymi parametrami</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="79"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="82"/>
         <source>Theater</source>
         <translation>Teatr</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="81"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="84"/>
         <source>Spotlight that follows focus, with windows on side rails</source>
         <translation>Reflektor podążający za aktywnym oknem, z oknami na bocznych szynach</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="84"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="87"/>
         <source>Deck</source>
         <translation>Talia</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="86"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="89"/>
         <source>Focused window on the left with the rest peeking from the right edge</source>
         <translation>Aktywne okno po lewej stronie, pozostałe wystają zza prawej krawędzi</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="117"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="120"/>
         <source>My %1</source>
         <translation>Mój %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="248"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="251"/>
         <source>New Algorithm</source>
         <comment>@title:window</comment>
         <translation>Nowy algorytm</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="490"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="494"/>
         <source>Blank skeleton</source>
         <translation>Pusty szkielet</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="513"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="517"/>
         <source>Algorithm Name</source>
         <translation>Nazwa algorytmu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="526"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="530"/>
         <source>My Algorithm</source>
         <translation>Mój algorytm</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="527"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="531"/>
         <source>Algorithm name</source>
         <translation>Nazwa algorytmu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="555"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="559"/>
         <source>Capabilities</source>
         <translation>Możliwości</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="567"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="571"/>
         <source>(editable later in the .luau file)</source>
         <translation>(można edytować później w pliku .luau)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="580"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="584"/>
         <source>Capabilities are inherited from the template so its layout code keeps working.</source>
         <translation>Możliwości są dziedziczone z szablonu, dzięki czemu jego kod układu nadal działa.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="600"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="606"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="604"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="610"/>
         <source>Configurable master/center windows</source>
         <translation>Konfigurowalna liczba głównych/środkowych okien</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="622"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="628"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="626"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="632"/>
         <source>Adjustable master/stack ratio</source>
         <translation>Regulowany współczynnik głównego okna/stosu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="643"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="647"/>
         <source>Overlapping zones</source>
         <translation>Nakładające się strefy</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="644"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="650"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="648"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="654"/>
         <source>Zones can overlap each other</source>
         <translation>Strefy mogą się wzajemnie nakładać</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="665"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="669"/>
         <source>Persistent memory</source>
         <translation>Trwała pamięć</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="666"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="672"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="670"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="676"/>
         <source>Remembers positions across changes</source>
         <translation>Zapamiętuje pozycje między zmianami</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="687"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="691"/>
         <source>Script state</source>
         <translation>Stan skryptu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="688"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="694"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="692"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="698"/>
         <source>Keeps a persistent state table across retiles</source>
         <translation>Zachowuje trwałą tablicę stanu między ponownymi kafelkowaniami</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="709"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="713"/>
         <source>Single window</source>
         <translation>Pojedyncze okno</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="710"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="716"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="714"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="720"/>
         <source>Lays out a lone window itself instead of filling the screen</source>
         <translation>Samodzielnie rozmieszcza pojedyncze okno zamiast wypełniać nim ekran</translation>
     </message>
     <message>
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/LayoutThumbnail.qml.cpp" line="347"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="731"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="735"/>
         <source>Follows focus</source>
         <translation>Podąża za aktywnym oknem</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="732"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="738"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="736"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="742"/>
         <source>Reflows when focus moves between tiled windows</source>
         <translation>Przekształca układ, gdy aktywność przechodzi między kafelkowanymi oknami</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="756"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="760"/>
         <source>Open in text editor after creation</source>
         <translation>Otwórz w edytorze tekstu po utworzeniu</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="249"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="252"/>
         <source>Create Algorithm</source>
         <translation>Utwórz algorytm</translation>
     </message>
@@ -18345,10 +17816,10 @@
         <translation>Zachowanie przy przekroczeniu limitu automatycznego kafelkowania</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="375"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="175"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="191"/>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="249"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="378"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="177"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/rules/AddRuleWizard.qml.cpp" line="193"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/tiling/NewAlgorithmDialog.qml.cpp" line="252"/>
         <source>Next</source>
         <translation>Dalej</translation>
     </message>
@@ -19229,7 +18700,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="327"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/layouts/NewLayoutDialog.qml.cpp" line="330"/>
         <source>Could not create the layout.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -19655,62 +19126,62 @@
         <translation>Wirtualne ekrany</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="73"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="75"/>
         <source>General</source>
         <comment>@title:group</comment>
         <translation type="unfinished">Ogólne</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="185"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="187"/>
         <source>Changed here, on top of the selected preset.</source>
         <comment>@info:tooltip</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="462"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="469"/>
         <source>Parameters</source>
         <translation type="unfinished">Parametry</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="471"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="479"/>
         <source>Reset parameters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="484"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="493"/>
         <source>Unlock all parameters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="484"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="493"/>
         <source>Lock all parameters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="492"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="502"/>
         <source>Randomize parameters</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="901"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="915"/>
         <source>Choose image…</source>
         <comment>@action:button</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="902"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="916"/>
         <source>Choose image for %1</source>
         <comment>@action:button %1 is a shader parameter</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="912"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="926"/>
         <source>Clear image</source>
         <comment>@action:button</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="931"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/shaders/PlacementShaderParamsEditor.qml.cpp" line="945"/>
         <source>Longest side of %1</source>
         <comment>@label:spinbox %1 is a shader parameter</comment>
         <translation type="unfinished"></translation>
@@ -19758,6 +19229,57 @@
         <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/workspaces/WorkspacesBehaviorPage.qml.cpp" line="242"/>
         <source>Maximized windows</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventTab.qml.cpp" line="21"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="336"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationsMotionPage.qml.cpp" line="342"/>
+        <source>Same as general</source>
+        <comment>@info an animation event has the values of the General page</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/animations/AnimationEventTab.qml.cpp" line="102"/>
+        <source>Events</source>
+        <comment>@title:group the animation events</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPage.qml.cpp" line="36"/>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPage.qml.cpp" line="53"/>
+        <source>Library</source>
+        <comment>@title the page with the packs, the curves and the sets</comment>
+        <translation type="unfinished">Biblioteka</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPage.qml.cpp" line="61"/>
+        <source>Effects</source>
+        <comment>@title:tab animation packs</comment>
+        <translation type="unfinished">Efekty</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPage.qml.cpp" line="67"/>
+        <source>Decorations</source>
+        <comment>@title:tab</comment>
+        <translation type="unfinished">Dekoracje</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPage.qml.cpp" line="73"/>
+        <source>Overlays</source>
+        <comment>@title:tab</comment>
+        <translation type="unfinished">Nakładki</translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPage.qml.cpp" line="79"/>
+        <source>Curves</source>
+        <comment>@title:tab</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename=".qml-stubs/placement/libs/phosphor-placement-settings/qml/pages/library/LibraryPage.qml.cpp" line="85"/>
+        <source>Sets</source>
+        <comment>@title:tab</comment>
+        <translation type="unfinished">Zestawy</translation>
     </message>
 </context>
 </TS>
