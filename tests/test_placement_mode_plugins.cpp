@@ -445,7 +445,7 @@ private Q_SLOTS:
         const QSet<QString> simpleSidebar = collectVisibleSidebarIds(app.registry(), false);
         const QSet<QString> advancedSidebar = collectVisibleSidebarIds(app.registry(), true);
         QStringList expectedPresentPages{
-            QStringLiteral("placement:overview"),
+            QStringLiteral("placement:screens"),
             QStringLiteral("placement:general"),
             QStringLiteral("placement:rules"),
         };

@@ -68,32 +68,32 @@
 <context>
     <name>ExtensionFrame</name>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="147"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="160"/>
         <source>From %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="177"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="197"/>
         <source>This section is turned off, because %1 closed unexpectedly the last time it loaded the module it comes from.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="179"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="199"/>
         <source>This section could not be shown, because the module it comes from did not load.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="181"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="201"/>
         <source>This section could not be shown, because its QML did not load.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="182"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="202"/>
         <source>This section could not be shown.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="189"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/ExtensionFrame.qml" line="209"/>
         <source>Open Module Page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -273,6 +273,19 @@
     </message>
 </context>
 <context>
+    <name>PhosphorControl::ShortcutTableModel</name>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/shortcuttablemodel.cpp" line="608"/>
+        <source>%1 is assigned to %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/src/shortcuttablemodel.cpp" line="610"/>
+        <source>%1 shortcut conflicts: %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>SettingsAppWindow</name>
     <message>
         <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsAppWindow.qml" line="179"/>
@@ -293,12 +306,12 @@
 <context>
     <name>SettingsCard</name>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsCard.qml" line="347"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsCard.qml" line="346"/>
         <source>Collapsed. Activate to expand.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsCard.qml" line="347"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsCard.qml" line="346"/>
         <source>Expanded. Activate to collapse.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -465,14 +478,14 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="377"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="378"/>
         <source>Clear %1</source>
         <comment>button, %1 names the shortcut</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="377"/>
         <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="378"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsShortcutField.qml" line="379"/>
         <source>Clear shortcut</source>
         <translation type="unfinished"></translation>
     </message>
@@ -480,7 +493,7 @@
 <context>
     <name>SettingsSlider</name>
     <message>
-        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsSlider.qml" line="90"/>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SettingsSlider.qml" line="98"/>
         <source>%1%</source>
         <comment>a whole-number percentage</comment>
         <translation type="unfinished"></translation>
@@ -542,6 +555,14 @@
     <message>
         <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/SidebarRow.qml" line="295"/>
         <source>Unsaved changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>TabExtensionSlot</name>
+    <message>
+        <location filename="../../.cache/cpm/phosphor-libs/b935/libs/phosphor-control/qml/TabExtensionSlot.qml" line="334"/>
+        <source>Tabs</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -627,7 +648,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="354"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="412"/>
         <source>Appearance</source>
         <translation type="unfinished"></translation>
     </message>
@@ -643,7 +664,8 @@
     </message>
     <message>
         <location filename="../../src/app/shellsearch.cpp" line="19"/>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="125"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="144"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="186"/>
         <source>Keyboard Shortcuts</source>
         <translation type="unfinished"></translation>
     </message>
@@ -678,162 +700,160 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="131"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="132"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="200"/>
         <source>Keyboard shortcuts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="135"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="207"/>
         <source>Keyboard shortcuts (?)</source>
         <comment>@info:tooltip, ? is the keyboard shortcut</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="145"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="146"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="216"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="224"/>
         <source>Page actions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="226"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="307"/>
         <source>Save did not complete. %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="235"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="316"/>
         <source>No details were reported.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="236"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="317"/>
         <source>Discard did not complete. %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="228"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="309"/>
         <source>Save did not complete. Some pages still have unsaved changes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="230"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="311"/>
         <source>Save did not complete. Still unsaved on: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="284"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="365"/>
         <source>Reset page to defaults</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="297"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="378"/>
         <source>Discard changes on this page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="375"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="431"/>
         <source>Advanced</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="375"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="431"/>
         <source>Simple</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="405"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="468"/>
         <source>Toggle advanced settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="82"/>
+        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="85"/>
         <source>Search settings…</source>
         <comment>@info:placeholder global settings search</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="83"/>
+        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="86"/>
         <source>Search settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="245"/>
+        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="235"/>
         <source>Simple</source>
         <comment>@info search result mode badge</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="245"/>
+        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="235"/>
         <source>Advanced</source>
         <comment>@info search result mode badge</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="263"/>
+        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="252"/>
         <source>, </source>
         <comment>@info:whatsthis joiner between search-result context parts</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="336"/>
+        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="313"/>
         <source>Did you mean “%1”?</source>
         <comment>@action search did-you-mean suggestion</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="349"/>
+        <location filename=".qml-stubs/host/qml/components/GlobalSearchField.qml.cpp" line="326"/>
         <source>No matches for “%1”</source>
         <comment>@info search empty state</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="59"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="60"/>
         <source>Back</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="62"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="64"/>
         <source>Forward</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="69"/>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="97"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="75"/>
         <source>Cancel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="54"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="102"/>
         <source>Reset Page to Defaults</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="55"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="103"/>
         <source>Reset the settings on this page to their default values? You can still review the result and Save or Discard afterwards.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="59"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="104"/>
         <source>Reset Page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="83"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="118"/>
         <source>Discard Page Changes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="84"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="119"/>
         <source>Discard the unsaved changes on this page? Changes on other pages are kept.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="88"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="120"/>
         <source>Discard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="53"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="52"/>
         <source>Previous page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -843,50 +863,46 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="65"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="68"/>
         <source>Toggle this overlay</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="185"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="187"/>
         <source>Press ? or Escape to close</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="39"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="35"/>
         <source>Unassigned</source>
         <comment>@info:shortcut no key is assigned</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="55"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="103"/>
         <source>Reset the settings of this feature area to their default values, including the settings on pages that are hidden now? You can still review the result and Save or Discard afterwards.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="84"/>
+        <location filename=".qml-stubs/host/qml/dialogs/ConfirmDialogs.qml.cpp" line="119"/>
         <source>Discarding here also drops the unsaved changes on the other pages in this feature area, including any that are hidden right now. Changes elsewhere are kept.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="347"/>
-        <source>Unseen release notes</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="71"/>
+        <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="72"/>
         <source>What is new</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="72"/>
+        <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="188"/>
+        <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="73"/>
         <source>Close</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="66"/>
-        <location filename="../../src/main.cpp" line="73"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="84"/>
+        <location filename="../../src/main.cpp" line="69"/>
+        <location filename="../../src/main.cpp" line="71"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="159"/>
         <source>Facet</source>
         <translation type="unfinished"></translation>
     </message>
