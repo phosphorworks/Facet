@@ -11,6 +11,8 @@
 #include <QTest>
 #include <QTranslator>
 
+#include <algorithm>
+
 namespace {
 
 /// The translation of @p source in @p context by the German catalog @p name
@@ -57,6 +59,19 @@ private Q_SLOTS:
     {
         QCOMPARE(german(QStringLiteral("facet"), "Press keys…", "SettingsShortcutField"),
                  QStringLiteral("Tasten drücken …"));
+    }
+
+    /// The controls of phosphor-design have a catalog of their own, which Facet installs.
+    void design_translatesTheReleaseNotes()
+    {
+        const QStringList files = QStringLiteral(P_DESIGN_QM_FILES).split(QLatin1Char('|'), Qt::SkipEmptyParts);
+        const auto catalog = std::ranges::find_if(files, [](const QString& file) {
+            return file.endsWith(QLatin1String("/phosphor-design_de.qm"));
+        });
+        QVERIFY(catalog != files.cend());
+        QTranslator translator;
+        QVERIFY(translator.load(*catalog));
+        QCOMPARE(translator.translate("ReleaseNotes", "Search releases"), QStringLiteral("Versionen durchsuchen"));
     }
 
     /// Placement-only strings stay in control-module-placement, not facet.

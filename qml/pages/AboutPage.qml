@@ -86,6 +86,9 @@ Item {
         Accessible.role: Accessible.Grouping
         Accessible.name: root.task
 
+        // The focus stays here, so the release notes get each key that scrolls them from here.
+        Keys.forwardTo: notes.item ? [notes.item] : []
+
         // The field of the search takes Escape while it has text. A held key clears the text and does not also leave.
         Keys.onEscapePressed: event => {
             if (!event.isAutoRepeat)

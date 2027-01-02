@@ -34,6 +34,16 @@ if(Qt6LinguistTools_FOUND AND FACET_TRANSLATION_TS_FILES)
     endif()
 endif()
 
+# phosphor-design does not install its catalogs into an app that embeds it. Facet owns the shared folder of the
+# catalogs, so Facet installs them for all programs of the suite.
+if(FACET_TOP_LEVEL AND TARGET phosphor_design_translations)
+    add_dependencies(facet phosphor_design_translations)
+    get_property(_facet_design_qm_files GLOBAL PROPERTY PHOSPHOR_DESIGN_QM_FILES)
+    install(FILES ${_facet_design_qm_files}
+        DESTINATION "${KDE_INSTALL_DATADIR}/${PHOSPHOR_SUITE_DIRECTORY_NAME}/translations"
+    )
+endif()
+
 if(FACET_TOP_LEVEL)
     if(Qt6LinguistTools_FOUND AND Python3_Interpreter_FOUND)
         set(_facet_stub_dir "${_facet_ts_dir}/.qml-stubs")
