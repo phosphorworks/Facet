@@ -47,11 +47,11 @@ let
   depsArchives = linkFarm "facet-deps-archives" [
     phosphorLibsArchive
     {
-      name = "phosphor-engine-libs-e990e94732a0e318527a10d0875e5ac85e0f8381.tar.gz";
+      name = "phosphor-engine-libs-ea17677a164db0e78291e3b2d72880de11dfcade.tar.gz";
       path = fetchurl {
-        url = "https://github.com/phosphorworks/phosphor-engine-libs/archive/e990e94732a0e318527a10d0875e5ac85e0f8381.tar.gz";
-        # sha256 888dcf78d9143e4df984130fbd1c7e12c00250f5ace87004ca9d35d395e7a5d1
-        hash = "sha256-iI3PeNkUPk35hBMPvRx+EsACUPWs6HAEyp0105XnpdE=";
+        url = "https://github.com/phosphorworks/phosphor-engine-libs/archive/ea17677a164db0e78291e3b2d72880de11dfcade.tar.gz";
+        # sha256 caacf6e6bdaf16d09241051817aa3206edf1a293e2c2a93dae742220e67c8bcf
+        hash = "sha256-yqz25r2vFtCSQQUYF6oyBu3xopPiwqk9rnQiIOZ8i88=";
       };
     }
     {
