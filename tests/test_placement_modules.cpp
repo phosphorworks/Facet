@@ -26,6 +26,7 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLocale>
+#include <QMap>
 #include <QPair>
 #include <QSet>
 #include <QString>
@@ -36,6 +37,7 @@
 #include <QVariantMap>
 
 #include <functional>
+#include <utility>
 #include <unistd.h>
 
 #ifndef P_PLACEMENT_MODULE_PLUGIN
@@ -97,7 +99,21 @@ bool stageModules(const QString& controlDir, const QList<PluginSpec>& specs)
     return true;
 }
 
-void assertZeroRegistryDuplicates(PhosphorControl::PageRegistry* registry)
+/// The groups that the sidebar shows two times in advanced mode: the group of a mode module, and the group with the
+/// old pages of `placement`. Step 9 of phosphorworks/workspace#57, the page "Window behavior", takes the old pages.
+/// Then the double is gone, this test fails, and the mode must leave the list.
+QStringList knownDoubles(const QStringList& modes)
+{
+    QStringList doubles;
+    for (const QString& mode : modes) {
+        doubles.append(QStringLiteral("placement-%1:%1 and placement:%1").arg(mode));
+    }
+    doubles.sort();
+    return doubles;
+}
+
+/// No page id is there two times. In advanced mode, exactly the siblings in @p advancedDoubles have the same title.
+void assertZeroRegistryDuplicates(PhosphorControl::PageRegistry* registry, const QStringList& advancedDoubles = {})
 {
     QVERIFY(registry != nullptr);
 
@@ -113,7 +129,7 @@ void assertZeroRegistryDuplicates(PhosphorControl::PageRegistry* registry)
     for (const bool advanced : {false, true}) {
         registry->setShowAdvanced(advanced);
         QSet<QString> seenSidebarIds;
-        QSet<QPair<QString, QString>> seenSiblingTitles;
+        QMap<QPair<QString, QString>, QStringList> siblingIds;
         QString walkError;
 
         std::function<void(const QString&, const QList<PhosphorControl::PageRegistry::Entry>&)> walk =
@@ -129,14 +145,7 @@ void assertZeroRegistryDuplicates(PhosphorControl::PageRegistry* registry)
                     }
                     seenSidebarIds.insert(entry.id);
 
-                    const QPair<QString, QString> siblingKey{parentId, entry.title};
-                    if (seenSiblingTitles.contains(siblingKey)) {
-                        walkError = QStringLiteral("Duplicate sibling sidebar title '%1' under '%2' (advanced=%3)")
-                                        .arg(entry.title, parentId)
-                                        .arg(advanced);
-                        return;
-                    }
-                    seenSiblingTitles.insert(siblingKey);
+                    siblingIds[{parentId, entry.title}].append(entry.id);
 
                     walk(entry.id, registry->visibleChildPages(entry.id));
                 }
@@ -144,6 +153,14 @@ void assertZeroRegistryDuplicates(PhosphorControl::PageRegistry* registry)
 
         walk(QString(), registry->visibleChildPages(QString()));
         QVERIFY2(walkError.isEmpty(), qPrintable(walkError));
+        QStringList doubles;
+        for (const QStringList& ids : std::as_const(siblingIds)) {
+            if (ids.size() > 1) {
+                doubles.append(ids.join(QStringLiteral(" and ")));
+            }
+        }
+        doubles.sort();
+        QCOMPARE(doubles, advanced ? advancedDoubles : QStringList());
         QVERIFY2(!seenSidebarIds.isEmpty(),
                  qPrintable(QStringLiteral("Expected visible sidebar pages (advanced=%1)").arg(advanced)));
     }
@@ -320,7 +337,9 @@ private Q_SLOTS:
         QVERIFY(app.pageToggle(QStringLiteral("placement-scrolling:scrolling")) != nullptr);
         QCOMPARE(app.pageToggle(QStringLiteral("placement:scrolling")), nullptr);
 
-        assertZeroRegistryDuplicates(app.registry());
+        assertZeroRegistryDuplicates(
+            app.registry(),
+            knownDoubles({QStringLiteral("snapping"), QStringLiteral("tiling"), QStringLiteral("scrolling")}));
         assertZeroDuplicateModeToggles(app);
         assertZeroSearchDuplicates(search,
                                    {QStringLiteral("snapping"), QStringLiteral("tiling"), QStringLiteral("scrolling"),
@@ -389,7 +408,8 @@ private Q_SLOTS:
             QVERIFY(app.pageToggle(QStringLiteral("placement-tiling:tiling")) != nullptr);
             QCOMPARE(app.pageToggle(QStringLiteral("placement:tiling")), nullptr);
 
-            assertZeroRegistryDuplicates(app.registry());
+            assertZeroRegistryDuplicates(app.registry(),
+                                         knownDoubles({QStringLiteral("snapping"), QStringLiteral("tiling")}));
             assertZeroDuplicateModeToggles(app);
             assertZeroSearchDuplicates(
                 search,
