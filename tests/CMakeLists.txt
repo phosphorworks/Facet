@@ -313,7 +313,7 @@ file(WRITE "${_facet_page_check_data}/phosphor-works/placement-hosts/facet-page-
 ]=])
 
 # ── Placement module coexistence & isolation tests ───────────────────────────
-if(TARGET PhosphorPlacementSnappingModule AND TARGET PhosphorPlacementTilingModule)
+if(TARGET PhosphorPlacementSnappingModule)
     add_executable(test_placement_modules test_placement_modules.cpp)
     target_link_libraries(test_placement_modules PRIVATE
         Qt6::Test
@@ -337,12 +337,16 @@ if(TARGET PhosphorPlacementSnappingModule AND TARGET PhosphorPlacementTilingModu
     target_compile_definitions(test_placement_modules PRIVATE
         "P_PLACEMENT_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementSettingsModule>\""
         "P_SNAPPING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementSnappingModule>\""
-        "P_TILING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementTilingModule>\""
         "P_PLACEMENT_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementSettingsModule,MODULE_METADATA_FILE>\""
         "P_SNAPPING_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementSnappingModule,MODULE_METADATA_FILE>\""
-        "P_TILING_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementTilingModule,MODULE_METADATA_FILE>\""
         "P_MODULE_STAGING_DIR=\"${FACET_MODULE_STAGING_DIR}\""
     )
+    if(TARGET PhosphorPlacementTilingModule)
+        target_compile_definitions(test_placement_modules PRIVATE
+            "P_TILING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementTilingModule>\""
+            "P_TILING_METADATA_JSON=\"$<TARGET_PROPERTY:PhosphorPlacementTilingModule,MODULE_METADATA_FILE>\""
+        )
+    endif()
     if(TARGET PhosphorPlacementScrollingModule)
         target_compile_definitions(test_placement_modules PRIVATE
             "P_SCROLLING_MODULE_PLUGIN=\"$<TARGET_FILE:PhosphorPlacementScrollingModule>\""

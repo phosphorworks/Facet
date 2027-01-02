@@ -46,17 +46,11 @@
 #ifndef P_SNAPPING_MODULE_PLUGIN
 #error "P_SNAPPING_MODULE_PLUGIN must be defined by tests/CMakeLists.txt"
 #endif
-#ifndef P_TILING_MODULE_PLUGIN
-#error "P_TILING_MODULE_PLUGIN must be defined by tests/CMakeLists.txt"
-#endif
 #ifndef P_PLACEMENT_METADATA_JSON
 #error "P_PLACEMENT_METADATA_JSON must be defined by tests/CMakeLists.txt"
 #endif
 #ifndef P_SNAPPING_METADATA_JSON
 #error "P_SNAPPING_METADATA_JSON must be defined by tests/CMakeLists.txt"
-#endif
-#ifndef P_TILING_METADATA_JSON
-#error "P_TILING_METADATA_JSON must be defined by tests/CMakeLists.txt"
 #endif
 #ifndef P_MODULE_STAGING_DIR
 #error "P_MODULE_STAGING_DIR must be defined by tests/CMakeLists.txt"
@@ -222,7 +216,9 @@ private Q_SLOTS:
         const QList<MetadataCase> cases{
             {QStringLiteral("placement"), QStringLiteral(P_PLACEMENT_METADATA_JSON)},
             {QStringLiteral("placement-snapping"), QStringLiteral(P_SNAPPING_METADATA_JSON)},
+#ifdef P_TILING_METADATA_JSON
             {QStringLiteral("placement-tiling"), QStringLiteral(P_TILING_METADATA_JSON)},
+#endif
 #ifdef P_SCROLLING_METADATA_JSON
             {QStringLiteral("placement-scrolling"), QStringLiteral(P_SCROLLING_METADATA_JSON)},
 #endif
@@ -258,7 +254,9 @@ private Q_SLOTS:
         const QList<PluginSpec> stagedModules{
             {QStringLiteral("placement.so"), QStringLiteral(P_PLACEMENT_MODULE_PLUGIN)},
             {QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)},
+#ifdef P_TILING_MODULE_PLUGIN
             {QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)},
+#endif
 #ifdef P_SCROLLING_MODULE_PLUGIN
             {QStringLiteral("placement-scrolling.so"), QStringLiteral(P_SCROLLING_MODULE_PLUGIN)},
 #endif
@@ -282,7 +280,11 @@ private Q_SLOTS:
         const QStringList ids = modules->moduleIds();
         QVERIFY(ids.contains(QStringLiteral("placement")));
         QVERIFY(ids.contains(QStringLiteral("placement-snapping")));
+#ifdef P_TILING_MODULE_PLUGIN
         QVERIFY(ids.contains(QStringLiteral("placement-tiling")));
+#else
+        QVERIFY(!ids.contains(QStringLiteral("placement-tiling")));
+#endif
 #ifdef P_SCROLLING_MODULE_PLUGIN
         QVERIFY(ids.contains(QStringLiteral("placement-scrolling")));
 #else
@@ -299,8 +301,10 @@ private Q_SLOTS:
         const QStringList standalonePages{
             QStringLiteral("placement-snapping:snapping-general"),
             QStringLiteral("placement-snapping:snapping-layouts"),
+#ifdef P_TILING_MODULE_PLUGIN
             QStringLiteral("placement-tiling:tiling-general"),
             QStringLiteral("placement-tiling:tiling-algorithms"),
+#endif
 #ifdef P_SCROLLING_MODULE_PLUGIN
             QStringLiteral("placement-scrolling:scrolling-general"),
             QStringLiteral("placement-scrolling:scrolling-columns"),
@@ -317,8 +321,10 @@ private Q_SLOTS:
         // Superseded legacy mode pages in placement.so are omitted.
         const QStringList supersededPages{
             QStringLiteral("placement:snapping-simple"),     QStringLiteral("placement:snapping-layouts"),
+#ifdef P_TILING_MODULE_PLUGIN
             QStringLiteral("placement:tiling-simple"),       QStringLiteral("placement:tiling-algorithm"),
             QStringLiteral("placement:tiling-library"),
+#endif
 #ifdef P_SCROLLING_MODULE_PLUGIN
             QStringLiteral("placement:scrolling-simple"),    QStringLiteral("placement:scrolling-columns"),
             QStringLiteral("placement:scrolling-templates"), QStringLiteral("placement:scrolling-tabs"),
@@ -338,8 +344,12 @@ private Q_SLOTS:
         // Standalone modules exclusively own their mode toggles.
         QVERIFY(app.pageToggle(QStringLiteral("placement-snapping:snapping")) != nullptr);
         QCOMPARE(app.pageToggle(QStringLiteral("placement:snapping")), nullptr);
+#ifdef P_TILING_MODULE_PLUGIN
         QVERIFY(app.pageToggle(QStringLiteral("placement-tiling:tiling")) != nullptr);
         QCOMPARE(app.pageToggle(QStringLiteral("placement:tiling")), nullptr);
+#else
+        QCOMPARE(app.pageToggle(QStringLiteral("placement-tiling:tiling")), nullptr);
+#endif
 #ifdef P_SCROLLING_MODULE_PLUGIN
         QVERIFY(app.pageToggle(QStringLiteral("placement-scrolling:scrolling")) != nullptr);
         QCOMPARE(app.pageToggle(QStringLiteral("placement:scrolling")), nullptr);
@@ -347,7 +357,10 @@ private Q_SLOTS:
         QCOMPARE(app.pageToggle(QStringLiteral("placement-scrolling:scrolling")), nullptr);
 #endif
 
-        QStringList doubleModes{QStringLiteral("snapping"), QStringLiteral("tiling")};
+        QStringList doubleModes{QStringLiteral("snapping")};
+#ifdef P_TILING_MODULE_PLUGIN
+        doubleModes.append(QStringLiteral("tiling"));
+#endif
 #ifdef P_SCROLLING_MODULE_PLUGIN
         doubleModes.append(QStringLiteral("scrolling"));
 #endif
@@ -367,19 +380,20 @@ private Q_SLOTS:
     {
         QVERIFY(QDir().mkpath(QStringLiteral(P_MODULE_STAGING_DIR)));
 
-        // Case 1: placement.so + placement-snapping.so + placement-tiling.so
-        // (placement-scrolling.so removed).
+        // Case 1: placement.so + placement-snapping.so (+ placement-tiling.so
+        // when present), without placement-scrolling.so.
         {
             QTemporaryDir staging(QStringLiteral(P_MODULE_STAGING_DIR "/without-scrolling-XXXXXX"));
             QVERIFY(staging.isValid());
             const QString controlDir = staging.filePath(QStringLiteral("control"));
-            QVERIFY(
-                stageModules(controlDir,
-                             {
-                                 {QStringLiteral("placement.so"), QStringLiteral(P_PLACEMENT_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)},
-                             }));
+            const QList<PluginSpec> stagedModules{
+                {QStringLiteral("placement.so"), QStringLiteral(P_PLACEMENT_MODULE_PLUGIN)},
+                {QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)},
+#ifdef P_TILING_MODULE_PLUGIN
+                {QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)},
+#endif
+            };
+            QVERIFY(stageModules(controlDir, stagedModules));
 
             PhosphorControl::ApplicationController app;
             PhosphorControl::SearchController search(&app);
@@ -398,7 +412,11 @@ private Q_SLOTS:
             const QStringList ids = modules->moduleIds();
             QVERIFY(ids.contains(QStringLiteral("placement")));
             QVERIFY(ids.contains(QStringLiteral("placement-snapping")));
+#ifdef P_TILING_MODULE_PLUGIN
             QVERIFY(ids.contains(QStringLiteral("placement-tiling")));
+#else
+            QVERIFY(!ids.contains(QStringLiteral("placement-tiling")));
+#endif
             QVERIFY(!ids.contains(QStringLiteral("placement-scrolling")));
 
             for (const QString& id : ids) {
@@ -407,46 +425,69 @@ private Q_SLOTS:
                          qPrintable(QStringLiteral("Module %1 failed to load: %2").arg(id, error)));
             }
 
-            // Missing placement-scrolling module registers no pages and no toggle.
+            // Missing standalone modules register no pages and no toggle.
             for (const PhosphorControl::PageRegistry::Entry& entry : app.registry()->allPagesRef()) {
                 QVERIFY2(!entry.id.startsWith(QStringLiteral("placement-scrolling:")),
                          qPrintable(QStringLiteral("Unexpected missing-module page %1").arg(entry.id)));
+#ifndef P_TILING_MODULE_PLUGIN
+                QVERIFY2(!entry.id.startsWith(QStringLiteral("placement-tiling:")),
+                         qPrintable(QStringLiteral("Unexpected missing-module page %1").arg(entry.id)));
+#endif
             }
             QCOMPARE(app.pageToggle(QStringLiteral("placement-scrolling:scrolling")), nullptr);
+#ifndef P_TILING_MODULE_PLUGIN
+            QCOMPARE(app.pageToggle(QStringLiteral("placement-tiling:tiling")), nullptr);
+#endif
 
             // Present standalone modules keep exclusive ownership of their toggles.
             QVERIFY(app.pageToggle(QStringLiteral("placement-snapping:snapping")) != nullptr);
             QCOMPARE(app.pageToggle(QStringLiteral("placement:snapping")), nullptr);
+#ifdef P_TILING_MODULE_PLUGIN
             QVERIFY(app.pageToggle(QStringLiteral("placement-tiling:tiling")) != nullptr);
             QCOMPARE(app.pageToggle(QStringLiteral("placement:tiling")), nullptr);
+#endif
 
-            assertZeroRegistryDuplicates(app.registry(),
-                                         knownDoubles({QStringLiteral("snapping"), QStringLiteral("tiling")}));
+            QStringList doubleModes{QStringLiteral("snapping")};
+#ifdef P_TILING_MODULE_PLUGIN
+            doubleModes.append(QStringLiteral("tiling"));
+#endif
+            assertZeroRegistryDuplicates(app.registry(), knownDoubles(doubleModes));
             assertZeroDuplicateModeToggles(app);
-            assertZeroSearchDuplicates(
-                search,
-                {QStringLiteral("snapping"), QStringLiteral("tiling"), QStringLiteral("scrolling"),
-                 QStringLiteral("layout")},
-                {QStringLiteral("placement:snapping-simple"), QStringLiteral("placement:snapping-layouts"),
-                 QStringLiteral("placement:tiling-simple"), QStringLiteral("placement:tiling-algorithm"),
-                 QStringLiteral("placement:tiling-library"), QStringLiteral("placement-scrolling:scrolling-general"),
-                 QStringLiteral("placement-scrolling:scrolling-columns"),
-                 QStringLiteral("placement-scrolling:scrolling-templates"),
-                 QStringLiteral("placement-scrolling:scrolling-tabs")});
+            QStringList forbiddenPages{
+                QStringLiteral("placement:snapping-simple"),
+                QStringLiteral("placement:snapping-layouts"),
+#ifdef P_TILING_MODULE_PLUGIN
+                QStringLiteral("placement:tiling-simple"),
+                QStringLiteral("placement:tiling-algorithm"),
+                QStringLiteral("placement:tiling-library"),
+#else
+                QStringLiteral("placement-tiling:tiling-general"),
+                QStringLiteral("placement-tiling:tiling-algorithms"),
+#endif
+                QStringLiteral("placement-scrolling:scrolling-general"),
+                QStringLiteral("placement-scrolling:scrolling-columns"),
+                QStringLiteral("placement-scrolling:scrolling-templates"),
+                QStringLiteral("placement-scrolling:scrolling-tabs"),
+            };
+            assertZeroSearchDuplicates(search,
+                                       {QStringLiteral("snapping"), QStringLiteral("tiling"),
+                                        QStringLiteral("scrolling"), QStringLiteral("layout")},
+                                       forbiddenPages);
         }
 
         // Case 2: Standalone mode plugins without placement-scrolling.so (and
-        // without legacy placement.so): scrolling pages vanish completely.
+        // without legacy placement.so): missing mode pages vanish completely.
         {
             QTemporaryDir staging(QStringLiteral(P_MODULE_STAGING_DIR "/standalone-two-modes-XXXXXX"));
             QVERIFY(staging.isValid());
             const QString controlDir = staging.filePath(QStringLiteral("control"));
-            QVERIFY(
-                stageModules(controlDir,
-                             {
-                                 {QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)},
-                                 {QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)},
-                             }));
+            const QList<PluginSpec> stagedModules{
+                {QStringLiteral("placement-snapping.so"), QStringLiteral(P_SNAPPING_MODULE_PLUGIN)},
+#ifdef P_TILING_MODULE_PLUGIN
+                {QStringLiteral("placement-tiling.so"), QStringLiteral(P_TILING_MODULE_PLUGIN)},
+#endif
+            };
+            QVERIFY(stageModules(controlDir, stagedModules));
 
             PhosphorControl::ApplicationController app;
             PhosphorControl::SearchController search(&app);
@@ -463,7 +504,11 @@ private Q_SLOTS:
             QVERIFY(modules->refusedModules().isEmpty());
             const QStringList ids = modules->moduleIds();
             QVERIFY(ids.contains(QStringLiteral("placement-snapping")));
+#ifdef P_TILING_MODULE_PLUGIN
             QVERIFY(ids.contains(QStringLiteral("placement-tiling")));
+#else
+            QVERIFY(!ids.contains(QStringLiteral("placement-tiling")));
+#endif
             QVERIFY(!ids.contains(QStringLiteral("placement-scrolling")));
 
             for (const QString& id : ids) {
@@ -473,18 +518,32 @@ private Q_SLOTS:
             }
 
             QVERIFY(app.registry()->hasPage(QStringLiteral("placement-snapping:snapping-general")));
+#ifdef P_TILING_MODULE_PLUGIN
             QVERIFY(app.registry()->hasPage(QStringLiteral("placement-tiling:tiling-general")));
+#endif
             for (const PhosphorControl::PageRegistry::Entry& entry : app.registry()->allPagesRef()) {
                 QVERIFY2(!entry.id.contains(QStringLiteral("scrolling")),
                          qPrintable(QStringLiteral("Unexpected scrolling page %1").arg(entry.id)));
+#ifndef P_TILING_MODULE_PLUGIN
+                QVERIFY2(!entry.id.contains(QStringLiteral("tiling")),
+                         qPrintable(QStringLiteral("Unexpected tiling page %1").arg(entry.id)));
+#endif
             }
 
             assertZeroRegistryDuplicates(app.registry());
             assertZeroDuplicateModeToggles(app);
-            assertZeroSearchDuplicates(search, {QStringLiteral("snapping"), QStringLiteral("tiling")}, {});
+            QStringList searchQueries{QStringLiteral("snapping")};
+#ifdef P_TILING_MODULE_PLUGIN
+            searchQueries.append(QStringLiteral("tiling"));
+#endif
+            assertZeroSearchDuplicates(search, searchQueries, {});
             search.setLimit(-1);
             search.setQuery(QStringLiteral("scrolling"));
             QVERIFY(search.results().isEmpty());
+#ifndef P_TILING_MODULE_PLUGIN
+            search.setQuery(QStringLiteral("tiling"));
+            QVERIFY(search.results().isEmpty());
+#endif
         }
     }
 };
