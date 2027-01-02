@@ -300,13 +300,18 @@ void checkSections(QQuickWindow& window, PhosphorControl::ModuleHost& modules, c
     }
 }
 
-/// Opens an ordering page first, which shows zone previews and does not read
+/// Opens the page Priority first, which shows zone previews and does not read
 /// the settings of the placement module itself. Its previews show the colors
 /// of the user: ZoneColorDefaults of Phosphor.Components reads the settings
 /// of the module.
 void checkZoneColors(QQmlApplicationEngine& engine, PhosphorControl::ApplicationController& app, QStringList& failures)
 {
-    const QString page = QStringLiteral("placement:snapping-ordering");
+    const QString page = QStringLiteral("placement:priority");
+    if (app.registry()->hasPage(QStringLiteral("placement:general")) && !app.registry()->hasPage(page)) {
+        failures.append(
+            QStringLiteral("the placement module has no page %1, so no zone preview was checked").arg(page));
+        return;
+    }
     if (!app.registry()->hasPage(page)
         || (!app.registry()->allowedInMode(page, false) && !app.registry()->allowedInMode(page, true))) {
         return;
