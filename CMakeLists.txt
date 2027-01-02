@@ -189,7 +189,6 @@ qt_add_qml_module(facet
         "${_facet_qml_dir}/dialogs/ConfirmDialogs.qml"
         "${_facet_qml_dir}/dialogs/CreditsDialog.qml"
         "${_facet_qml_dir}/dialogs/KeyboardShortcutOverlay.qml"
-        "${_facet_qml_dir}/dialogs/WhatsNewDialog.qml"
         "${_facet_qml_dir}/pages/AboutPage.qml"
     NO_PLUGIN
 )

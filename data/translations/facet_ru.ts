@@ -652,7 +652,7 @@
         <translation>О программе %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="429"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="418"/>
         <source>Appearance</source>
         <translation>Внешний вид</translation>
     </message>
@@ -704,69 +704,69 @@
         <translation>справка</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="206"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="201"/>
         <source>Keyboard shortcuts</source>
         <translation>Комбинации клавиш</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="213"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="208"/>
         <source>Keyboard shortcuts (?)</source>
         <comment>@info:tooltip, ? is the keyboard shortcut</comment>
         <translation>Комбинации клавиш (?)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="222"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="230"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="217"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="225"/>
         <source>Page actions</source>
         <translation>Действия страницы</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="320"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="315"/>
         <source>Save did not complete. %1</source>
         <translation>Сохранение не завершено. %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="329"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="324"/>
         <source>No details were reported.</source>
         <translation>Подробности не сообщены.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="330"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="325"/>
         <source>Discard did not complete. %1</source>
         <translation>Отмена не завершена. %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="322"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="317"/>
         <source>Save did not complete. Some pages still have unsaved changes.</source>
         <translation>Сохранение не завершено. На некоторых страницах остались несохранённые изменения.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="324"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="319"/>
         <source>Save did not complete. Still unsaved on: %1</source>
         <translation>Сохранение не завершено. Не сохранено на: %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="378"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="373"/>
         <source>Reset page to defaults</source>
         <translation>Сбросить страницу к значениям по умолчанию</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="391"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="386"/>
         <source>Discard changes on this page</source>
         <translation>Отменить изменения на этой странице</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="448"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="437"/>
         <source>Advanced</source>
         <translation>Дополнительно</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="448"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="437"/>
         <source>Simple</source>
         <translation>Простой</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="485"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="474"/>
         <source>Toggle advanced settings</source>
         <translation>Переключить дополнительные параметры</translation>
     </message>
@@ -893,9 +893,9 @@
         <translation>Отмена изменений здесь также отбрасывает несохранённые изменения на других страницах этой области функций, включая скрытые в данный момент. Изменения в других областях будут сохранены.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="72"/>
-        <source>What is new</source>
-        <translation type="unfinished"></translation>
+        <location filename=".qml-stubs/host/qml/pages/AboutPage.qml.cpp" line="22"/>
+        <source>What&apos;s new</source>
+        <translation>Что нового</translation>
     </message>
     <message>
         <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="70"/>
@@ -905,7 +905,6 @@
     <message>
         <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="71"/>
         <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="189"/>
-        <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="73"/>
         <source>Close</source>
         <translation>Закрытие</translation>
     </message>
@@ -947,8 +946,8 @@
     <message>
         <location filename="../../src/main.cpp" line="70"/>
         <location filename="../../src/main.cpp" line="72"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="165"/>
-        <location filename=".qml-stubs/host/qml/pages/AboutPage.qml.cpp" line="20"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="160"/>
+        <location filename=".qml-stubs/host/qml/pages/AboutPage.qml.cpp" line="57"/>
         <source>Facet</source>
         <translation>Facet</translation>
     </message>
@@ -959,53 +958,53 @@
         <translation>Открыть «О программе»</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="165"/>
+        <location filename="../../src/app/aboutpage.cpp" line="170"/>
         <source>About</source>
         <comment>the page about this app</comment>
         <translation>О программе</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <location filename="../../src/app/aboutpage.cpp" line="176"/>
         <source>version</source>
         <translation>версия</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <location filename="../../src/app/aboutpage.cpp" line="176"/>
         <source>license</source>
         <translation>лицензия</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <location filename="../../src/app/aboutpage.cpp" line="176"/>
         <source>credits</source>
         <translation>авторы</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="172"/>
+        <location filename="../../src/app/aboutpage.cpp" line="177"/>
         <source>release notes</source>
         <translation>примечания к выпуску</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="172"/>
+        <location filename="../../src/app/aboutpage.cpp" line="177"/>
         <source>documentation</source>
         <translation>документация</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="173"/>
+        <location filename="../../src/app/aboutpage.cpp" line="178"/>
         <source>source code</source>
         <translation>исходный код</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="173"/>
+        <location filename="../../src/app/aboutpage.cpp" line="178"/>
         <source>report a problem</source>
         <translation>сообщить о проблеме</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="174"/>
+        <location filename="../../src/app/aboutpage.cpp" line="179"/>
         <source>community</source>
         <translation>сообщество</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="174"/>
+        <location filename="../../src/app/aboutpage.cpp" line="179"/>
         <source>modules</source>
         <translation>модули</translation>
     </message>

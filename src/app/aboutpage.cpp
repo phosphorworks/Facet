@@ -77,6 +77,11 @@ QVariantList AboutPageController::apps() const
     return m_apps;
 }
 
+WhatsNew* AboutPageController::releaseNotes() const
+{
+    return m_whatsNew;
+}
+
 void AboutPageController::updateUnseenReleases()
 {
     if (!m_modules || !m_whatsNew) {
