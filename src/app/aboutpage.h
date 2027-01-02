@@ -34,6 +34,7 @@ class AboutPageController final : public PhosphorControl::PageController
     Q_PROPERTY(bool hasUnseenReleases READ hasUnseenReleases NOTIFY unseenReleasesChanged)
     Q_PROPERTY(QStringList unseenModuleIds READ unseenModuleIds NOTIFY unseenReleasesChanged)
     Q_PROPERTY(QVariantList apps READ apps NOTIFY appsChanged)
+    Q_PROPERTY(Facet::WhatsNew* releaseNotes READ releaseNotes CONSTANT)
 
 public:
     /// The page belongs to the controller of the window, which outlives both
@@ -57,6 +58,9 @@ public:
     /// that is a part of an app gives no license and no source, and it is not
     /// in the list.
     [[nodiscard]] QVariantList apps() const;
+
+    /// The release notes of each app.
+    [[nodiscard]] WhatsNew* releaseNotes() const;
 
     bool isDirty() const override;
     void apply() override;

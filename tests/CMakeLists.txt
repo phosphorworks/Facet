@@ -1,8 +1,8 @@
 # SPDX-FileCopyrightText: 2026 Phosphor Works Team
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
-# The test suite of Facet: host tier, host firewall, window shell, What is new
-# dialog, translation catalogs, and full offscreen page check with placement.so.
+# The test suite of Facet: host tier, host firewall, window shell, the page
+# About, translation catalogs, and full offscreen page check with placement.so.
 
 find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS Test)
 
@@ -133,7 +133,7 @@ target_compile_definitions(test_settings_shell PRIVATE
 )
 add_test(NAME test_settings_shell COMMAND test_settings_shell)
 
-# ── What is new dialog QML test (self-contained control module fixture) ──────
+# ── A control module with release notes, for the tests of the window ─────────
 add_library(test_whatsnew_module MODULE fixtures/testwhatsnewmodule.cpp)
 set_target_properties(test_whatsnew_module PROPERTIES
     PREFIX ""
@@ -148,36 +148,6 @@ phosphor_add_control_module_metadata(test_whatsnew_module
     METADATA "${CMAKE_CURRENT_SOURCE_DIR}/fixtures/whatsnew-module.json"
 )
 phosphor_stamp_seam_plugin(test_whatsnew_module)
-
-add_executable(test_whatsnew_dialog
-    test_whatsnew_dialog.cpp
-    "${PROJECT_SOURCE_DIR}/src/app/shellqmli18n.cpp"
-    "${PROJECT_SOURCE_DIR}/src/appstate/whatsnewhistory.cpp"
-)
-target_link_libraries(test_whatsnew_dialog PRIVATE
-    Qt6::Test
-    Qt6::Core
-    Qt6::Gui
-    Qt6::Qml
-    Qt6::Quick
-    Qt6::QuickControls2
-    facet_host
-    PhosphorControl::PhosphorControl
-    PhosphorFsLoader::PhosphorFsLoader
-    PhosphorPaths::PhosphorPaths
-    PhosphorRegistry::PhosphorRegistry
-)
-add_dependencies(test_whatsnew_dialog test_whatsnew_module)
-if(TARGET PhosphorDesignQmlSharedplugin)
-    add_dependencies(test_whatsnew_dialog PhosphorDesignQmlSharedplugin)
-endif()
-target_compile_definitions(test_whatsnew_dialog PRIVATE
-    "P_SOURCE_DIR=\"${PROJECT_SOURCE_DIR}\""
-    "P_TEST_MODULE_PLUGIN=\"$<TARGET_FILE:test_whatsnew_module>\""
-    "P_MODULE_STAGING_DIR=\"${FACET_MODULE_STAGING_DIR}\""
-    "P_QML_IMPORT_DIR=\"${CMAKE_BINARY_DIR}/qml_install\""
-)
-add_test(NAME test_whatsnew_dialog COMMAND test_whatsnew_dialog)
 
 # ── Sidebar About titles QML test (Main.qml in Simple & Advanced modes) ──────
 add_executable(test_sidebar_titles
@@ -195,7 +165,6 @@ set(_facet_sidebar_test_qml_files
     dialogs/ConfirmDialogs.qml
     dialogs/CreditsDialog.qml
     dialogs/KeyboardShortcutOverlay.qml
-    dialogs/WhatsNewDialog.qml
     pages/AboutPage.qml
 )
 set(_facet_sidebar_test_qml_paths)
@@ -261,7 +230,6 @@ set(_facet_about_test_qml_files
     dialogs/ConfirmDialogs.qml
     dialogs/CreditsDialog.qml
     dialogs/KeyboardShortcutOverlay.qml
-    dialogs/WhatsNewDialog.qml
     pages/AboutPage.qml
 )
 set(_facet_about_test_qml_paths)

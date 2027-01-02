@@ -279,7 +279,7 @@ private Q_SLOTS:
     /// Main.qml uses PhosphorSettings.SettingsAppWindow, draws dirty badges on
     /// its own, wires unseen release badges through badgeCounts, never
     /// hardcodes a daemon switch or plasmazones:about, and never auto-opens
-    /// What is new on startup.
+    /// the release notes on startup.
     void mainQml_badgesDirtyRowsAndUnseenAboutWithoutAutoOpen()
     {
         const QString mainQml = readSource("qml/Main.qml");
@@ -289,9 +289,7 @@ private Q_SLOTS:
         QVERIFY(windowBlock.contains(QRegularExpression(QStringLiteral("\\n\\s*visible:\\s*true\\b"))));
         QVERIFY(mainQml.contains(QStringLiteral("sidebar.dirtyBadges: true")));
         QVERIFY(mainQml.contains(QStringLiteral("sidebar.badgeCounts: window._unseenBadgeCounts")));
-        QCOMPARE(mainQml.count(QStringLiteral("whatsNewDialog.open(")), 1);
-        QVERIFY(
-            mainQml.contains(QStringLiteral("function showWhatsNew(): void {\n        whatsNewDialog.open();\n    }")));
+        QVERIFY(!mainQml.contains(QStringLiteral("prepareForOpen")));
         QVERIFY(!mainQml.contains(QStringLiteral("Timer {")));
         QVERIFY(!mainQml.contains(QStringLiteral("headerTrailing:")));
         QVERIFY(!mainQml.contains(QStringLiteral("plasmazones:about")));
@@ -401,7 +399,6 @@ private Q_SLOTS:
             {QStringLiteral("GlobalSearchField"),
              "qml/components/GlobalSearchField.qml",
              {QStringLiteral("registry"), QStringLiteral("host")}},
-            {QStringLiteral("WhatsNewDialog"), "qml/dialogs/WhatsNewDialog.qml", {QStringLiteral("whatsNew")}},
             {QStringLiteral("KeyboardShortcutOverlay"),
              "qml/dialogs/KeyboardShortcutOverlay.qml",
              {QStringLiteral("modules")}},

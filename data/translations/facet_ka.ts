@@ -651,7 +651,7 @@
         <translation>%1-ის შესახებ</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="429"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="418"/>
         <source>Appearance</source>
         <translation>გარეგნობა</translation>
     </message>
@@ -703,69 +703,69 @@
         <translation>დახმარება</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="206"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="201"/>
         <source>Keyboard shortcuts</source>
         <translation>კლავიატურის მალსახმობები</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="213"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="208"/>
         <source>Keyboard shortcuts (?)</source>
         <comment>@info:tooltip, ? is the keyboard shortcut</comment>
         <translation>კლავიატურის მალსახმობები (?)</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="222"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="230"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="217"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="225"/>
         <source>Page actions</source>
         <translation>გვერდის მოქმედებები</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="320"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="315"/>
         <source>Save did not complete. %1</source>
         <translation>შენახვა არ დასრულებულა. %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="329"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="324"/>
         <source>No details were reported.</source>
         <translation>დეტალები არ მოწოდებულა.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="330"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="325"/>
         <source>Discard did not complete. %1</source>
         <translation>გაუქმება არ დასრულებულა. %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="322"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="317"/>
         <source>Save did not complete. Some pages still have unsaved changes.</source>
         <translation>შენახვა ვერ დასრულდა. ზოგიერთ გვერდს ჯერ კიდევ აქვს შეუნახავი ცვლილებები.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="324"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="319"/>
         <source>Save did not complete. Still unsaved on: %1</source>
         <translation>შენახვა ვერ დასრულდა. ჯერ კიდევ შეუნახავია: %1</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="378"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="373"/>
         <source>Reset page to defaults</source>
         <translation>გვერდის საწყისებზე დაბრუნება</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="391"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="386"/>
         <source>Discard changes on this page</source>
         <translation>ამ გვერდის ცვლილებების გაუქმება</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="448"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="437"/>
         <source>Advanced</source>
         <translation>დამატებითი</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="448"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="437"/>
         <source>Simple</source>
         <translation>მარტივი</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="485"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="474"/>
         <source>Toggle advanced settings</source>
         <translation>დამატებითი პარამეტრების გადართვა</translation>
     </message>
@@ -892,8 +892,8 @@
         <translation>აქ გაუქმება ასევე შლის ამ ფუნქციური არეალის სხვა გვერდების შეუნახავ ცვლილებებს, მათ შორის ამჟამად დამალულებსაც. სხვაგან ცვლილებები შენარჩუნდება.</translation>
     </message>
     <message>
-        <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="72"/>
-        <source>What is new</source>
+        <location filename=".qml-stubs/host/qml/pages/AboutPage.qml.cpp" line="22"/>
+        <source>What&apos;s new</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -904,7 +904,6 @@
     <message>
         <location filename=".qml-stubs/host/qml/dialogs/CreditsDialog.qml.cpp" line="71"/>
         <location filename=".qml-stubs/host/qml/dialogs/KeyboardShortcutOverlay.qml.cpp" line="189"/>
-        <location filename=".qml-stubs/host/qml/dialogs/WhatsNewDialog.qml.cpp" line="73"/>
         <source>Close</source>
         <translation>დახურვა</translation>
     </message>
@@ -946,8 +945,8 @@
     <message>
         <location filename="../../src/main.cpp" line="70"/>
         <location filename="../../src/main.cpp" line="72"/>
-        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="165"/>
-        <location filename=".qml-stubs/host/qml/pages/AboutPage.qml.cpp" line="20"/>
+        <location filename=".qml-stubs/host/qml/Main.qml.cpp" line="160"/>
+        <location filename=".qml-stubs/host/qml/pages/AboutPage.qml.cpp" line="57"/>
         <source>Facet</source>
         <translation>Facet</translation>
     </message>
@@ -958,53 +957,53 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="165"/>
+        <location filename="../../src/app/aboutpage.cpp" line="170"/>
         <source>About</source>
         <comment>the page about this app</comment>
         <translation>შესახებ</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <location filename="../../src/app/aboutpage.cpp" line="176"/>
         <source>version</source>
         <translation>ვერსია</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <location filename="../../src/app/aboutpage.cpp" line="176"/>
         <source>license</source>
         <translation>ლიცენზია</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="171"/>
+        <location filename="../../src/app/aboutpage.cpp" line="176"/>
         <source>credits</source>
         <translation>მადლობები</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="172"/>
+        <location filename="../../src/app/aboutpage.cpp" line="177"/>
         <source>release notes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="172"/>
+        <location filename="../../src/app/aboutpage.cpp" line="177"/>
         <source>documentation</source>
         <translation>დოკუმენტაცია</translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="173"/>
+        <location filename="../../src/app/aboutpage.cpp" line="178"/>
         <source>source code</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="173"/>
+        <location filename="../../src/app/aboutpage.cpp" line="178"/>
         <source>report a problem</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="174"/>
+        <location filename="../../src/app/aboutpage.cpp" line="179"/>
         <source>community</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/app/aboutpage.cpp" line="174"/>
+        <location filename="../../src/app/aboutpage.cpp" line="179"/>
         <source>modules</source>
         <translation type="unfinished"></translation>
     </message>

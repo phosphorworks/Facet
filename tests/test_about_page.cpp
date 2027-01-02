@@ -24,6 +24,7 @@
 #include <PhosphorPaths/QmlRuntime.h>
 #include <PhosphorRegistry/PluginCatalog.h>
 
+#include <QAccessible>
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
@@ -31,6 +32,7 @@
 #include <QGuiApplication>
 #include <QImage>
 #include <QLocale>
+#include <QPointer>
 #include <QQmlApplicationEngine>
 #include <QQmlContext>
 #include <QQmlError>
@@ -276,8 +278,32 @@ struct Window
     {
         QQuickItem* const item = findItem(window->contentItem(), QStringLiteral("facetAboutPage"));
         constexpr int kLoaderReady = 1;
-        return item && item->parentItem() && item->parentItem()->property("status").toInt() == kLoaderReady ? item
-                                                                                                            : nullptr;
+        const QQuickItem* const loader = item && item->parentItem() ? item->parentItem()->parentItem() : nullptr;
+        return loader && loader->property("status").toInt() == kLoaderReady ? item : nullptr;
+    }
+
+    // The release notes, while the page shows them.
+    [[nodiscard]] QQuickItem* notes() const
+    {
+        return findItem(window->contentItem(), QStringLiteral("facetReleaseNotes"));
+    }
+
+    [[nodiscard]] QString title() const
+    {
+        return textOf(window->contentItem(), QStringLiteral("breadcrumbCurrent"));
+    }
+
+    // Opens the page, and then the release notes with the button of their row.
+    bool openNotes()
+    {
+        controller.setCurrentPageId(QStringLiteral("about"));
+        if (!QTest::qWaitFor([this] {
+                return page() != nullptr;
+            })) {
+            return false;
+        }
+        return QMetaObject::invokeMethod(findItem(page(), QStringLiteral("aboutLinkButton:whatsNew")), "click")
+            && notes();
     }
 
     // The popup whose content has the object name @p name.
@@ -506,15 +532,255 @@ private Q_SLOTS:
         QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
     }
 
-    void whatsNewOpensItsDialog()
+    // The release notes take the place of the page. Each way back shows the page again.
+    void whatsNewOpensInThePage()
     {
         Window w;
         QVERIFY2(w.open(), qPrintable(w.problems()));
+        QVERIFY(QTest::qWaitForWindowActive(w.window));
+        QVERIFY(w.addPage());
         w.controller.setCurrentPageId(QStringLiteral("about"));
         QTRY_VERIFY(w.page());
-        QVERIFY(QMetaObject::invokeMethod(findItem(w.page(), QStringLiteral("aboutLinkButton:whatsNew")), "click"));
-        QTRY_VERIFY(w.popup(QStringLiteral("whatsNewCard"))
-                    && w.popup(QStringLiteral("whatsNewCard"))->property("opened").toBool());
+        QCOMPARE(w.title(), QStringLiteral("About"));
+        QCOMPARE(w.notes(), nullptr);
+        const QPointer<QQuickItem> button = findItem(w.page(), QStringLiteral("aboutLinkButton:whatsNew"));
+        QVERIFY(button);
+        button->forceActiveFocus();
+        QTest::keyClick(w.window, Qt::Key_Space);
+        QVERIFY(w.notes());
+        QVERIFY(w.notes()->isVisible());
+        QVERIFY(!w.page()->isVisible());
+        QTRY_COMPARE(w.title(), QStringLiteral("What's new"));
+        QCOMPARE(w.controller.currentPageId(), QStringLiteral("about"));
+
+        // Shift+Tab goes to a control before the release notes, and the next stop of Tab is in them.
+        const auto focusIsIn = [&w](const QQuickItem* item) {
+            const QQuickItem* const focused = w.window->activeFocusItem();
+            return focused && (focused == item || item->isAncestorOf(focused));
+        };
+        QQuickItem* const loader = w.notes()->parentItem();
+        QVERIFY(loader->hasActiveFocus());
+        QAccessibleInterface* const accessible = QAccessible::queryAccessibleInterface(loader);
+        QVERIFY(accessible);
+        QCOMPARE(accessible->role(), QAccessible::Grouping);
+        QCOMPARE(accessible->text(QAccessible::Name), QStringLiteral("What's new"));
+        QTest::keyClick(w.window, Qt::Key_Backtab, Qt::ShiftModifier);
+        QVERIFY(w.window->activeFocusItem());
+        QVERIFY(!focusIsIn(loader));
+        QVERIFY(!focusIsIn(w.page()));
+        loader->forceActiveFocus();
+        QTest::keyClick(w.window, Qt::Key_Tab);
+        QVERIFY(focusIsIn(w.notes()));
+
+        // The Back key goes to the page and to the button that opened the release notes.
+        QTest::keyClick(w.window, Qt::Key_Left, Qt::AltModifier);
+        QTRY_VERIFY(!w.notes());
+        QCOMPARE(w.controller.currentPageId(), QStringLiteral("about"));
+        QVERIFY(w.page()->isVisible());
+        QVERIFY(button && button->hasActiveFocus());
+        QTRY_COMPARE(w.title(), QStringLiteral("About"));
+
+        // The name of the page in the title does the same.
+        QVERIFY(w.openNotes());
+        QTRY_VERIFY(findItem(w.window->contentItem(), QStringLiteral("breadcrumbSegment:about")));
+        QVERIFY(QMetaObject::invokeMethod(findItem(w.window->contentItem(), QStringLiteral("breadcrumbSegment:about")),
+                                          "click"));
+        QTRY_VERIFY(!w.notes());
+
+        // An old address of an About page shows the page too. The focus goes to the page, because the control that had
+        // it is gone.
+        QVERIFY(w.openNotes());
+        QVERIFY(loader->hasActiveFocus());
+        w.host->navigateTo(QStringLiteral("phosphor:about"));
+        QTRY_VERIFY(!w.notes());
+        QTRY_VERIFY(focusIsIn(w.page()));
+
+        // Another page closes the release notes.
+        QVERIFY(w.openNotes());
+        QTest::keyClick(w.window, Qt::Key_PageDown, Qt::ControlModifier);
+        QTRY_COMPARE(w.controller.currentPageId(), QStringLiteral("other"));
+        QTRY_VERIFY(!w.notes());
+        // The empty place of the release notes does not get the keys when the user comes back.
+        w.controller.setCurrentPageId(QStringLiteral("about"));
+        QTRY_VERIFY(w.page());
+        QCOMPARE(w.page()->parentItem(), loader->parentItem());
+        QVERIFY(!loader->hasFocus());
+        QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
+    }
+
+    // The badges go away when the release notes open, and the new releases keep theirs until the user closes them.
+    void theReleaseNotesMarkEachReleaseAsSeen()
+    {
+        Window w;
+        QVERIFY2(w.open(), qPrintable(w.problems()));
+        QVERIFY(w.openNotes());
+        const auto firstIsUnseen = [&w] {
+            return w.notes()->property("releases").toList().constFirst().toMap().value(QStringLiteral("unseen"));
+        };
+        QVERIFY(!w.whatsNew->hasUnseen());
+        QVERIFY(!w.page()->property("hasUnseenReleases").toBool());
+        QCOMPARE(firstIsUnseen(), QVariant(true));
+        QVERIFY(w.window->property("_unseenBadgeCounts").toMap().isEmpty());
+        // The window reads the state again when it becomes active, and a module can change.
+        w.whatsNew->refresh();
+        QCOMPARE(firstIsUnseen(), QVariant(true));
+        Q_EMIT w.host->modules()->modulesChanged();
+        QCOMPARE(firstIsUnseen(), QVariant(true));
+
+        QTest::keyClick(w.window, Qt::Key_Left, Qt::AltModifier);
+        QTRY_VERIFY(!w.notes());
+        QVERIFY(w.openNotes());
+        QCOMPARE(firstIsUnseen(), QVariant(false));
+        QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
+    }
+
+    void theReleaseNotesSearchAndOpenAnIssue()
+    {
+        QList<QUrl> opened;
+        Window w;
+        QVERIFY(w.stage());
+        w.whatsNew->setUrlOpener([&opened](const QUrl& url) {
+            opened.append(url);
+            return true;
+        });
+        QVERIFY2(w.open(), qPrintable(w.problems()));
+        QVERIFY(w.openNotes());
+        QVERIFY(w.notes()->setProperty("query", QStringLiteral("163")));
+        QTRY_VERIFY(isShown(w.notes(), QStringLiteral("issueLink")));
+        QVERIFY(QMetaObject::invokeMethod(findItem(w.notes(), QStringLiteral("issueLink")), "click"));
+        QCOMPARE(opened, QList<QUrl>{QUrl(QStringLiteral("https://github.com/phosphorworks/Facet/issues/163"))});
+        QVERIFY(w.notes()->setProperty("query", QStringLiteral("no such text")));
+        QTRY_VERIFY(isShown(w.notes(), QStringLiteral("emptyState")));
+
+        // The release notes open with no search the next time.
+        QTest::keyClick(w.window, Qt::Key_Left, Qt::AltModifier);
+        QTRY_VERIFY(!w.notes());
+        QVERIFY(w.openNotes());
+        QCOMPARE(w.notes()->property("query").toString(), QString());
+        QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
+    }
+
+    // Escape clears the search first. The next Escape goes back to the button that opened the release notes.
+    void escapeClearsTheSearchAndThenClosesTheReleaseNotes()
+    {
+        Window w;
+        QVERIFY2(w.open(), qPrintable(w.problems()));
+        QVERIFY(QTest::qWaitForWindowActive(w.window));
+        w.controller.setCurrentPageId(QStringLiteral("about"));
+        QTRY_VERIFY(w.page());
+        const QPointer<QQuickItem> button = findItem(w.page(), QStringLiteral("aboutLinkButton:whatsNew"));
+        QVERIFY(button);
+        button->forceActiveFocus();
+        QTest::keyClick(w.window, Qt::Key_Space);
+        QVERIFY(w.notes());
+        QQuickItem* const field = findItem(w.notes(), QStringLiteral("searchField"));
+        QVERIFY(field);
+        field->forceActiveFocus();
+        for (const char key : {'z', 'o', 'n', 'e'}) {
+            QTest::keyClick(w.window, key);
+        }
+        QCOMPARE(field->property("text").toString(), QStringLiteral("zone"));
+        QTest::keyClick(w.window, Qt::Key_Return);
+        QVERIFY(w.notes());
+        QCOMPARE(field->property("text").toString(), QStringLiteral("zone"));
+
+        QTest::keyClick(w.window, Qt::Key_Escape);
+        QCOMPARE(field->property("text").toString(), QString());
+        QVERIFY(w.notes());
+        QVERIFY(field->hasActiveFocus());
+        QTest::keyClick(w.window, Qt::Key_Escape);
+        QTRY_VERIFY(!w.notes());
+        QCOMPARE(w.controller.currentPageId(), QStringLiteral("about"));
+        QVERIFY(button && button->hasActiveFocus());
+        QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
+    }
+
+    // The button that clears the search goes away with the text. The keys work after that.
+    void theKeysWorkAfterTheClearButtonIsGone()
+    {
+        Window w;
+        QVERIFY2(w.open(), qPrintable(w.problems()));
+        QVERIFY(QTest::qWaitForWindowActive(w.window));
+        QVERIFY(w.openNotes());
+        QQuickItem* const loader = w.notes()->parentItem();
+        QQuickItem* const field = findItem(w.notes(), QStringLiteral("searchField"));
+        QVERIFY(field);
+        QVERIFY(field->setProperty("text", QStringLiteral("zone")));
+        field->forceActiveFocus(Qt::TabFocusReason);
+        QTest::keyClick(w.window, Qt::Key_Tab);
+        QQuickItem* const clear = w.window->activeFocusItem();
+        QVERIFY(clear && clear != field && field->isAncestorOf(clear));
+        QTest::keyClick(w.window, Qt::Key_Space);
+        QCOMPARE(field->property("text").toString(), QString());
+        QTRY_VERIFY(!clear->isVisible());
+
+        QTest::keyClick(w.window, Qt::Key_Tab);
+        QQuickItem* const next = w.window->activeFocusItem();
+        QVERIFY(next && next->isVisible() && loader->isAncestorOf(next));
+        QTest::keyClick(w.window, Qt::Key_Escape);
+        QTRY_VERIFY(!w.notes());
+        QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
+    }
+
+    // A link of a release opens its issue also when the release notes of the app went away in the meantime.
+    void anIssueOpensAfterItsReleaseNotesAreGone()
+    {
+        const QString issue = QStringLiteral("163");
+        const QString app = QStringLiteral("TestApp");
+        const QUrl address(QStringLiteral("https://github.com/phosphorworks/Facet/issues/163"));
+        QList<QUrl> opened;
+        Window w;
+        QVERIFY(w.stage());
+        w.host->modules()->start();
+        w.whatsNew->setUrlOpener([&opened](const QUrl& url) {
+            opened.append(url);
+            return true;
+        });
+        QCOMPARE(w.whatsNew->issueUrl(issue, app), address);
+        w.whatsNew->prepareForOpen();
+        const QVariantList releases = w.whatsNew->releases();
+        QVERIFY(!releases.isEmpty());
+
+        // Each app takes its release notes back when the host of the modules goes.
+        w.host.reset();
+        QCOMPARE(w.whatsNew->releases(), releases);
+        QVERIFY(w.whatsNew->openIssue(issue, app));
+        QCOMPARE(opened, QList<QUrl>{address});
+        QVERIFY(!w.whatsNew->issueUrl(QStringLiteral("../163"), app).isValid());
+
+        // The list is gone with the release notes, and the address too.
+        w.whatsNew->close();
+        QVERIFY(w.whatsNew->releases().isEmpty());
+        QVERIFY(!w.whatsNew->issueUrl(issue, app).isValid());
+    }
+
+    void theReleaseNotesFitInTheSmallestWindow()
+    {
+        Window w;
+        QVERIFY2(w.open(), qPrintable(w.problems()));
+        QVERIFY(w.openNotes());
+        w.window->resize(w.window->minimumSize());
+        QTRY_COMPARE(w.window->contentItem()->size(), QSizeF(w.window->minimumSize()));
+        QQuickItem* const notes = w.notes();
+        const QRectF window(QPointF(), w.window->contentItem()->size());
+        QTRY_VERIFY(window.contains(notes->mapRectToScene(notes->boundingRect())));
+        const QQuickItem* const bar = findItem(notes, QStringLiteral("filterBar"));
+        QVERIFY(bar);
+        QTRY_VERIFY(bar->width() <= notes->width());
+        QVERIFY(findItem(notes, QStringLiteral("releaseList"))->height() > 100);
+        QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
+    }
+
+    void aFaultyReleaseFileShowsAMessage()
+    {
+        Window w;
+        QVERIFY(w.stage());
+        QVERIFY(writeFile(w.root.filePath(QStringLiteral("data/phosphor-works/testapp/whatsnew.json")), "no json"));
+        QVERIFY2(w.open(), qPrintable(w.problems()));
+        QVERIFY(w.whatsNew->failed());
+        QVERIFY(w.openNotes());
+        QVERIFY(isShown(w.notes(), QStringLiteral("failedBanner")));
+        QVERIFY(!isShown(w.notes(), QStringLiteral("releaseList")));
         QVERIFY2(w.warnings.isEmpty(), qPrintable(w.problems()));
     }
 
@@ -763,7 +1029,17 @@ private Q_SLOTS:
                 QVERIFY2(w.window->grabWindow().save(path), qPrintable(path));
             };
             save(QStringLiteral("about-unread"));
-            w.whatsNew->markAllSeen();
+            QVERIFY(w.openNotes());
+            save(QStringLiteral("whatsnew"));
+            QVERIFY(w.notes()->setProperty("kind", QStringLiteral("fixed")));
+            save(QStringLiteral("whatsnew-fixed"));
+            QVERIFY(w.notes()->setProperty("kind", QString()));
+            QVERIFY(w.notes()->setProperty("query", QStringLiteral("host")));
+            save(QStringLiteral("whatsnew-search"));
+            QVERIFY(w.notes()->setProperty("query", QStringLiteral("zed")));
+            save(QStringLiteral("whatsnew-none"));
+            QTest::keyClick(w.window, Qt::Key_Left, Qt::AltModifier);
+            QTRY_VERIFY(!w.notes());
             save(QStringLiteral("about"));
             for (const auto& [state, apps] : {std::pair{QStringLiteral("credits-one"), all.first(1)},
                                               std::pair{QStringLiteral("credits-all"), all}}) {

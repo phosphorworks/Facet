@@ -12,7 +12,7 @@ import Phosphor.Style as PhosphorStyle
  * Modal dialog listing keyboard shortcuts.
  *
  * Hosted as a modal QQC2.Popup on Overlay.overlay (matching ConfirmDialogs and
- * WhatsNewDialog) so Qt Quick handles modal focus trapping, focus restoration,
+ * CreditsDialog) so Qt Quick handles modal focus trapping, focus restoration,
  * and overlay stacking. Built on Phosphor.Design.DialogCard, Keycap, and Fade.
  */
 T.Popup {

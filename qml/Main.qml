@@ -11,8 +11,8 @@ import Phosphor.Style as PhosphorStyle
 // header controls, the apply and discard footer, the notices of the modules)
 // comes from PhosphorSettings.SettingsAppWindow, over the ApplicationController
 // that the modules register their pages into. This file holds only the
-// app-neutral shell around it: the global search, the shortcut overlay, What is
-// new, the credits, the simple or advanced mode, the window geometry, the page-step
+// app-neutral shell around it: the global search, the shortcut overlay, the
+// credits, the simple or advanced mode, the window geometry, the page-step
 // shortcuts and the page Reset and Discard.
 PhosphorSettings.SettingsAppWindow {
     id: window
@@ -40,7 +40,7 @@ PhosphorSettings.SettingsAppWindow {
         return window.controller.canResetPage(window.controller.currentPageId);
     }
     // The guard of the page-step shortcuts and the history inputs.
-    readonly property bool _navShortcutsEnabled: window.active && !whatsNewDialog.visible && !creditsDialog.visible && !confirmDialogs.anyOpen && !window.closeDialog.visible && !shortcutOverlay.visible && !window._searchOpen && !pageActionsMenu.visible
+    readonly property bool _navShortcutsEnabled: window.active && !creditsDialog.visible && !confirmDialogs.anyOpen && !window.closeDialog.visible && !shortcutOverlay.visible && !window._searchOpen && !pageActionsMenu.visible
     // Per-page unseen release badge counts for SettingsSidebar.badgeCounts.
     readonly property var _unseenBadgeCounts: {
         const counts = {};
@@ -108,11 +108,6 @@ PhosphorSettings.SettingsAppWindow {
 
     function _bumpPagesRevision(): void {
         ++window._pagesRevision;
-    }
-
-    // Called by the About page.
-    function showWhatsNew(): void {
-        whatsNewDialog.open();
     }
 
     // Called by the About page, with the apps that have a module.
@@ -256,7 +251,7 @@ PhosphorSettings.SettingsAppWindow {
         function onCurrentPageIdChanged() {
             window._drillIntoActivePage();
             const page = window.controller.currentPageId;
-            if ((page === "about" || page.endsWith(":about")) && !whatsNewDialog.visible)
+            if (page === "about" || page.endsWith(":about"))
                 window.whatsNew.refresh();
         }
 
@@ -268,7 +263,7 @@ PhosphorSettings.SettingsAppWindow {
     }
 
     onActiveChanged: {
-        if (window.active && !whatsNewDialog.visible)
+        if (window.active)
             window.whatsNew.refresh();
     }
 
@@ -349,7 +344,7 @@ PhosphorSettings.SettingsAppWindow {
     Shortcut {
         sequence: "?"
         enabled: {
-            if (whatsNewDialog.visible || creditsDialog.visible || confirmDialogs.anyOpen || window.closeDialog.visible || pageActionsMenu.visible || window._searchOpen || window.historyInputHeld)
+            if (creditsDialog.visible || confirmDialogs.anyOpen || window.closeDialog.visible || pageActionsMenu.visible || window._searchOpen || window.historyInputHeld)
                 return false;
 
             // `?` is a character in a text field: no overlay while one has
@@ -405,12 +400,6 @@ PhosphorSettings.SettingsAppWindow {
         id: confirmDialogs
 
         controller: window.controller
-    }
-
-    WhatsNewDialog {
-        id: whatsNewDialog
-
-        whatsNew: window.whatsNew
     }
 
     CreditsDialog {
